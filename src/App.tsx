@@ -50,11 +50,12 @@ function IconButton({ label, onClick, children, className = '' }: { label: strin
 }
 
 function Feed({
-  cards, categories, data, onStatus, onEdit, onDelete,
+  cards, categories, data, onStatus, onEdit, onDelete, onClearFilters,
 }: {
   cards: RevisionCard[]; categories: Category[]; data: AppData;
   onStatus: (id: string, update: Partial<RevisionStatus>) => void;
   onEdit: (card: RevisionCard) => void; onDelete: (card: RevisionCard) => void;
+  onClearFilters: () => void;
 }) {
   const viewport = useRef<HTMLDivElement>(null);
   const [range, setRange] = useState<[number, number]>([0, Math.min(5, cards.length)]);
@@ -111,7 +112,7 @@ function Feed({
     return () => window.removeEventListener('keydown', onKey);
   }, [position, cards.length]);
 
-  if (!cards.length) return <div className="empty-feed"><div className="empty-mark"><Layers3 size={22} /></div><h2>No cards in this mix yet</h2><p>Add a card or choose another revision mode.</p></div>;
+  if (!cards.length) return <div className="empty-feed"><div className="empty-mark"><Layers3 size={22} /></div><h2>{data.cards.length ? 'No cards match this mix' : 'No cards in this library yet'}</h2><p>{data.cards.length ? 'Try another revision mode, search, or category selection.' : 'Add a card or import a JSON collection to get started.'}</p>{data.cards.length > 0 && <button className="primary-button" onClick={onClearFilters}>Show all cards</button>}</div>;
 
   const height = viewportHeight;
   return <div className="feed-shell">
@@ -202,6 +203,11 @@ function App() {
     document.documentElement.dataset.theme = data.theme;
   }, [data.theme]);
 
+  useEffect(() => {
+    const categoryIds = new Set(data.categories.map((category) => category.id));
+    setSelectedCategories((current) => current.filter((id) => categoryIds.has(id)));
+  }, [data.categories]);
+
   const categoryById = useMemo(() => new Map(data.categories.map((category) => [category.id, category.name])), [data.categories]);
   const randomOrder = useMemo(() => {
     const cards = [...data.cards];
@@ -261,8 +267,17 @@ function App() {
     setView(next);
     setSearch('');
     if (next === 'home') { setMode('all'); setSelectedCategories([]); }
-    else if (next === 'common') setMode('all');
+    else if (next === 'common') { setMode('all'); setSelectedCategories([]); }
     else if (next === 'bookmarks') setMode('bookmarked');
+  }
+
+  function showAllCards() {
+    setView('home');
+    setMode('all');
+    setSelectedCategories([]);
+    setSearch('');
+    setMobileControlsOpen(false);
+    setCategorySheet(false);
   }
 
   function saveCategory(name: string, category?: Category) {
@@ -395,8 +410,8 @@ function App() {
       <main className="view-content">
         {isFeed && <>
           <div className="feed-heading"><div><h2>{view === 'bookmarks' ? 'Worth keeping close' : view === 'common' ? 'A little from everywhere' : selectedCategories.length ? categoryById.get(selectedCategories[0]) ?? 'Your cards' : 'One thought at a time'}</h2><p>{view === 'bookmarks' ? 'The ideas you saved for another pass.' : `${feedCards.length} ${feedCards.length === 1 ? 'card' : 'cards'} in this mix`}</p></div><div className="feed-heading-actions">{view !== 'bookmarks' && <button className={`filter-button ${selectedCategories.length ? 'selected' : ''}`} onClick={() => setCategorySheet(true)}><Filter size={15} />{selectedCategories.length ? `${selectedCategories.length} selected` : 'Choose categories'}<ChevronDown size={14} /></button>}<div className="shuffle-count"><Shuffle size={15} /><span>{stats.progress}% revised</span></div></div></div>
-          {view === 'common' && <div className="mode-pills" role="group" aria-label="Revision mix">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Bookmarked' }, { id: 'recent', label: 'Recently added' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); if (item.id === 'bookmarked') setView('bookmarks'); }}>{item.label}</button>)}</div>}
-          <Feed cards={feedCards} categories={data.categories} data={data} onStatus={updateStatus} onEdit={(card) => setModal({ kind: 'card', card })} onDelete={deleteCard} />
+          {view === 'common' && <div className="mode-pills" role="group" aria-label="Revision mix">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Bookmarked' }, { id: 'recent', label: 'Recently added' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); setView(item.id === 'bookmarked' ? 'bookmarks' : 'common'); }}>{item.label}</button>)}</div>}
+          <Feed cards={feedCards} categories={data.categories} data={data} onStatus={updateStatus} onEdit={(card) => setModal({ kind: 'card', card })} onDelete={deleteCard} onClearFilters={showAllCards} />
         </>}
 
         {view === 'categories' && <section className="page-section"><div className="section-heading"><div><p>Make the structure your own</p><h2>Your categories</h2></div><button className="primary-button" onClick={() => setModal({ kind: 'category' })}><Plus size={16} />New category</button></div>
@@ -420,7 +435,7 @@ function App() {
         <section className="mobile-controls-panel" role="dialog" aria-modal="true" aria-labelledby="mobile-controls-title">
           <div className="mobile-controls-heading"><div className="mobile-controls-brand"><span className="brand-symbol"><Layers3 size={18} /></span><div><strong id="mobile-controls-title">Reels Revision</strong><small>{stats.total} cards · {stats.progress}% revised</small></div></div><IconButton label="Close controls" onClick={() => setMobileControlsOpen(false)}><X size={18} /></IconButton></div>
           <label className="mobile-panel-search"><Search size={16} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search cards" /></label>
-          <div className="mobile-panel-section"><strong>Revision mode</strong><div className="mobile-mode-grid">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Saved' }, { id: 'recent', label: 'Recent' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); if (item.id === 'bookmarked') setView('bookmarks'); }}>{item.label}</button>)}</div></div>
+          <div className="mobile-panel-section"><strong>Revision mode</strong><div className="mobile-mode-grid">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Saved' }, { id: 'recent', label: 'Recent' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); setView(item.id === 'bookmarked' ? 'bookmarks' : 'common'); }}>{item.label}</button>)}</div></div>
           <div className="mobile-panel-section"><strong>Choose categories</strong><label className="mobile-panel-search compact"><Search size={15} /><input value={categorySearch} onChange={(event) => setCategorySearch(event.target.value)} placeholder="Search categories" /></label><div className="mobile-category-list">{data.categories.filter((category) => category.name.toLowerCase().includes(categorySearch.trim().toLowerCase())).map((category) => <label key={category.id}><input type="checkbox" checked={selectedCategories.includes(category.id)} onChange={(event) => setSelectedCategories((current) => event.target.checked ? [...current, category.id] : current.filter((id) => id !== category.id))} /><span>{category.name}</span><small>{data.cards.filter((card) => card.category === category.id).length}</small></label>)}{!data.categories.some((category) => category.name.toLowerCase().includes(categorySearch.trim().toLowerCase())) && <p className="category-empty">No categories match.</p>}</div><button className="primary-button mobile-apply" onClick={() => { setView(selectedCategories.length ? 'common' : 'home'); setMode('all'); setMobileControlsOpen(false); }}>Show cards</button></div>
           <div className="mobile-panel-links">{navigation.filter((item) => !['home','common'].includes(item.id)).map(({ id, label, icon: Icon }) => <button key={id} onClick={() => { navigate(id); setMobileControlsOpen(false); }}><Icon size={17} />{label}<ChevronRight size={15} /></button>)}<button onClick={() => setData((current) => ({ ...current, theme: current.theme === 'dark' ? 'light' : 'dark' }))}>{data.theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}{data.theme === 'dark' ? 'Light appearance' : 'Dark appearance'}<ChevronRight size={15} /></button></div>
         </section>

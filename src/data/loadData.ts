@@ -105,6 +105,11 @@ export function combineDocuments(files: Record<string, unknown>): RevisionDocume
 
 export const defaultDocument = combineDocuments(bundledFiles as Record<string, unknown>);
 
+if (import.meta.hot) {
+  // A JSON glob change needs a fresh startup merge against browser-saved data.
+  import.meta.hot.accept(() => window.location.reload());
+}
+
 export function validateImport(value: unknown): RevisionDocument & { progress?: Record<string, RevisionStatus> } {
   if (!object(value)) throw new Error('This file must contain a JSON object.');
   const document = validateDocument({ categories: value.categories, cards: value.cards }, 'Import');
@@ -158,31 +163,25 @@ export function mergeBundledLibrary(saved: AppData | null): AppData {
     // A missing or invalid manifest means the current bundled data is new.
   }
 
-  const categories = saved ? [...saved.categories] : [...defaultDocument.categories];
-  const cards = saved ? [...saved.cards] : [...defaultDocument.cards];
-  if (saved) {
-    const categoryIds = new Set(categories.map((category) => category.id));
-    const newCategories = defaultDocument.categories.filter((category) => !seenCategories.has(category.id) && !categoryIds.has(category.id));
-    newCategories.forEach((category) => { categories.push(category); categoryIds.add(category.id); });
-
-    const cardIds = new Set(cards.map((card) => card.id));
-    const newCards = defaultDocument.cards.filter((card) => !seenCards.has(card.id) && !cardIds.has(card.id));
-    for (const card of newCards) {
-      const category = defaultDocument.categories.find((item) => item.id === card.category);
-      if (category && !categoryIds.has(category.id)) {
-        categories.push(category);
-        categoryIds.add(category.id);
-      }
-      cards.push(card);
-      cardIds.add(card.id);
-    }
-  }
+  const bundledCards = new Map(defaultDocument.cards.map((card) => [card.id, card]));
+  const bundledCategories = new Map(defaultDocument.categories.map((category) => [category.id, category]));
+  const savedCards = new Map((saved?.cards ?? []).map((card) => [card.id, card]));
+  const customCards = (saved?.cards ?? []).filter((card) => !seenCards.has(card.id) && !bundledCards.has(card.id));
+  const cards = [
+    ...defaultDocument.cards.filter((card) => savedCards.has(card.id) || !seenCards.has(card.id)),
+    ...customCards,
+  ];
+  const customCategoryIds = new Set(customCards.map((card) => card.category));
+  const categories = [
+    ...(saved?.categories ?? []).filter((category) => !seenCategories.has(category.id) && !bundledCategories.has(category.id) || customCategoryIds.has(category.id) && !bundledCategories.has(category.id)),
+    ...defaultDocument.categories,
+  ];
 
   const merged = makeAppData({ categories, cards }, saved?.theme ?? 'dark', saved?.progress ?? {});
   try {
     localStorage.setItem(bundledIdsKey, JSON.stringify({
-      cards: [...new Set([...seenCards, ...defaultDocument.cards.map((card) => card.id)])],
-      categories: [...new Set([...seenCategories, ...defaultDocument.categories.map((category) => category.id)])],
+      cards: defaultDocument.cards.map((card) => card.id),
+      categories: defaultDocument.categories.map((category) => category.id),
     }));
   } catch {
     // The bundled library remains visible even if browser storage is full.
