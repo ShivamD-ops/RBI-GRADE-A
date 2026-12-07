@@ -1,0 +1,1229 @@
+{
+  "categories": [
+    {
+      "id": "cat_international_orgs",
+      "name": "International Organizations"
+    },
+    {
+      "id": "cat_regional_orgs",
+      "name": "Regional Organizations"
+    },
+    {
+      "id": "cat_treaties",
+      "name": "Treaties and Conventions"
+    },
+    {
+      "id": "cat_observances",
+      "name": "UN Decades, Years and Important Days"
+    },
+    {
+      "id": "cat_military",
+      "name": "Joint Military Exercises"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_international_affairs_international_organizations_establishment_headquarters_and_membership",
+      "category": "cat_international_orgs",
+      "title": "International organizations: establishment, headquarters and membership",
+      "type": "list",
+      "content": "WTO - established 1995; Geneva, Switzerland; 166 members. United Nations - 1945; New York, USA; 193 members and two observer states (Holy See and State of Palestine) in the PDF. ILO - 1919; Geneva; 187. WHO - 1948; Geneva; 194. ITU - 1865; Geneva; 194 (Palau joined in 2024, per source). WMO - 1950; Geneva; 193 member states and six member territories. WIPO - 1967; Geneva; 194. UNESCO - 1945; Paris; 194 members and 12 associate members. UPU - 1874; Berne; 192. IFAD - 1977; Rome; 180. FAO - 1945; Rome; 193 member nations, the EU, and two associate members (Faroe Islands and Tokelau). UNIDO - 1966; Vienna; 173. UNWTO - 1975; Madrid; 160. IMO - 1948; London; 176 countries and three associate members. ICAO - 1944; Montreal; 193.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2",
+      "tags": [
+        "international organizations",
+        "headquarters",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_bank_group_establishment_headquarters_and_membership",
+      "category": "cat_international_orgs",
+      "title": "World Bank Group: establishment, headquarters and membership",
+      "type": "list",
+      "content": "World Bank Group headquarters: Washington, D.C. It comprises five entities. IBRD - established 1944, 189 members; IDA - 1960, 175; IFC - 1956, 186; MIGA - 1988, 182; ICSID - 1966, 158. The source says the World Bank was created in 1944. India is a member of four World Bank Group institutions and not ICSID.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3, 10-11",
+      "tags": [
+        "World Bank",
+        "membership",
+        "headquarters"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_monetary_fund_establishment_and_membership",
+      "category": "cat_international_orgs",
+      "title": "International Monetary Fund: establishment and membership",
+      "type": "fact",
+      "content": "The IMF was established in 1944 and is headquartered in Washington, D.C.; the PDF lists 191 members. It was conceived at the 1944 Bretton Woods conference and became operational in 1946 alongside the IBRD.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 2, 14-15",
+      "tags": [
+        "IMF",
+        "membership",
+        "headquarters"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_trade_organization_purpose_and_principles",
+      "category": "cat_international_orgs",
+      "title": "World Trade Organization: purpose and principles",
+      "type": "concept",
+      "content": "The WTO administers rules for trade in goods, services and trade-related intellectual property; negotiates to reduce or remove trade barriers; reviews trade policies and regional/bilateral agreements; settles disputes; and builds developing-country officials' trade capacity. Principles: non-discrimination through most-favoured-nation and national treatment; freer trade through negotiation; predictable, transparent and binding tariff commitments; fair competition; and support for development and economic reform.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3-4",
+      "tags": [
+        "WTO",
+        "trade",
+        "principles"
+      ]
+    },
+    {
+      "id": "card_international_affairs_from_gatt_to_wto",
+      "category": "cat_international_orgs",
+      "title": "From GATT to WTO",
+      "type": "comparison",
+      "content": "At Bretton Woods in 1944, 44 countries proposed the IMF, IBRD and an International Trade Organization to avoid another Great Depression. ITO did not take effect. In 1947, 23 nations signed GATT as a temporary trade agreement; the 1948 Havana Charter for ITO was ineffective after the United States withdrew in 1950. GATT governed trade until the WTO replaced it in 1995. Unlike GATT's informal agreement covering tariffs on goods, the WTO is a formal organization with enforceable rules covering goods, services, agriculture, textiles and intellectual property; it has a stronger dispute mechanism and no “grandfather's right” to override rules with national law.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 4-5",
+      "tags": [
+        "WTO",
+        "GATT",
+        "trade history"
+      ]
+    },
+    {
+      "id": "card_international_affairs_gatt_trade_rounds",
+      "category": "cat_international_orgs",
+      "title": "GATT trade rounds",
+      "type": "list",
+      "content": "Eight rounds: Geneva (1947); Annecy (1949); Torquay (1950-51); Geneva (1956); Geneva (1960-61), the Dillon Round; Kennedy Round (1964-67); Tokyo Round (1973-79); Uruguay Round (1986-94), which reached consensus to establish the WTO.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 5-6",
+      "tags": [
+        "GATT",
+        "trade rounds"
+      ]
+    },
+    {
+      "id": "card_international_affairs_wto_structure_and_dispute_settlement",
+      "category": "cat_international_orgs",
+      "title": "WTO structure and dispute settlement",
+      "type": "process",
+      "content": "The Ministerial Conference is the WTO's top decision-making body, meets every two years, includes all members (countries or customs unions), and can decide on multilateral trade agreements. The source diagram shows it above the Dispute Settlement Body, General Council and Trade Policy Review Body; under the General Council are councils for trade in goods, TRIPS, and trade in services. Members set trade rules and appoint the Director-General at the Conference; the Director-General manages the Geneva Secretariat and has no policy-making power. Dispute process shown: parties consult for 60 days; if unresolved, a panel is formed within 45 days; the panel examines the case for six months and reports to the Dispute Settlement Body; an unsatisfied party may appeal; the Appellate Body adopts or rectifies the report; parties accept it; if a party does not comply, the WTO may authorize retaliation.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 6-7",
+      "tags": [
+        "WTO",
+        "governance",
+        "dispute settlement"
+      ],
+      "highlights": [
+        "Diagram details are transcribed from source illustrations on pages 6-7."
+      ]
+    },
+    {
+      "id": "card_international_affairs_trips_and_the_doha_declaration",
+      "category": "cat_international_orgs",
+      "title": "TRIPS and the Doha Declaration",
+      "type": "concept",
+      "content": "TRIPS means Trade-Related Aspects of Intellectual Property Rights and protects IP rights in global trade. It entered into force with the WTO in 1995. The 2001 Doha Declaration says TRIPS can and should be interpreted to support members' right to protect public health and promote access to medicines. The Doha trade round was expected to conclude in 2005 but, according to the source, remains postponed indefinitely until consensus is reached.",
+      "source": "International_Organization_lyst1780574384147.pdf, Page 7",
+      "tags": [
+        "WTO",
+        "TRIPS",
+        "intellectual property"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_origin_and_membership",
+      "category": "cat_international_orgs",
+      "title": "UN: origin and membership",
+      "type": "fact",
+      "content": "The UN was established in 1945 to promote international cooperation and replace the League of Nations after World War II. The source lists 193 member states and two observers (Holy See and State of Palestine). The UN Declaration was signed by 26 nations in January 1942; the UN Charter's principles were formulated at the San Francisco Conference beginning 25 April 1945. Potential members are recommended by the Security Council and admitted by a two-thirds General Assembly vote.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1, 8-9",
+      "tags": [
+        "United Nations",
+        "history",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_six_principal_organs_of_the_united_nations",
+      "category": "cat_international_orgs",
+      "title": "Six principal organs of the United Nations",
+      "type": "list",
+      "content": "General Assembly - deliberative body where members and the Secretary-General address issues. Security Council - authorizes peacekeeping, sanctions and military action; five permanent members are China, France, UK, US and Russia, with ten rotating elected members. ECOSOC - promotes international economic and social cooperation and development. Secretariat - executive arm implementing decisions, headed by the Secretary-General. International Court of Justice - in the Peace Palace, The Hague; decides legal disputes submitted by States and gives advisory opinions. Contentious rulings bind States that agree to submit to the Court; advisory opinions are consultative. Trusteeship Council - inactive since 1994.",
+      "source": "International_Organization_lyst1780574384147.pdf, Page 9",
+      "tags": [
+        "United Nations",
+        "organs"
+      ]
+    },
+    {
+      "id": "card_international_affairs_league_of_nations",
+      "category": "cat_international_orgs",
+      "title": "League of Nations",
+      "type": "fact",
+      "content": "The League of Nations was established in Geneva in 1920 after the 1919 Paris Peace Conference treaty. It was abolished in 1946 after failing to prevent World War II and had 43 members at abolition.",
+      "source": "International_Organization_lyst1780574384147.pdf, Page 9",
+      "tags": [
+        "League of Nations",
+        "history"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_bank_mission_history_and_reports",
+      "category": "cat_international_orgs",
+      "title": "World Bank: mission, history and reports",
+      "type": "concept",
+      "content": "The World Bank is a UN-system international financial institution that lends to developing countries for capital programs. Created at Bretton Woods in 1944, it first lent to France and other European countries for post-war reconstruction; later lending supported power plants, railways, family planning, pollution control and environmental protection. Its stated goals are to reduce extreme poverty to no more than 3% by 2030 and boost shared prosperity for the poorest 40%. Reports listed: Global Economic Prospects, the discontinued Ease of Doing Business, World Development Report, India Development Update and Universal Health Coverage Index. India is not an ICSID member.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 9-11",
+      "tags": [
+        "World Bank",
+        "reports",
+        "development"
+      ]
+    },
+    {
+      "id": "card_international_affairs_ibrd_development_finance",
+      "category": "cat_international_orgs",
+      "title": "IBRD: development finance",
+      "type": "concept",
+      "content": "The International Bank for Reconstruction and Development (IBRD) was established in 1944 at Bretton Woods and became operational in 1946. Its original mission was to finance post-war European reconstruction; it now focuses on poverty reduction. It offers loans, guarantees, risk-management products and advice to middle-income and creditworthy low-income countries, and works with IDA, other World Bank Group institutions, and public and private sectors.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3, 11-12",
+      "tags": [
+        "IBRD",
+        "World Bank"
+      ]
+    },
+    {
+      "id": "card_international_affairs_ida_concessional_finance",
+      "category": "cat_international_orgs",
+      "title": "IDA: concessional finance",
+      "type": "concept",
+      "content": "The International Development Association (IDA), established in 1960, helps the poorest countries through credits and grants for growth, inequality reduction and living conditions. The source describes IDA as a major assistance source for 75 of the world's poorest countries, 39 in Africa, and a leading donor for basic social services. Credits carry zero or very low interest and 30-38 year repayment periods including 5-10 year grace periods; grants may be provided to countries at risk of debt distress.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3, 12",
+      "tags": [
+        "IDA",
+        "World Bank",
+        "development finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_ifc_private_sector_development",
+      "category": "cat_international_orgs",
+      "title": "IFC: private-sector development",
+      "type": "concept",
+      "content": "The International Finance Corporation (IFC), established in 1956, focuses exclusively on private-sector development in developing countries. It finances investment, mobilizes capital in international markets and advises businesses and governments. It raises virtually all lending funds by issuing debt in global capital markets, diversifying borrowing by country, currency, source and maturity. The source calls it the only multilateral source of global-reach debt and equity financing for the private sector.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3, 12-13",
+      "tags": [
+        "IFC",
+        "World Bank",
+        "private sector"
+      ]
+    },
+    {
+      "id": "card_international_affairs_miga_political_risk_insurance",
+      "category": "cat_international_orgs",
+      "title": "MIGA: political-risk insurance",
+      "type": "concept",
+      "content": "The Multilateral Investment Guarantee Agency (MIGA), established in 1988, promotes foreign investment in developing countries through political-risk insurance, credit enhancement and dispute-resolution services. Coverage described includes currency convertibility/transfer restrictions, expropriation, war/terrorism/civil disturbance, breach of contract, and non-honouring of unconditional financial obligations by sovereign or sub-sovereign entities and state-owned enterprises.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3, 13-14",
+      "tags": [
+        "MIGA",
+        "World Bank",
+        "investment"
+      ]
+    },
+    {
+      "id": "card_international_affairs_icsid_investment_dispute_settlement",
+      "category": "cat_international_orgs",
+      "title": "ICSID: investment dispute settlement",
+      "type": "concept",
+      "content": "The International Centre for Settlement of Investment Disputes (ICSID), established in 1966, provides facilities for conciliation and arbitration of disputes between international investors and States. The source says IBRD General Counsel Aron Broches developed the idea in 1961 for case-by-case dispute resolution rather than imposing outcomes by general standards. It is an autonomous multilateral institution intended to encourage investment flows and mitigate non-commercial risks.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 3, 14",
+      "tags": [
+        "ICSID",
+        "World Bank",
+        "investment disputes"
+      ]
+    },
+    {
+      "id": "card_international_affairs_imf_objectives_and_functions",
+      "category": "cat_international_orgs",
+      "title": "IMF: objectives and functions",
+      "type": "concept",
+      "content": "The IMF aims to foster monetary cooperation, secure financial stability, facilitate trade, promote employment and sustainable growth, and reduce poverty. Its functions are financial assistance through short-term loans and balance-of-payments advice; surveillance of the world economy, monetary system, national policies and exchange rates; and capacity development through technical assistance and training for central banks, finance ministries, tax authorities and other institutions. The source also notes support for countries pursuing SDGs.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 14-16",
+      "tags": [
+        "IMF",
+        "functions"
+      ]
+    },
+    {
+      "id": "card_international_affairs_imf_quota_subscriptions_and_borrowing",
+      "category": "cat_international_orgs",
+      "title": "IMF quota subscriptions and borrowing",
+      "type": "concept",
+      "content": "Members subscribe quota contributions: 25% is paid in SDRs or IMF-acceptable foreign currencies (US dollar, euro, Chinese renminbi, Japanese yen or pound sterling). This reserve tranche can be used freely without IMF interest or penalty; the source says withdrawals beyond it incur a penalty. The remaining 75% is paid in the member's own currency. A diagram also shows IMF funding from member subscriptions and borrowing under the New Arrangements to Borrow from a group of 40 countries.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 16-17",
+      "tags": [
+        "IMF",
+        "quotas",
+        "reserve tranche"
+      ],
+      "highlights": [
+        "Page 16 diagram adds New Arrangements to Borrow and the source's quota-funding flow."
+      ]
+    },
+    {
+      "id": "card_international_affairs_how_imf_quotas_are_calculated_and_used",
+      "category": "cat_international_orgs",
+      "title": "How IMF quotas are calculated and used",
+      "type": "concept",
+      "content": "Quota is based on a country's relative position in the world economy. The formula weights GDP at 50% (using market-exchange-rate GDP at 60% and PPP GDP at 40% within the GDP measure), openness at 30%, economic variability at 15%, and international reserves at 5%. Openness reflects export/import liberalisation; variability reflects balance-of-payments vulnerability; reserves measure holdings. The source says India's reserves are maintained by RBI and include gold, SDRs, foreign-currency reserves and its IMF reserve tranche. Quotas determine resource contributions, voting power (quota-based votes plus basic votes), maximum access to IMF financing and a member's share of general SDR allocations.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 17-18",
+      "tags": [
+        "IMF",
+        "quotas",
+        "voting rights",
+        "SDR"
+      ],
+      "highlights": [
+        "Page 17 diagram lists four quota roles: resources, votes, access to financing and SDR allocations."
+      ]
+    },
+    {
+      "id": "card_international_affairs_special_drawing_rights_sdrs",
+      "category": "cat_international_orgs",
+      "title": "Special Drawing Rights (SDRs)",
+      "type": "definition",
+      "content": "The IMF created Special Drawing Rights in 1969 to supplement countries' reserves. SDRs are not a currency and not a claim on the IMF; they are reserve assets exchangeable among countries for foreign currency. Their value is determined by a basket of five currencies: US dollar (highest weight), euro, yen, British pound and Chinese renminbi (added in 2016). The US-dollar value is set daily. SDR interest uses a weighted average of representative short-term government debt rates in the basket currencies, with a 5-basis-point floor. Members' IMF contributions are also expressed in SDRs; the IMF pays interest on SDRs. The page 19 diagram illustrates a country receiving SDR allocation, exchanging SDRs for foreign currency reserves, then using those reserves to purchase vaccines.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 18-20",
+      "tags": [
+        "IMF",
+        "SDR",
+        "foreign reserves"
+      ],
+      "highlights": [
+        "Page 19 image diagram was inspected and its three-step example is included."
+      ]
+    },
+    {
+      "id": "card_international_affairs_imf_governance_and_reports",
+      "category": "cat_international_orgs",
+      "title": "IMF governance and reports",
+      "type": "fact",
+      "content": "The IMF is managed by a Board of Governors; each member nominates one governor. Votes are determined by quota, giving larger quotas and higher voting power to rich and industrialised economies. Reports listed: World Economic Outlook, Regional Economic Report and Global Financial Stability Report.",
+      "source": "International_Organization_lyst1780574384147.pdf, Page 20",
+      "tags": [
+        "IMF",
+        "governance",
+        "reports"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_labour_organization_ilo",
+      "category": "cat_international_orgs",
+      "title": "International Labour Organization (ILO)",
+      "type": "concept",
+      "content": "The ILO is a UN agency dealing with labour standards, social protection and work opportunities. Founded in 1919 after a destructive war, it is based on the premise that lasting peace requires social justice; it became the first UN specialised agency in 1946. Its aims are workers' rights, decent employment, social protection and work-related dialogue. It formulates international policies, creates labour standards and supervises their application, provides technical cooperation, and supports training, education and research.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1, 21",
+      "tags": [
+        "ILO",
+        "labour"
+      ]
+    },
+    {
+      "id": "card_international_affairs_unesco_mission_governance_and_lists",
+      "category": "cat_international_orgs",
+      "title": "UNESCO: mission, governance and lists",
+      "type": "concept",
+      "content": "UNESCO builds peace through international cooperation in education, science and culture; its Constitution took effect on 4 November 1946 after 37 countries founded it on 16 November 1945. It is governed by the General Conference and Executive Board; a Secretariat headed by the Director-General implements their decisions. Objectives include quality education and lifelong learning, science for sustainable development, addressing social and ethical challenges, cultural diversity and peace, and inclusive knowledge societies. UNESCO lists World Heritage Sites, intangible cultural heritage, biosphere reserves and World Heritage Cities; the source lists Jaipur, Ahmedabad, Orchha and Gwalior as India's four World Heritage Cities. Reports include the Global Education Monitoring Report and Gender Parity Index.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 21-22",
+      "tags": [
+        "UNESCO",
+        "education",
+        "culture",
+        "heritage"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_health_organization_who",
+      "category": "cat_international_orgs",
+      "title": "World Health Organization (WHO)",
+      "type": "fact",
+      "content": "WHO is the UN specialised agency for international public health. Its Constitution came into force on 7 April 1948, observed annually as World Health Day. The World Health Assembly determines policy, appoints the Director-General, supervises financial policy, and reviews and approves the proposed programme budget.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 22-23",
+      "tags": [
+        "WHO",
+        "public health"
+      ]
+    },
+    {
+      "id": "card_international_affairs_food_and_agriculture_organization_fao",
+      "category": "cat_international_orgs",
+      "title": "Food and Agriculture Organization (FAO)",
+      "type": "concept",
+      "content": "FAO leads international efforts to end hunger and achieve food security so people have regular access to sufficient high-quality food. The International Institute of Agriculture, created after a 1905 Rome conference promoted by David Lubin, transferred its functions to FAO after World War II. FAO's five activity areas are information and sustainable agriculture; political will and policy expertise; public-private collaboration for smallholders; field knowledge; and prevention/mitigation of risks.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 23",
+      "tags": [
+        "FAO",
+        "food security",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "card_international_affairs_codex_alimentarius_commission",
+      "category": "cat_international_orgs",
+      "title": "Codex Alimentarius Commission",
+      "type": "fact",
+      "content": "The Codex Alimentarius Commission (CAC) was established jointly by FAO and WHO in 1963 under the Joint Food Standards Programme. It protects consumer health and fair practices in food trade. Its Secretariat is hosted at FAO headquarters in Rome; it meets annually, alternating between Geneva and Rome.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 23-24",
+      "tags": [
+        "FAO",
+        "WHO",
+        "Codex Alimentarius"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_fund_for_agricultural_development_ifad",
+      "category": "cat_international_orgs",
+      "title": "International Fund for Agricultural Development (IFAD)",
+      "type": "concept",
+      "content": "IFAD is a UN specialised agency and international financial institution focused on rural poverty and hunger in developing countries. It followed the 1974 World Food Conference in Rome and was set up three years later to address structural rural poverty and fund agriculture projects. It seeks higher incomes and improved living for poor rural people, connects producers, private sector and governments, invests in rural development, and brokers development and South-South/triangular partnerships.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 24",
+      "tags": [
+        "IFAD",
+        "rural development"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_telecommunication_union_itu",
+      "category": "cat_international_orgs",
+      "title": "International Telecommunication Union (ITU)",
+      "type": "concept",
+      "content": "ITU is the UN specialised agency for information and communication technologies. It allocates global radio spectrum and satellite orbits, develops interoperability standards and improves ICT access. Founded in Paris in 1865 as the International Telegraph Convention, it merged with the International Radiotelegraph Union in 1932 and became a UN specialised agency in 1947. Its three sectors are radiocommunication, standardisation and development; the General Secretariat manages administration and finance.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 24-25",
+      "tags": [
+        "ITU",
+        "telecommunications"
+      ]
+    },
+    {
+      "id": "card_international_affairs_universal_postal_union_upu",
+      "category": "cat_international_orgs",
+      "title": "Universal Postal Union (UPU)",
+      "type": "concept",
+      "content": "UPU is described as the world's second-oldest international organization and a forum for postal-sector cooperation. The 1874 Treaty of Bern established the General Postal Union to simplify complex bilateral postal arrangements; it was renamed UPU in 1878. UPU sets rules for international mail and promotes mail, parcel and financial services. Its four bodies are Congress, Council of Administration, Postal Operations Council and International Bureau; its two cooperatives are Telematics and EMS.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 25-26",
+      "tags": [
+        "UPU",
+        "postal services"
+      ]
+    },
+    {
+      "id": "card_international_affairs_united_nations_industrial_development_organization_unido",
+      "category": "cat_international_orgs",
+      "title": "United Nations Industrial Development Organization (UNIDO)",
+      "type": "concept",
+      "content": "UNIDO was established by UN General Assembly Resolution 2152 (XXI) on 17 November 1966 to accelerate industrial development and cooperation in developing and transition-economy countries. Its four priorities are shared prosperity, economic competitiveness, environmental protection, and stronger knowledge and institutions. The Lima Declaration (2013) and Abu Dhabi Declaration (2019) affirm its mission of inclusive and sustainable industrial development (ISID), linked especially to SDG 9. Governance: General Conference (supreme body, every two years; appoints the Director-General every four years), Industrial Development Board (second-highest policy body, annual), Programme and Budget Committee (annual, assists on finance); the Director-General is chief administrative officer.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 26-28",
+      "tags": [
+        "UNIDO",
+        "industry",
+        "SDGs"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_intellectual_property_organization_wipo",
+      "category": "cat_international_orgs",
+      "title": "World Intellectual Property Organization (WIPO)",
+      "type": "concept",
+      "content": "WIPO promotes creative activity and international protection of intellectual property. The 1883 Paris Convention was an early step; BIRPI, WIPO's predecessor, formed in 1893, and became WIPO in 1970. Tools listed: PATENTSCOPE (patents, AI translation in 18 languages); Madrid system (trademarks); Hague system (international designs); Lisbon system (appellations of origin and geographical indications); Budapest system (microorganism deposits). The source says these databases are governed by the Patent Cooperation Treaty, which assists international patent applicants and offices and opens technical information to the public. The 1886 Berne Convention protects literary and artistic works and authors' rights.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 28-30",
+      "tags": [
+        "WIPO",
+        "intellectual property",
+        "patents"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_civil_aviation_organization_icao",
+      "category": "cat_international_orgs",
+      "title": "International Civil Aviation Organization (ICAO)",
+      "type": "concept",
+      "content": "ICAO is a UN specialised agency responsible for the administration and governance of the Chicago Convention on International Civil Aviation. The Convention was drafted in 1944 by 54 nations; ICAO was established on 4 April 1947. It codifies international air-navigation principles, supports safe and orderly air transport, adopts aviation standards and recommended practices, and defines protocols for air-accident investigation.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 30",
+      "tags": [
+        "ICAO",
+        "aviation"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_maritime_organization_imo",
+      "category": "cat_international_orgs",
+      "title": "International Maritime Organization (IMO)",
+      "type": "concept",
+      "content": "IMO regulates shipping safety and security and prevents marine and atmospheric pollution by ships. Its predecessor, the Inter-Governmental Maritime Consultative Organization, was formed under the UN framework and renamed IMO in 1982. It develops conventions on navigation, search and rescue, wreck removal, tonnage, liability, ship recycling, seafarer training and piracy. The Global Maritime Distress and Safety System (GMDSS) uses satellite and terrestrial radio; passenger ships and international cargo ships over 300 gross tonnage must carry required equipment. GMDSS became fully effective on 1 February 1999.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 31",
+      "tags": [
+        "IMO",
+        "maritime safety"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_meteorological_organization_wmo",
+      "category": "cat_international_orgs",
+      "title": "World Meteorological Organization (WMO)",
+      "type": "concept",
+      "content": "WMO coordinates international work on the atmosphere, weather, climate, oceans, land and water resources. It grew from the International Meteorological Organization, founded in 1873, and became a UN specialised agency in 1951 after the WMO Convention was ratified on 23 March 1950. Its programmes support observation networks, data centres and rapid exchange, uniform standards, applications to transport/water/agriculture, and research and training in meteorology and hydrology.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 31-32",
+      "tags": [
+        "WMO",
+        "weather",
+        "climate"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_world_tourism_organization_unwto",
+      "category": "cat_international_orgs",
+      "title": "UN World Tourism Organization (UNWTO)",
+      "type": "concept",
+      "content": "The World Tourism Organization was approved by the IUOTO General Assembly in 1970 and came into operation on 1 November 1974 after ratification by 51 States. It promotes tourism as a driver of growth, inclusive development and sustainability. Priorities: mainstream tourism on the global agenda; improve competitiveness; promote sustainable tourism; contribute to poverty reduction and development; build knowledge, education and capacity; and build partnerships.",
+      "source": "International_Organization_lyst1780574384147.pdf, Pages 1-2, 32-33",
+      "tags": [
+        "UNWTO",
+        "tourism"
+      ]
+    },
+    {
+      "id": "card_international_affairs_saarc_members_chair_and_safta",
+      "category": "cat_regional_orgs",
+      "title": "SAARC: members, chair and SAFTA",
+      "type": "list",
+      "content": "Established in 1985 at the Dhaka Conference; Bangladesh President Ziaur Rahman proposed the idea. Members: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka. Kathmandu is headquarters; Nepal is chair in the source's 2026 table. SAFTA launched under SAARC in 2006 to remove regional trade/tariff restrictions and move toward a common market and currency. Summits are generally biennial, hosted by members alphabetically; the first was in Dhaka in 1985.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 1, 8-9",
+      "tags": [
+        "SAARC",
+        "South Asia",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_asean_members_chair_and_history",
+      "category": "cat_regional_orgs",
+      "title": "ASEAN: members, chair and history",
+      "type": "list",
+      "content": "ASEAN was established on 8 August 1967 in Bangkok through the ASEAN Declaration, signed by the foreign ministers of Indonesia, Malaysia, the Philippines, Singapore and Thailand. The first summit was in Bali on 23-24 February 1976. Members: Brunei Darussalam, Cambodia, Vietnam, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand and Timor-Leste (identified as newest member in 2025). Headquarters: Jakarta, Indonesia. Chair for 2026 in the source table: Philippines.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 1, 9",
+      "tags": [
+        "ASEAN",
+        "Southeast Asia",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_european_union_members_and_institutions",
+      "category": "cat_regional_orgs",
+      "title": "European Union: members and institutions",
+      "type": "list",
+      "content": "The EU is a political/economic union of 27 countries with free movement of people, goods, services and capital; the UK has withdrawn. Maastricht Treaty established the EU in 1993. The six founders of the European Coal and Steel Community (1952) were Belgium, France, Germany, Italy, Luxembourg and the Netherlands. The euro began in 1999 and was implemented in 2002; the ECB manages it and EU monetary policy. Members: Austria, Belgium, Bulgaria, Sweden, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Croatia (joined 2013, per source). Brussels is headquarters; Cyprus is chair in the 2026 table. Key law-making institutions: European Parliament, European Council and European Commission. Financial bodies: ECB, European Investment Bank and European Investment Fund.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 2, 11-12",
+      "tags": [
+        "European Union",
+        "EU",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_shanghai_cooperation_organization_sco",
+      "category": "cat_regional_orgs",
+      "title": "Shanghai Cooperation Organization (SCO)",
+      "type": "list",
+      "content": "The Shanghai Five began as a confidence-building forum for China, Kazakhstan, Kyrgyzstan, Russia and Tajikistan. Uzbekistan joined in 2001, when it became the SCO. The source lists 10 members: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran and Belarus. Observers: Afghanistan and Mongolia. Dialogue partners: Azerbaijan, Armenia, Cambodia, Nepal, Türkiye, Sri Lanka, Saudi Arabia, Egypt, Qatar, Bahrain, Maldives, Myanmar, UAE and Kuwait. Headquarters: Beijing; Pakistan is 2026 chair in the table. Working languages: Chinese (Mandarin) and Russian. India and Pakistan joined as full members in 2017.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 2-3, 9",
+      "tags": [
+        "SCO",
+        "membership",
+        "Central Asia"
+      ]
+    },
+    {
+      "id": "card_international_affairs_asia_pacific_economic_cooperation_apec",
+      "category": "cat_regional_orgs",
+      "title": "Asia-Pacific Economic Cooperation (APEC)",
+      "type": "list",
+      "content": "APEC is a forum of Pacific Rim economies promoting free trade. It began in Canberra in November 1989 after Australian Prime Minister Bob Hawke proposed it; Gareth Evans chaired the first meeting. Members/economies listed (21): Australia, Brunei Darussalam, Canada, Chile, People's Republic of China, Hong Kong China, Indonesia, Japan, Republic of Korea, Malaysia, Mexico, New Zealand, Papua New Guinea, Peru, Philippines, Russia, Singapore, Chinese Taipei, Thailand, United States and Viet Nam. Singapore is headquarters; China is 2026 chair in the source table. India is not a member because it does not border the Pacific; it was invited as an observer in November 2011.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 3, 10",
+      "tags": [
+        "APEC",
+        "Asia Pacific",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_forum_for_india_pacific_islands_cooperation_fipic",
+      "category": "cat_regional_orgs",
+      "title": "Forum for India-Pacific Islands Cooperation (FIPIC)",
+      "type": "list",
+      "content": "FIPIC is a 2014 grouping between India and 14 Pacific Island nations: Cook Islands, Fiji, Kiribati, Marshall Islands, Micronesia, Nauru, Niue, Samoa, Solomon Islands, Palau, Papua New Guinea, Tonga, Tuvalu and Vanuatu. The first annual summit was conceptualised at a 2014 meeting in Fiji. Cooperation includes blue economy, energy, mining, IT, healthcare, fishing and marine research; members support ISRO by helping monitor Indian rocket launches. The table lists India and a rotating host nation as chairs.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 3-4, 10",
+      "tags": [
+        "FIPIC",
+        "Pacific Islands",
+        "India"
+      ]
+    },
+    {
+      "id": "card_international_affairs_brics_members_and_partner_countries",
+      "category": "cat_regional_orgs",
+      "title": "BRICS: members and partner countries",
+      "type": "list",
+      "content": "“BRIC” was coined by Jim O'Neill in 2001 for Brazil, Russia, India and China; coordination began in 2006, the first summit was in 2009, and South Africa joined in 2010. The source's 2026 table lists 11 members: Brazil, China, Egypt, Ethiopia, India, Indonesia, Iran, Russia, Saudi Arabia, South Africa and UAE. It lists 10 partner countries: Belarus, Bolivia, Cuba, Kazakhstan, Malaysia, Nigeria, Thailand, Uganda, Uzbekistan and Vietnam. Shanghai is the NDB headquarters shown in the table; India is chair in 2026. The PDF states BRICS accounts for 42% of world population and about 20% of global GDP.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 5-6, 10",
+      "tags": [
+        "BRICS",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_new_development_bank_ndb",
+      "category": "cat_regional_orgs",
+      "title": "New Development Bank (NDB)",
+      "type": "concept",
+      "content": "The New Development Bank, formerly BRICS Development Bank, was created at the 2014 Fortaleza Summit to finance infrastructure and sustainable-development projects in BRICS and other developing economies. It began with US$50 billion capital, with Brazil, Russia, India, China and South Africa each contributing US$10 billion; planned capital was US$100 billion. The source table places its headquarters in Shanghai.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 5, 10-11",
+      "tags": [
+        "NDB",
+        "BRICS",
+        "development finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_brics_contingent_reserve_arrangement_cra",
+      "category": "cat_regional_orgs",
+      "title": "BRICS Contingent Reserve Arrangement (CRA)",
+      "type": "concept",
+      "content": "The BRICS Contingent Reserve Arrangement is a US$100 billion mechanism created in 2014 to provide emergency liquidity to members during global financial or currency crises. It is jointly managed by member countries through their central banks and finance ministries and is described as an alternative to IMF support.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 10-11",
+      "tags": [
+        "CRA",
+        "BRICS",
+        "finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_opec_and_opec",
+      "category": "cat_regional_orgs",
+      "title": "OPEC and OPEC+",
+      "type": "list",
+      "content": "OPEC was established at the 1960 Baghdad Conference by Iran, Iraq, Kuwait, Saudi Arabia and Venezuela to coordinate petroleum policy and stabilise oil markets. Headquarters: Vienna. Its table says 11 members but the printed list includes Algeria, Republic of the Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, Venezuela and UAE; a note says UAE announced withdrawal in April 2026. OPEC+ began in 2016 and adds 10 oil-producing countries: Russia, Azerbaijan, Kazakhstan, Bahrain, Brunei, Malaysia, Mexico, Oman, South Sudan and Sudan.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 7-8, 11",
+      "tags": [
+        "OPEC",
+        "OPEC+",
+        "oil"
+      ]
+    },
+    {
+      "id": "card_international_affairs_organization_for_economic_cooperation_and_development_oecd",
+      "category": "cat_regional_orgs",
+      "title": "Organization for Economic Cooperation and Development (OECD)",
+      "type": "list",
+      "content": "OECD was founded in 1961 in Paris to promote economic progress and world trade. It evolved from the OEEC (1948), which implemented Europe's Marshall Plan. It has 38 members: Australia, Austria, Belgium, Canada, Chile, Colombia, Costa Rica, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Japan, Korea, Latvia, Lithuania, Luxembourg, Mexico, Netherlands, New Zealand, Norway, Poland, Portugal, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Türkiye, United Kingdom and United States. The source says most members are high-income economies with very high HDI; Costa Rica joined in May 2021.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 4, 12",
+      "tags": [
+        "OECD",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_g7",
+      "category": "cat_regional_orgs",
+      "title": "G7",
+      "type": "list",
+      "content": "The G7 is an informal finance group established in 1975 for economic cooperation among industrialised nations. Members: Canada, France, Germany, Italy, Japan, United Kingdom and United States. Russia's participation was suspended in 2014, returning G8 to G7; G8 existed from 1997 to 2014. The EU is a full “non-enumerated member” but is not counted in the group's name or leadership rotation. The source says the host nation is France in 2026; G7 has no permanent secretariat and uses rotating presidencies.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 5, 13-14",
+      "tags": [
+        "G7",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_g20",
+      "category": "cat_regional_orgs",
+      "title": "G20",
+      "type": "list",
+      "content": "G20 is a forum for governments and central-bank governors from 20 major economies, founded in 1999 to discuss policies supporting international financial stability. The source table lists 19 countries plus the EU and African Union: Argentina, Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Republic of Korea, Mexico, Russia, Saudi Arabia, South Africa, Türkiye, United Kingdom and United States, plus EU and AU (added in 2023). The source lists the US as 2026 chair. Like G7, it has no permanent secretariat; the rotating host manages and funds the year's agenda and logistics.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 5, 13-14",
+      "tags": [
+        "G20",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_group_of_77_and_south_south_cooperation",
+      "category": "cat_regional_orgs",
+      "title": "Group of 77 and South-South cooperation",
+      "type": "concept",
+      "content": "G77 was established on 15 June 1964 at the end of UNCTAD's first session in Geneva to advance developing countries' collective economic interests and negotiating capacity. Its first meeting in Algiers in 1967 adopted the Charter of Algiers. Although membership grew to 134, the name remained. Liaison offices are listed in Geneva (UNCTAD), Nairobi (UNEP), Paris (UNESCO), Rome (FAO/IFAD), Vienna (UNIDO) and Washington, D.C. (G24 at IMF/World Bank); Uruguay is chair in the source table. South-South cooperation enables developing countries to share knowledge, technology and solutions; the 1978 Buenos Aires Plan of Action (BAPA) formalised technical cooperation and was adopted by 138 UN members. Triangular cooperation pairs two Southern partners with one Northern country or organisation. UNOSSC, hosted by UNDP since 1974, coordinates South-South and triangular cooperation.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 5, 14-15",
+      "tags": [
+        "G77",
+        "South-South cooperation",
+        "BAPA"
+      ]
+    },
+    {
+      "id": "card_international_affairs_world_economic_forum_wef",
+      "category": "cat_regional_orgs",
+      "title": "World Economic Forum (WEF)",
+      "type": "fact",
+      "content": "WEF was established in 1971 as the non-profit European Management Forum and became the World Economic Forum in 1987, broadening its role as a dialogue platform. It convenes business, political and intellectual leaders to improve global conditions. Reports listed: Global Risks Report, Global Competitiveness Report and Global Gender Gap Report. The table gives Geneva as headquarters.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 6, 15",
+      "tags": [
+        "WEF",
+        "reports"
+      ]
+    },
+    {
+      "id": "card_international_affairs_the_australia_group",
+      "category": "cat_regional_orgs",
+      "title": "The Australia Group",
+      "type": "concept",
+      "content": "The Australia Group is an informal export-control forum established in 1985 after Iraq's 1984 use of chemical weapons. Members harmonise export controls to prevent materials being used for chemical or biological weapons programmes; it meets annually. India became its 43rd member in 2018. Members listed: Argentina, Australia, Austria, Belgium, Bulgaria, Canada, Croatia, Czech Republic, Denmark, Estonia, European Union, Finland, France, Germany, Greece, Hungary, Iceland, India, Ireland, Italy, Japan, Latvia, Lithuania, Luxembourg, Malta, Mexico, Netherlands, New Zealand, Norway, Poland, Portugal, Republic of Cyprus, Republic of Korea, Republic of Türkiye, Romania, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom and United States.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 6-7, 15",
+      "tags": [
+        "Australia Group",
+        "export controls",
+        "membership"
+      ]
+    },
+    {
+      "id": "card_international_affairs_asian_infrastructure_investment_bank_aiib",
+      "category": "cat_regional_orgs",
+      "title": "Asian Infrastructure Investment Bank (AIIB)",
+      "type": "concept",
+      "content": "AIIB began operations in January 2016 to finance Asian infrastructure and improve social and economic outcomes. It describes its approach as “lean, clean and green.” The source says China provides 30% of capital and is the largest shareholder; India is second largest; the US and Japan are not members. The table lists 106 full members and 5 prospective members (111 countries overall); prospective members are Lebanon, Bolivia, Colombia, Nigeria and Venezuela. Headquarters: Beijing.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 7, 15-16",
+      "tags": [
+        "AIIB",
+        "membership",
+        "development finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_asian_development_bank_adb",
+      "category": "cat_regional_orgs",
+      "title": "Asian Development Bank (ADB)",
+      "type": "fact",
+      "content": "ADB was established in 1966 and headquartered in Manila. Conceived in the early 1960s as an Asian institution for regional growth and cooperation, it provides member countries loans, technical assistance and grants. The table lists 69 countries, including 50 from the region.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 7, 16",
+      "tags": [
+        "ADB",
+        "development finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_european_bank_for_reconstruction_and_development_ebrd",
+      "category": "cat_regional_orgs",
+      "title": "European Bank for Reconstruction and Development (EBRD)",
+      "type": "fact",
+      "content": "EBRD was founded in 1991 and is headquartered in London. Created after communism's collapse in Eastern Europe, it supports businesses and economies through investment, business services and high-level policy reform. The source table lists 77 countries plus the EU and European Investment Bank.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 7, 16",
+      "tags": [
+        "EBRD",
+        "development finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_indian_ocean_rim_association_iora",
+      "category": "cat_regional_orgs",
+      "title": "Indian Ocean Rim Association (IORA)",
+      "type": "list",
+      "content": "IORA was established on 7 March 1997 for cooperation and sustainable development in the Indian Ocean region; its vision followed Nelson Mandela's 1995 visit to India. Members (23): Australia, Bangladesh, Comoros, France, India, Indonesia, Iran, Kenya, Madagascar, Malaysia, Maldives, Mauritius, Mozambique, Oman, Seychelles, Singapore, Somalia, South Africa, Sri Lanka, Tanzania, Thailand, United Arab Emirates and Yemen. Headquarters: Mauritius. India is chair for 2025-27 in the source table. The Council of (Foreign) Ministers is the highest decision-making body; it normally meets annually and elects Chair and Vice-Chair for two years.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 8-10",
+      "tags": [
+        "IORA",
+        "membership",
+        "Indian Ocean"
+      ]
+    },
+    {
+      "id": "card_international_affairs_non_aligned_movement_nam",
+      "category": "cat_regional_orgs",
+      "title": "Non-Aligned Movement (NAM)",
+      "type": "concept",
+      "content": "NAM was established in 1961 to keep developing countries independent of Western and Eastern power blocs during the Cold War. Its Coordinating Bureau is at UN headquarters in New York. V. K. Krishna Menon first used “Non-Aligned” at the UN in 1953. Founders listed: Jawaharlal Nehru, Sukarno, Gamal Abdel Nasser, Kwame Nkrumah and Josip Broz Tito. Panchsheel principles: mutual respect for sovereignty and territorial integrity; non-aggression; non-interference; equality and mutual benefit; peaceful coexistence. First conference: Belgrade, Serbia, 1961; a 60th-anniversary commemorative meeting was held there in October 2021.",
+      "source": "Regional_Organization_lyst1780574432843.pdf, Pages 12-13",
+      "tags": [
+        "NAM",
+        "Panchsheel"
+      ]
+    },
+    {
+      "id": "card_international_affairs_environment_bodies_named_in_the_treaty_notes",
+      "category": "cat_treaties",
+      "title": "Environment bodies named in the treaty notes",
+      "type": "list",
+      "content": "UNEP coordinates UN environmental activities and assists developing countries with environmentally sound policies; it began in 1972 and is headquartered in Nairobi. IPCC is a scientific and intergovernmental body under the UN, formed by UNEP and WMO and headquartered in Geneva. UNCED, also called the 1992 Rio Earth Summit, led to Agenda 21 and two legally binding agreements: UNFCCC and the Convention on Biological Diversity.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Pages 1-2",
+      "tags": [
+        "UNEP",
+        "IPCC",
+        "UNCED"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_framework_convention_on_climate_change_unfccc",
+      "category": "cat_treaties",
+      "title": "UN Framework Convention on Climate Change (UNFCCC)",
+      "type": "fact",
+      "content": "UNFCCC was adopted at UN headquarters in New York on 9 May 1992. Parties meet annually at Conferences of the Parties (COP) to assess climate progress. At COP26 in Glasgow, India adopted the “Panchsheel” climate targets listed in the source: 500 GW non-fossil capacity by 2030; 50% of energy requirements from renewables by 2030; cut projected carbon emissions by 1 billion tonnes by 2030; reduce GDP carbon intensity 45% below 2005 by 2030; net-zero emissions by 2070.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 2",
+      "tags": [
+        "UNFCCC",
+        "climate change",
+        "India"
+      ]
+    },
+    {
+      "id": "card_international_affairs_kyoto_protocol_and_doha_amendment",
+      "category": "cat_treaties",
+      "title": "Kyoto Protocol and Doha Amendment",
+      "type": "fact",
+      "content": "The Kyoto Protocol was concluded in 1997 in Kyoto, Japan, and set binding greenhouse-gas reduction obligations for developed countries for 2008-2012. It entered into force on 16 February 2005 and its original period ended in 2012. The 2012 Doha Amendment created a second period (2013-2020); it entered into force on 31 December 2020 after 147 parties had approved it by 28 October 2020, after the covered period was already ending.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Pages 2-3",
+      "tags": [
+        "Kyoto Protocol",
+        "climate change"
+      ]
+    },
+    {
+      "id": "card_international_affairs_paris_agreement_and_national_contributions",
+      "category": "cat_treaties",
+      "title": "Paris Agreement and national contributions",
+      "type": "concept",
+      "content": "Adopted in 2015 and in force from 4 November 2016, the Paris Agreement aims to keep warming well below 2°C above pre-industrial levels, pursue 1.5°C, reduce emissions and support adaptation. Countries set and report their own climate-action targets (NDCs), expected to become more ambitious. The source's India table compares 2015 INDC, 2022 updated NDC, 2026-approved 2031-35 NDC and reported progress: emissions-intensity goals 33-35%, then 45%, then 47% below 2005; non-fossil power capacity goals 40%, 50%, then 60%; forest/tree carbon sink goals 2.5-3.0 billion tonnes CO2-equivalent, maintained in 2022, then enhanced to 3.5-4.0 billion tonnes. It reports early achievement progress, including 52% non-fossil capacity by early 2026 and 2.29 billion tonnes of additional sink by 2021. Long-term net-zero target: 2070. The PDF notes criticism that promises are largely voluntary and cites a UNEP estimate that 2016 targets could still mean around 3°C warming.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Pages 3-4",
+      "tags": [
+        "Paris Agreement",
+        "NDC",
+        "climate change",
+        "India"
+      ]
+    },
+    {
+      "id": "card_international_affairs_global_environment_facility_gef",
+      "category": "cat_treaties",
+      "title": "Global Environment Facility (GEF)",
+      "type": "fact",
+      "content": "GEF was established ahead of the 1992 Rio Earth Summit and is a financial mechanism for six conventions listed in the source: Convention on Biological Diversity; Minamata Convention on Mercury; Stockholm Convention on Persistent Organic Pollutants; UN Convention to Combat Desertification; UNFCCC; and Agreement on Marine Biological Diversity of Areas Beyond National Jurisdiction. Headquarters: Washington, D.C.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 4",
+      "tags": [
+        "GEF",
+        "environment finance"
+      ]
+    },
+    {
+      "id": "card_international_affairs_convention_on_biological_diversity_cbd",
+      "category": "cat_treaties",
+      "title": "Convention on Biological Diversity (CBD)",
+      "type": "fact",
+      "content": "CBD was adopted on 22 May 1992 at the Nairobi Conference for the Adoption of the Agreed Text and opened for signature at the Rio Earth Summit on 5 June 1992. It entered into force on 29 December 1993. The source identifies the Cartagena Protocol, Nagoya Protocol and Aichi Biodiversity Targets as instruments under the Convention.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Pages 4-5",
+      "tags": [
+        "CBD",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "card_international_affairs_cartagena_protocol_on_biosafety",
+      "category": "cat_treaties",
+      "title": "Cartagena Protocol on Biosafety",
+      "type": "concept",
+      "content": "The Cartagena Protocol is a biosafety agreement under the CBD. Adopted on 29 January 2000 and in force from 11 September 2003, it seeks safe handling of living modified organisms so they do not harm biodiversity or human health. The PDF's example is modified fish released into rivers that might outcompete native species or disrupt ecosystems.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 5",
+      "tags": [
+        "Cartagena Protocol",
+        "biosafety"
+      ]
+    },
+    {
+      "id": "card_international_affairs_nagoya_protocol_on_access_and_benefit_sharing",
+      "category": "cat_treaties",
+      "title": "Nagoya Protocol on Access and Benefit-sharing",
+      "type": "concept",
+      "content": "The Nagoya Protocol was adopted on 29 October 2010 at CBD COP10 in Nagoya, Japan, and entered into force on 12 October 2014. It aims to ensure countries and communities sharing genetic resources receive a fair share of benefits from their use, such as profits, technology or research support from medicines or cosmetics made with their plants.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 5",
+      "tags": [
+        "Nagoya Protocol",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "card_international_affairs_aichi_biodiversity_targets",
+      "category": "cat_treaties",
+      "title": "Aichi Biodiversity Targets",
+      "type": "list",
+      "content": "The 20 Aichi Biodiversity Targets were adopted in 2010 under the CBD Strategic Plan for Biodiversity 2011-2020. They aimed to protect biodiversity, reduce environmental damage and ensure sustainable use by 2020. Countries were expected to prepare national biodiversity targets and action plans (NBSAPs).",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 5",
+      "tags": [
+        "Aichi Targets",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "card_international_affairs_vienna_convention_and_montreal_protocol",
+      "category": "cat_treaties",
+      "title": "Vienna Convention and Montreal Protocol",
+      "type": "comparison",
+      "content": "The 1985 Vienna Convention is a framework for international ozone-layer protection but has no binding CFC-reduction targets. The 1987 Montreal Protocol supplies legally binding phase-out obligations for ozone-depleting substances such as CFCs; the PDF calls it the only UN treaty ratified by nearly every country. The 2016 Kigali Amendment aims to phase out 85% of HFCs by 2045; projected global HFC use decline is 80-85% by 2047.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 6",
+      "tags": [
+        "ozone layer",
+        "Montreal Protocol"
+      ]
+    },
+    {
+      "id": "card_international_affairs_ramsar_convention_on_wetlands",
+      "category": "cat_treaties",
+      "title": "Ramsar Convention on Wetlands",
+      "type": "fact",
+      "content": "The Ramsar Convention (Convention on Wetlands of International Importance especially as Waterfowl Habitat) promotes wetland conservation and wise use. It was adopted on 2 February 1971 in Ramsar, Iran; World Wetlands Day is observed on 2 February. Secretariat coordination is based at IUCN headquarters in Gland, Switzerland; UNESCO is the depositary. The Montreux Record lists wetlands harmed by human activity; the source names Keoladeo National Park and Loktak Lake in India.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 6",
+      "tags": [
+        "Ramsar",
+        "wetlands"
+      ]
+    },
+    {
+      "id": "card_international_affairs_cites",
+      "category": "cat_treaties",
+      "title": "CITES",
+      "type": "fact",
+      "content": "The Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) entered into force on 1 July 1975. It ensures international trade in wild animals, plants and their products does not threaten species survival. It uses import/export/re-export permits and requires each member to appoint management and scientific authorities. UNEP administers CITES.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Pages 6-7",
+      "tags": [
+        "CITES",
+        "wildlife trade"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_union_for_conservation_of_nature_iucn",
+      "category": "cat_treaties",
+      "title": "International Union for Conservation of Nature (IUCN)",
+      "type": "fact",
+      "content": "IUCN was formed in 1948 and is headquartered in Gland, Switzerland. It is a membership union of governments and civil-society organizations. It publishes the IUCN Red List of Threatened Species, with categories listed in the source including near threatened, vulnerable, endangered, critically endangered and extinct.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 7",
+      "tags": [
+        "IUCN",
+        "Red List"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_convention_to_combat_desertification_unccd",
+      "category": "cat_treaties",
+      "title": "UN Convention to Combat Desertification (UNCCD)",
+      "type": "fact",
+      "content": "The UNCCD was adopted in 1994 to combat desertification, land degradation and drought, which threaten livelihoods, food security and sustainable development.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 7",
+      "tags": [
+        "UNCCD",
+        "desertification"
+      ]
+    },
+    {
+      "id": "card_international_affairs_stockholm_convention_on_persistent_organic_pollutants",
+      "category": "cat_treaties",
+      "title": "Stockholm Convention on Persistent Organic Pollutants",
+      "type": "fact",
+      "content": "Adopted in 2001 in Stockholm and in force from 2004, the Convention protects human health and the environment from persistent organic pollutants that remain for long periods, spread widely, accumulate in living organisms and cause harmful effects.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 7",
+      "tags": [
+        "Stockholm Convention",
+        "persistent organic pollutants"
+      ]
+    },
+    {
+      "id": "card_international_affairs_basel_convention_on_hazardous_waste",
+      "category": "cat_treaties",
+      "title": "Basel Convention on hazardous waste",
+      "type": "fact",
+      "content": "The Basel Convention was adopted on 22 March 1989 and entered into force on 5 May 1992. It regulates the transboundary movement and disposal of hazardous waste to protect human health and the environment.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 7",
+      "tags": [
+        "Basel Convention",
+        "hazardous waste"
+      ]
+    },
+    {
+      "id": "card_international_affairs_rotterdam_convention",
+      "category": "cat_treaties",
+      "title": "Rotterdam Convention",
+      "type": "fact",
+      "content": "Adopted in 1998, the Rotterdam Convention promotes shared responsibility and information exchange in international trade in hazardous chemicals and pesticides, helping countries protect human health and the environment.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 7",
+      "tags": [
+        "Rotterdam Convention",
+        "chemicals"
+      ]
+    },
+    {
+      "id": "card_international_affairs_sendai_framework_for_disaster_risk_reduction",
+      "category": "cat_treaties",
+      "title": "Sendai Framework for Disaster Risk Reduction",
+      "type": "fact",
+      "content": "The Sendai Framework 2015-2030 was adopted on 18 March 2015 at the Third UN World Conference on Disaster Risk Reduction in Sendai, Japan. It seeks to reduce disaster risk and minimize losses to lives, livelihoods, health and economic, social, cultural and environmental assets.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 8",
+      "tags": [
+        "Sendai Framework",
+        "disaster risk"
+      ]
+    },
+    {
+      "id": "card_international_affairs_wassenaar_arrangement",
+      "category": "cat_treaties",
+      "title": "Wassenaar Arrangement",
+      "type": "fact",
+      "content": "Formally established in July 1996, the Wassenaar Arrangement promotes responsibility and transparency in exports of conventional weapons and dual-use goods and technologies, and aims to prevent destabilizing accumulations.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 8",
+      "tags": [
+        "Wassenaar Arrangement",
+        "export controls"
+      ]
+    },
+    {
+      "id": "card_international_affairs_missile_technology_control_regime_mtcr",
+      "category": "cat_treaties",
+      "title": "Missile Technology Control Regime (MTCR)",
+      "type": "fact",
+      "content": "The MTCR is an informal arrangement to prevent the spread of missiles and related technologies capable of delivering weapons of mass destruction. The source says it was formed in 1987 by the G7 countries and that India joined in 2016.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 8",
+      "tags": [
+        "MTCR",
+        "missile technology"
+      ]
+    },
+    {
+      "id": "card_international_affairs_treaty_on_the_non_proliferation_of_nuclear_weapons_npt",
+      "category": "cat_treaties",
+      "title": "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+      "type": "concept",
+      "content": "The NPT was adopted on 12 June 1968 at the UN in New York and entered into force on 5 March 1970. Its three pillars are non-proliferation of nuclear weapons, nuclear disarmament and peaceful use of nuclear energy. The source notes that India is not a party.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 8",
+      "tags": [
+        "NPT",
+        "nuclear weapons"
+      ]
+    },
+    {
+      "id": "card_international_affairs_treaty_on_the_prohibition_of_nuclear_weapons_tpnw",
+      "category": "cat_treaties",
+      "title": "Treaty on the Prohibition of Nuclear Weapons (TPNW)",
+      "type": "fact",
+      "content": "Approved by the UN in 2017 and in force from 22 January 2021, the TPNW prohibits nuclear weapons and related activities and seeks disarmament while reducing humanitarian and environmental risks.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 8",
+      "tags": [
+        "TPNW",
+        "nuclear weapons"
+      ]
+    },
+    {
+      "id": "card_international_affairs_comprehensive_nuclear_test_ban_treaty_ctbt",
+      "category": "cat_treaties",
+      "title": "Comprehensive Nuclear-Test-Ban Treaty (CTBT)",
+      "type": "fact",
+      "content": "Opened for signature in September 1996, the CTBT prohibits nuclear weapon test explosions and other nuclear explosions anywhere, aiming to prevent weapons development and promote nuclear disarmament.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Pages 8-9",
+      "tags": [
+        "CTBT",
+        "nuclear testing"
+      ]
+    },
+    {
+      "id": "card_international_affairs_coalition_for_disaster_resilient_infrastructure_cdri",
+      "category": "cat_treaties",
+      "title": "Coalition for Disaster Resilient Infrastructure (CDRI)",
+      "type": "fact",
+      "content": "India launched the CDRI at the UN Climate Action Summit on 23 September 2019. It promotes infrastructure systems resilient to climate and disaster risks and supports sustainable development. Its Secretariat is in New Delhi.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 9",
+      "tags": [
+        "CDRI",
+        "disaster resilience"
+      ]
+    },
+    {
+      "id": "card_international_affairs_international_solar_alliance_isa",
+      "category": "cat_treaties",
+      "title": "International Solar Alliance (ISA)",
+      "type": "fact",
+      "content": "India and France launched the ISA in Paris on 30 November 2015. It addresses shared challenges in scaling solar energy among solar-resource-rich countries located fully or partly between the Tropics of Cancer and Capricorn. Its headquarters is at the National Institute of Solar Energy Campus in Gurugram; the PDF describes it as the first treaty-based intergovernmental organization based in India.",
+      "source": "Treaties_and_Conventions_lyst1780574453793.pdf, Page 9",
+      "tags": [
+        "ISA",
+        "solar energy"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_international_decades",
+      "category": "cat_observances",
+      "title": "UN international decades",
+      "type": "list",
+      "content": "UN International Decades and\nImportant Days\nUN International Decades\nUN International Years\nUN International Days\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nUN International Decades\nYears Decade\n20102020 UN Decade for Fight Against Desertification\n20112020 UN Decade on Biodiversity\n20112020 First UN Decade of Action for Road Safety\n20132022 UNESCO International Decade for Rapproachment of Cultures\n20142024 UN Decade of Sustainable Energy for All\n20152024 1st International Decade for People of African Descent\n20162025 United Nations Decade of Action on Nutrition (extended to 2030\n20182028 International Decade for Action \"Water for Sustainable Development\"\n20192028 United Nations Decade of Family Farming\n20202030 Decade of Action for Achieving 2030 Sustainable Development Goals\nUN International Decades and Important Days 1",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 1",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_international_decades_and_years",
+      "category": "cat_observances",
+      "title": "UN international decades and years",
+      "type": "list",
+      "content": "Years Decade\n20212030 International Decade of Ocean Science for Sustainable Development\n20212030 United Nations Decade on Ecosystem Restoration\n20212030 UN Decade of Healthy Ageing\n20212030 Second UN Decade of Action for Road Safety\n20212030 Fourth International Decade for the Eradication of Colonialism\n20222032 International Decade of Indigenous Languages\n20242033 International Decade of Sciences for Sustainable Development\n20252034 Decade of Action for Cryospheric Sciences\n20252034 2nd International Decade for People of African Descent\n20252034 United Nations Decade on Combating Sand and Dust Storms\n20262035 United Nations Decade of Sustainable Transport\nUnited Nations Decade for Afforestation and Reforestation in line with\n20272036\nSustainable Forest Management\nUN International Years\nYear Name of the Year\n2016 International Year of Pulses\n2016 International Year of Camelids\n2019 International Year of Indigenous Languages\n2020 International Year of Plant Health\n2020 Year of Tourism and Rural Development (by UNWTO\n2020 Year of Nurse and Midwife (by WHO)\n2021 UN International Year of Fruits and Vegetables\n2021 International Year for the Elimination of Child Labour\n2021 International Year of Peace and Trust\n2021 International Year of Creative Economy for Sustainable Development\n2021 SCO Year of Culture\n2022 International Year of Artisanal Fisheries and Aquaculture\nInternational Year of Basic Sciences for Sustainable Development July 2022 to July\n2022\n2023\n2022 International Year of Glass\nUN International Decades and Important Days 2",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 2",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_un_international_years_and_january_observances",
+      "category": "cat_observances",
+      "title": "UN international years and January observances",
+      "type": "list",
+      "content": "Year Name of the Year\n2022 International Year of Sustainable Mountain Development\n2023 International Year of Millets\n2023 International Year of Dialogue as a Guarantee of Peace\n2024 International Year of Camelids\n2025 International Year of Glaciers' Preservation\n2025 International Year of Quantum Science and Technology\n2025 International Year of Cooperatives\n2026 International Year of Rangelands and Pastoralists\n2026 International Year of the Woman Farmer\n2026 International Year of Volunteers for Sustainable Development\n2027 International Year of Sustainable and Resilient Tourism\n2029 International Year of Asteroid Awareness and Planetary Defence\nUN International Days\nJanuary\nDate Name of the Day\n10th January World Hindi Day\n12th January National Youth Day\n15th January Army Day\n24th January International Day of Education 1st time celebrated in 2019 by UNESCO\n24th January National Girl Child Day\n25th January National Tourism Day\n25th January National Votersʼ Day\n26th January Indiaʼs Republic Day\n26th January International Day of Clean Energy\n26th January International Customs Day\n27th January International Holocaust Remembrance Day\n28th January International Day of Peaceful Coexistence\n30th January Leprosy Prevention Day\n30th January Sarvodaya Day\nUN International Decades and Important Days 3",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 3",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_february_and_march_observances",
+      "category": "cat_observances",
+      "title": "February and March observances",
+      "type": "list",
+      "content": "Date Name of the Day\n30th January World Neglected Tropical Diseases Day 1st time in 2020\nFebruary\nDate Name of the Day\n4th February World Cancer Day\n4th February International Day of Human Fraternity 1st time celebrated in 2021\n10th February World Pulses Day 1st time celebrated in 2019\n10th February International Day of the Arabian Leopard\n13th February World Radio Day\n21st February International Mother Language Day\n28th February National Science Day\nMarch\nDate Name of the Day\n1st March World Seagrass Day\n3rd March World Wildlife Day\n8th March International Womenʼs Day\nUN Day for Womenʼs Rights and\n8th March\nInternational Peace\n2nd Thursday of\nMarch 14th March World Kidney Day\n2019\nInternational Commonwealth\n11th March\nDay\nIndia observes the\n11th March\nCommonwealth Day on May 24\n15th March World Consumer Rights Day\n20th March World Disabled Day\n20th March International Day of Happiness\n20th March World Sparrow Day\n21st March World Forestry Day\n21st March International Day for the\nElimination of Racial\nUN International Decades and Important Days 4",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 4",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_april_and_may_observances",
+      "category": "cat_observances",
+      "title": "April and May observances",
+      "type": "list",
+      "content": "Date Name of the Day\nDiscrimination\n21st March World Poetry Day\n22nd March World Water Day\n23rd March World Meteorological Day\n24th March World TB Day\nEpilepsy Awareness Day or\n26th March\nWorld Purple Day\n30th March International Day of Zero Waste\nApril\nDate Name of the Day\n2nd April World Autism Awareness Day\n5th April National Maritime Day\n5th April UN International Day of Conscience\n7th April World Health Day\n14th April Ambedkarʼs Birth Anniversary\n14th April World Chagas Disease Day\n17th April World Hemophilia Day\n18th April World Heritage Day\n19th April World Liver Day\n22nd April Mother Earth Day\n24th April Panchayat Divas\n25th April World Malaria Day\n26th April World Intellectual Property Day\n2430th April World Immunization Week\nMay\nDate Name of the Day\n1st May International Labour Day May Day)\n3rd May World Press Freedom Day\n5th May International Day of Midwives\n8th May World Thalassaemia Day\nUN International Decades and Important Days 5",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 5",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_june_and_july_observances",
+      "category": "cat_observances",
+      "title": "June and July observances",
+      "type": "list",
+      "content": "Date Name of the Day\n11th May National Technology Day\n12th May International Day of the Nurse\n16th May National Dengue Day\n17th May World Hypertension Day\n18th May World AIDS Vaccine Day / HIV Vaccine Awareness Day\n20th May World Bee Day\n21st May Anti-Terrorism Day\n22nd May International Day of Biological Diversity\n24th May International Day of the Markhor\n25th May World Thyroid Day\n25th May World Football Day\n28th May World Hunger Day\n28th May International Day of Action for Womenʼs Health\n29th May International Day of UN Peacekeepers\n31st May No Tobacco / No Sm\nJune\nDate Name of the Day\n5th June World Environment Day\n7th June World Food Safety Day 1st time celebrated in 2019\n8th June World Oceans Day\n10th June International Day for Dialogue among Civilizations\n12th June World Day Against Child Labour\n16th June International Day of Family Remittances\n18th June International Day for Countering Hate Speech\n17th June World Day to Combat Desertification and Drought\n20th June World Refugee Day\n21st June International Day of Yoga\n21st June World Hydrography Day\n23rd June UN Public Service Day\n24th June International Day of Women in Diplomacy\n25th June World Vitiligo Day\nUN International Decades and Important Days 6",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 6",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_august_and_september_observances",
+      "category": "cat_observances",
+      "title": "August and September observances",
+      "type": "list",
+      "content": "Date Name of the Day\n26th June International Day Against Drug Abuse and Illicit Trafficking\n27th June MSME Day\n29th June National Statistics Day\nJuly\nDate Name of the Day\n6th July World Zoonoses Day\n11th July World Population Day\n15th July World Youth Skills Day\n18th July International Nelson Mandela Day\n20th July World Chess Day / International Chess Day 1st time in 2020\n28th July World Hepatitis Day\n28th July World Nature Conservation Day\n30th July International Day of Friendship\nAugust\nDate Name of the Day\n6th August World Peace Day\n6th August Hiroshima Day\n9th August International Day of the World's Indigenous Peoples\n12th August International Youth Day\n13th August World Organ Donation Day\n15th August Independence Day\n19th August World Humanitarian Day\n29th August National Sports Day\n29th August World Lake Day\n29th August International Day Against Nuclear Tests\nSeptember\nDate Name of the Day\n5th September Teacherʼs Day in India\n7th September International Day of Clean Air for Blue Skies 1st time in 2020\nUN International Decades and Important Days 7",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 7",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_october_observances",
+      "category": "cat_observances",
+      "title": "October observances",
+      "type": "list",
+      "content": "Date Name of the Day\n8th September International Literacy Day\n9th September International Day to Protect Education from Attack 1st time in 2020\n15th September International Day of Democracy\n16th September World Ozone Day\n18th September First Ever International Equal Pay Day\n21st September International Day of Peace\n21st September Alzheimerʼs Day\n24th September World Heart Day\n24th September World Maritime Day\n26th September World Environment Health Day\n27th September World Tourism Day\n29th September International Day of Awareness on Food Loss and Waste Reduction\nOctober\nDate Name of the Day\n1st October International Day for Older Persons\n2nd October International Day of Non-Violence\n4th October World Animal Welfare Day\n5th October World Habitat Day\n5th October World Teacherʼs Day\n8th October Indian Air Force Day\n10th October World Mental Health Day\n11th October International Day of Girl Child\n15th October International Day of Rural Women\n15th October National Women Farmer Day\n16th October World Food Day\n17th October International Day for Eradication of Poverty\n24th October UN Day\n31st October Rashtriya Ekta Diwas\nNovember\nUN International Decades and Important Days 8",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 8",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_november_and_december_observances",
+      "category": "cat_observances",
+      "title": "November and December observances",
+      "type": "list",
+      "content": "Date Name of the Day\n7th November National Cancer Awareness Day\n11th November National Education Day\n12th November World Pneumonia Day\n14th November World Diabetes Day\n16th November International Tolerance Day\n17th November National Journalism Day\n19th November Women's Entrepreneurship Day\n20th November World Children's Day\n21st November World Fisheries Day\n25th November International Day for Eliminating Violence Against Women\n26th November World Environment Protection Day\n26th November National Law Day\nDecember\nDate Name of the Day\n1st December AIDS Day\n2nd December National Pollution Control Day\n3rd December International Day of Persons with Disabilities\n4th December Indian Navy Day\n4th December International Day of Banks 1st time in December 2020\n5th December World Soil Day\n9th December Anti-Corruption Day\n10th December International Human Rights Day\n12th December International Universal Health Coverage Day\n14th December National Energy Conservation Day\n18th December International Migrants Day\n21st December World Meditation Day\n23rd December Kisan Divas\n27th December International Day of Epidemic Preparedness 1st time in 2020\nUN International Decades and Important Days 9",
+      "source": "737e2175_2a30_4701_8d2a_3833e38fe82c_UN_International_Decades_and_Important_Days__1__lyst1778738391057.pdf, Page 9",
+      "tags": [
+        "UN",
+        "international days",
+        "observances"
+      ]
+    },
+    {
+      "id": "card_international_affairs_joint_exercises_early_year_schedule",
+      "category": "cat_military",
+      "title": "Joint exercises: early-year schedule",
+      "type": "list",
+      "content": "Army\nS. No. Country Exercise\n1 Australia Ex AUSTRA HIND\n2 Bangladesh Ex SAMPRITI\n3 China Ex HAND IN HAND\n4 France Ex SHAKTI\n5 Indonesia Ex GARUDA SHAKTI\n6 Kazakhstan Ex PRABAL DOSTYK\n7 Kyrgyzstan Ex KHANJAR\n8 Maldives Ex EKUVERIN\n9 Mongolia Ex NOMADIC ELEPHANT\n10 Myanmar IMBEX\n11 Nepal Ex SURYA KIRAN\n12 Oman AL NAGAH\n13 Russia Ex INDRA\n14 Seychelles Ex LAMITIYE\n15 Sri Lanka Ex MITRA SHAKTI\n16 Thailand Ex MAITREE\n17 UK Ex AJEYA WARRIOR\n18 USA Ex YUDH ABHAYAS & Ex VAJRA PRAHAR\n19 Vietnam VINBAX\nNavy\nS. No. Country Exercise\n1 Australia AUSINDEX\n2 Bangladesh INBN CORPAT\n3 Brazil & South Africa IBSAMAR\n4 France VARUNA\nJoint Military Exercises of India 1",
+      "source": "Joint_military_exercises__lyst1779023319100.pdf, Page 1",
+      "tags": [
+        "India",
+        "military exercises"
+      ]
+    },
+    {
+      "id": "card_international_affairs_joint_exercises_2025_schedule",
+      "category": "cat_military",
+      "title": "Joint exercises: 2025 schedule",
+      "type": "list",
+      "content": "S. No. Country Exercise\n5 Indonesia INDINDO CORPAT & INDINDO BILAT\n6 Malaysia INMN Table Top Ex\n7 Myanmar IMCOR & INMN BILAT\n8 Oman Naseem-al-Bahr\n9 Russia INDRA NAVY\n10 Sri Lanka SLINEX\n11 Singapore SIMBEX\n12 Thailand INDOTHAI CORPAT\n13 UAE INUAE BILAT\n14 UK KONKAN\n15 USA MALABAR & RIMPAC Multilateral)\nAir Force\nS. No. Country Exercise\n1 Bangladesh Table Top Ex\n2 Israel Ex Blue Flag\n3 Oman Ex EASTERN BRIDGE\n4 Russia Ex INDRA\n5 Singapore JOINT MILITARY TRAINING\n6 Thailand Ex SIAM BHARAT\n7 UAE DESERT EAGLE\n8 UK INDRADHANUSH\n9 USA RED FLAG\nMultinational Air Ex Samvedna with Bangladesh, Nepal, Sri Lanka,\nExercise UAE\nSource: PIB\nIndiaʼs Exercises Held in Last One Year (Mayʼ25\n- ʼ26)\nPartner Name of the\nArmed Force Venue Date\nCountry(ies) Exercise\nMultinational Desert Flag 10th Al Dhafra Air 21 Apr – 08 May\nIndian Air Force\nUAE-led) Edition) Base, UAE 2025\nJoint Military Exercises of India 2",
+      "source": "Joint_military_exercises__lyst1779023319100.pdf, Page 2",
+      "tags": [
+        "India",
+        "military exercises"
+      ]
+    },
+    {
+      "id": "card_international_affairs_joint_exercises_late_2025_to_february_2026",
+      "category": "cat_military",
+      "title": "Joint exercises: late 2025 to February 2026",
+      "type": "list",
+      "content": "Partner Name of the\nArmed Force Venue Date\nCountry(ies) Exercise\nNomadic\nUlaanbaatar, 31 May – 13 Jun\nIndian Army Mongolia Elephant 17th\nMongolia 2025\nedition)\n26 May – 10 Jun\n2025 (concluded at\nthe Garud\nIndian Air Force Tiger Claw-25 Various locations\nUnited States Regimental Training\nIAF 1st Edition) in north India\nCentre\nChandinagar, Uttar\nPradesh)\nYudh Abhyas Fort Wainwright,\nIndian Army United States 0114 Sep 2025\n21st edition) Alaska, USA\nAUSTRAHIND\nIndian Army Australia Perth, Australia Oct 2025\n4th Edition)\nHeld across the\nIndian Navy Tri-Services creek and desert\nConducted in early\n(lead) + Indian — (domestic) Exercise TSE sectors of\nNov 2025\nArmy & IAF 2025 “Trishul” Rajasthan and\nGujarat\nMitra Shakti 11th Belagavi,\nIndian Army Sri Lanka 1023 Nov 2025\nEdition) Karnataka\nVINBAX 6th\nIndian Army Vietnam Hanoi, Vietnam 1127 Nov 2025\nEdition)\nMahajan Field\nAjeya Warrior 17 to 30 November\nIndian Army United Kingdom Firing Range,\n8th Edition) 2025\nRajasthan\nEkuverin 14th\nIndian Army Maldives Maldives 0215 Dec 2025\nedition)\nGaruda Shakti Bakloh, Himachal 03 to 12 December\nIndian Army Indonesia\n10th Edition) Pradesh 2025\nMahajan Field\nHarimau Shakti 05 to 18 December\nIndian Army Malaysia Firing Range,\n5th Edition) 2025\nRajasthan\nArmy UAE Desert Cyclone II Abu Dhabi 1830 Dec 2025\nArmy Internal Sanjha Shakti Pune 89 Jan 2026\nIndian Army Khanjar 13th\nKyrgyzstan Missamari, Assam 0417 Feb 2026\nSpecial Forces) edition)\nMultinational 18 MILAN 13th\nIndian Navy Visakhapatnam 1525 Feb 2026\nforeign navies) edition)\nJoint Military Exercises of India 3",
+      "source": "Joint_military_exercises__lyst1779023319100.pdf, Page 3",
+      "tags": [
+        "India",
+        "military exercises"
+      ]
+    },
+    {
+      "id": "card_international_affairs_joint_exercises_february_to_may_2026",
+      "category": "cat_military",
+      "title": "Joint exercises: February to May 2026",
+      "type": "list",
+      "content": "Partner Name of the\nArmed Force Venue Date\nCountry(ies) Exercise\nDharma Foreign Training\n24 Feb – 09 Mar\nIndian Army Japan Guardian 7th Node, Chaubattia,\n2026\nEdition) Uttarakhand\nArmy Special\nEgypt Cyclone IV Egypt 917 Apr 2026\nForces)\nArmy Uzbekistan Dustlik VII Uzbekistan 1225 Apr 2026\nKampong Speu\nCINBAX 2nd\nIndian Army Cambodia Province, 0417 May 2026\nEdition)\nCambodia\nJoint Military Exercises of India 4",
+      "source": "Joint_military_exercises__lyst1779023319100.pdf, Page 4",
+      "tags": [
+        "India",
+        "military exercises"
+      ]
+    }
+  ]
+}

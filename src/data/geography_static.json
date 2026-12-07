@@ -1,0 +1,651 @@
+{
+  "categories": [
+    {
+      "id": "cat_country_facts",
+      "name": "Countries: Capitals and Currencies"
+    },
+    {
+      "id": "cat_parliaments",
+      "name": "Parliaments Around the World"
+    },
+    {
+      "id": "cat_borders",
+      "name": "International Borders"
+    },
+    {
+      "id": "cat_himalayan_passes",
+      "name": "Himalayan Passes"
+    },
+    {
+      "id": "cat_himalayan_peaks",
+      "name": "Himalayan Peaks"
+    },
+    {
+      "id": "cat_rivers_dams",
+      "name": "Indian Rivers and Dams"
+    },
+    {
+      "id": "cat_protected_areas",
+      "name": "Protected Areas in India"
+    },
+    {
+      "id": "cat_infrastructure",
+      "name": "Power Plants, Airports and Seaports"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_geography_static_capitals_and_currencies_afghanistan_to_india",
+      "category": "cat_country_facts",
+      "title": "Capitals and currencies: Afghanistan to India",
+      "type": "list",
+      "content": "Afghanistan - Kabul - Afghani; Argentina - Buenos Aires - Peso; Australia - Canberra - Australian Dollar; Bangladesh - Dhaka - Taka; Bhutan - Thimphu - Ngultrum; Brazil - Brasilia - Brazilian real; Bulgaria - Sofia - Euro; Cambodia - Phnom Penh - Riel; Canada - Ottawa - Canadian dollar; China - Beijing - Renminbi; Croatia - Zagreb - Euro; Cuba - Havana - Peso; Denmark - Copenhagen - Danish krone; Egypt - Cairo - Egyptian Pound; France - Paris - Euro; Germany - Berlin - Euro; Greece - Athens - Euro; Hong Kong - Victoria (PDF notes this is not the official capital now) - Hong Kong dollar; India - New Delhi - Indian Rupee.",
+      "source": "Countries_and_Currencies_lyst1780574514944.pdf, Pages 1-3",
+      "tags": [
+        "countries",
+        "capitals",
+        "currencies"
+      ],
+      "highlights": [
+        "The PDF note says Indonesia has moved its capital from Jakarta to the planned city of Nusantara in Kalimantan.",
+        "The PDF notes Hong Kong is a special administrative region of China."
+      ]
+    },
+    {
+      "id": "card_geography_static_capitals_and_currencies_indonesia_to_kazakhstan",
+      "category": "cat_country_facts",
+      "title": "Capitals and currencies: Indonesia to Kazakhstan",
+      "type": "list",
+      "content": "Indonesia - Nusantara - Rupiah; Iran - Tehran - Toman; Iraq - Baghdad - Dinar; Israel - Jerusalem - Shekel; Italy - Rome - Euro; Japan - Tokyo - Yen; Jordan - Amman - Dinar; Kazakhstan - Nur-Sultan - Tenge.",
+      "source": "Countries_and_Currencies_lyst1780574514944.pdf, Page 1",
+      "tags": [
+        "countries",
+        "capitals",
+        "currencies"
+      ]
+    },
+    {
+      "id": "card_geography_static_capitals_and_currencies_kenya_to_malaysia",
+      "category": "cat_country_facts",
+      "title": "Capitals and currencies: Kenya to Malaysia",
+      "type": "list",
+      "content": "Kenya - Nairobi - Kenyan shilling; Kyrgyzstan - Bishkek - Kyrgyzstani Som; Laos - Vientiane - Kip; Lebanon - Beirut - Lebanese Pound; Libya - Tripoli - Libyan dinar; Malaysia - Kuala Lumpur - Ringgit.",
+      "source": "Countries_and_Currencies_lyst1780574514944.pdf, Page 2",
+      "tags": [
+        "countries",
+        "capitals",
+        "currencies"
+      ]
+    },
+    {
+      "id": "card_geography_static_capitals_and_currencies_maldives_to_pakistan",
+      "category": "cat_country_facts",
+      "title": "Capitals and currencies: Maldives to Pakistan",
+      "type": "list",
+      "content": "Maldives - Male - Rufiyaa; Mexico - Mexico City - Mexican Peso; Mongolia - Ulaanbaatar - Mongolian togrog; Myanmar - Nay Pyi Taw - Kyat; Nepal - Kathmandu - Nepalese Rupee; Netherlands - Amsterdam - Euro; New Zealand - Wellington - New Zealand Dollar; Nigeria - Abuja - Naira; North Korea - Pyongyang - North Korean Won; Oman - Muscat - Rial; Pakistan - Islamabad - Pakistani Rupee.",
+      "source": "Countries_and_Currencies_lyst1780574514944.pdf, Page 2",
+      "tags": [
+        "countries",
+        "capitals",
+        "currencies"
+      ]
+    },
+    {
+      "id": "card_geography_static_capitals_and_currencies_papua_new_guinea_to_zimbabwe",
+      "category": "cat_country_facts",
+      "title": "Capitals and currencies: Papua New Guinea to Zimbabwe",
+      "type": "list",
+      "content": "Papua New Guinea - Port Moresby - Papua New Guinean Kina; Peru - Lima - Sol; Philippines - Manila - Philippine Peso; Portugal - Lisbon - Euro; Russia - Moscow - Ruble; Saudi Arabia - Riyadh - Riyal; Singapore - Singapore city - Singapore dollar; South Africa - Cape Town - Rand; South Korea - Seoul - South Korean Won; South Sudan - Juba - pound; Spain - Madrid - Euro; Sri Lanka - Colombo - Sri Lanka Rupee; Taiwan - Taipei - New Taiwan Dollar; Tajikistan - Dushanbe - Tajikistani Somoni; Thailand - Bangkok - Baht; Tunisia - Tunis - Tunisian dinar; Turkey - Ankara - Lira; Turkmenistan - Ashgabat - Turkmenistan manat; Ukraine - Kiev - Hryvnia; United Kingdom - London - Pound sterling; USA - Washington DC - Dollar; Uzbekistan - Tashkent - Uzbekistan som; Vietnam - Hanoi - Dong; Yemen - Sana'a - Rial; Zimbabwe - Harare (formerly Salisbury) - ZiG (Zimbabwe Gold).",
+      "source": "Countries_and_Currencies_lyst1780574514944.pdf, Pages 2-3",
+      "tags": [
+        "countries",
+        "capitals",
+        "currencies"
+      ]
+    },
+    {
+      "id": "card_geography_static_parliaments_of_different_countries",
+      "category": "cat_parliaments",
+      "title": "Parliaments of different countries",
+      "type": "list",
+      "content": "Afghanistan - Shora; Australia - Federal Parliament; Bangladesh - Jatiya sansad; Bhutan - Tshogdu; Britain - Parliament (House of Commons and House of Lords); China - National People's Congress; Croatia - Sabor; Denmark - Folketing; France - National Assembly; Germany - Bundestag (lower house) and Bundesrat (upper house); Iceland - Althing (described in the PDF as the world's oldest continuous parliament); India - Sansad (Lok Sabha and Rajya Sabha); Iran - Majles; Ireland - Oireachtas; Israel - Knesset; Japan - Diet; Maldives - People's Majlis; Myanmar - Pyithu Hluttaw (People's Assembly); Nepal - Rashtriya Panchayat; Norway - Storting; Pakistan - National Assembly; Russia - Duma and Federal Council; Spain - Cortes Generales; Switzerland - Federal Assembly; USA - Congress (House of Representatives and Senate).",
+      "source": "Countries_and_Currencies_lyst1780574514944.pdf, Pages 3-4",
+      "tags": [
+        "parliament",
+        "countries"
+      ]
+    },
+    {
+      "id": "card_geography_static_international_land_borders",
+      "category": "cat_borders",
+      "title": "International land borders",
+      "type": "list",
+      "content": "McMahon Line - India and China; Radcliffe Line - India and Pakistan; Durand Line - Pakistan and Afghanistan; 49th Parallel - USA and Canada; 38th Parallel - North Korea and South Korea; 20th Parallel - Libya and Sudan; 22nd Parallel - Egypt and Sudan; 17th Parallel - former border between North and South Vietnam; Blue Line - Israel and Lebanon; Green Line - Israel and Palestine / West Bank; Oder-Neisse Line - Germany and Poland.",
+      "source": "Borders__Peaks_and_Passes_lyst1780574493127.pdf, Page 1",
+      "tags": [
+        "borders",
+        "international geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_passes_in_the_himalayas_northern_passes",
+      "category": "cat_himalayan_passes",
+      "title": "Passes in the Himalayas: northern passes",
+      "type": "list",
+      "content": "Mintaka - China and Ladakh; forms the tri-junction of POK, China and Afghanistan. Parpik - China and Ladakh POK. Khunjerab - China and Ladakh POK. Aghil Pass - China and Ladakh POK. Banihal Pass - Jammu and Kashmir; across the Pir Panjal range. Qara Tagh Pass - Ladakh and Tibet. Chang La Pass - Ladakh. Mig La Pass - Ladakh; the PDF identifies it as the world's highest motorable pass at 19,400 feet, inaugurated in October 2025 under Project Himank of the Border Roads Organisation. Umling La Pass - Ladakh; at 19,024 feet it held the title for the world's highest motorable road from 2017 to 2025. Zoji La - Srinagar-Kargil-Leh. Bara Lacha La - Himachal Pradesh and Ladakh. Shipki La - Himachal Pradesh and Tibet.",
+      "source": "Borders__Peaks_and_Passes_lyst1780574493127.pdf, Pages 1-2",
+      "tags": [
+        "passes",
+        "Himalayas"
+      ],
+      "highlights": [
+        "The PDF distinguishes Mig La (19,400 ft, 2025) and Umling La (19,024 ft, 2017-2025)."
+      ]
+    },
+    {
+      "id": "card_geography_static_passes_in_the_himalayas_central_and_eastern_passes",
+      "category": "cat_himalayan_passes",
+      "title": "Passes in the Himalayas: central and eastern passes",
+      "type": "list",
+      "content": "Rohtang Pass - connects Kullu to Lahaul and Spiti in Himachal Pradesh. Niti Pass - Uttarakhand. Lipu Lekh Pass - Uttarakhand-Tibet (China)-Nepal tri-junction. Muling La - Uttarakhand. Nathu La - Sikkim-Tibet. Jelep La - Sikkim-Tibet; passes through Chumbi Valley. Bomdi La and Dihang Pass - Arunachal Pradesh. Yonggyap Pass - Arunachal Pradesh-Tibet. Dipher (Diphu) Pass - Arunachal Pradesh-China-Myanmar. Mana Pass (also Mana La, Chirbitya or Dungri La) - Uttarakhand-Tibet; inside Nanda Devi Biosphere Reserve. Debsa Pass - Himachal Pradesh. Mangsha Dhura Pass - Uttarakhand-Tibet.",
+      "source": "Borders__Peaks_and_Passes_lyst1780574493127.pdf, Page 2",
+      "tags": [
+        "passes",
+        "Himalayas"
+      ]
+    },
+    {
+      "id": "card_geography_static_peaks_in_the_himalayas",
+      "category": "cat_himalayan_peaks",
+      "title": "Peaks in the Himalayas",
+      "type": "list",
+      "content": "Mount Everest - Nepal-Tibet (China) border. Godwin Austin (K2) - PoK, Karakoram Range; world's second-highest peak, 28,251 feet (8,611 metres), as listed in the PDF. Kanchenjunga - Indo-Nepal border in Sikkim; world's third-highest mountain, 28,169 feet (8,586 metres), as listed in the PDF. Lhotse - Nepal-Tibet (China) border. Masherbrum (K1) - PoK. Nanga Parbat - PoK.",
+      "source": "Borders__Peaks_and_Passes_lyst1780574493127.pdf, Pages 2-3",
+      "tags": [
+        "peaks",
+        "Himalayas"
+      ]
+    },
+    {
+      "id": "card_geography_static_kaveri_river",
+      "category": "cat_rivers_dams",
+      "title": "Kaveri River",
+      "type": "concept",
+      "content": "States: Karnataka, Tamil Nadu and Puducherry. Origin: Brahmagiri Hills at Talakaveri, Kodagu (Coorg), Karnataka. It enters Tamil Nadu through Dharmapuri and forms Hogenakkal Falls; enters Puducherry through Karaikal as the Noolar; empties into the Bay of Bengal south of Cuddalore. Tributaries: Hemavati, Shimsha, Arkaveri, Chovrai, Turunananimuttai, Lakshmantirtha, Kabini, Bhavani, Noyil, Amravati, Kollidam and Thenpennaiyar; Bhavani is described as a major tributary. Dams/projects: Amaravathi, Upper Anaicut (Mukkombu), Mettur and Kallanai in Tamil Nadu; Krishnaraja Sagara and proposed Mekedatu project in Karnataka; Banasura Sagar on the Kabini in Kerala. Hills: Brahmagiri, Kodagu and Nilgiri. Facts: third-largest river in South India after Godavari and Krishna; largest river in Tamil Nadu; forms Shivanasamudra island and falls in Mandya district.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 1-2",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_krishna_river",
+      "category": "cat_rivers_dams",
+      "title": "Krishna River",
+      "type": "concept",
+      "content": "States: Maharashtra, Karnataka, Telangana and Andhra Pradesh. Origin: Mahabaleshwar, Maharashtra. Enters Karnataka at Kurundwad; Tungabhadra joins near Alampur, Telangana; empties into the Bay of Bengal at Hamasaladeevi, Andhra Pradesh. Tributaries: Tungabhadra (largest), Mallaprabha, Koyna, Bhima, Ghataprabha, Yerla, Warna, Dindi, Musi and Dudhganga. Dams: Nagarjuna Sagar and Koilsagar (on a tributary) in Telangana; Srisailam in Andhra Pradesh; Tungabhadra (Pampa Sagar), Basava Sagara (formerly Narayanpura) and Mallaprabha in Karnataka; Ujjani and Koyna in Maharashtra. Bhimashankar Hills. Also called Krishnaveni; fourth-largest by water inflow and basin area after Ganga, Godavari and Brahmaputra. The PDF calls Nagarjuna Sagar one of the world's largest and tallest masonry dams, Vijayawada the largest city on the river, Pritisangam the Krishna-Koyna confluence, and Koyna Dam Maharashtra's largest dam and site of India's largest completed hydroelectric power plant.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 2-3",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_godavari_river",
+      "category": "cat_rivers_dams",
+      "title": "Godavari River",
+      "type": "concept",
+      "content": "States: Maharashtra, Telangana, Andhra Pradesh, Chhattisgarh, Madhya Pradesh, Odisha, Karnataka and Puducherry. Origin: Trimbakeshwar, Nashik, Maharashtra. Empties through the Gautami branch in the north and Vasishta branch in the south; Gautami splits into Gautami and Nilarevu, Vasishta into Vasishta and Vainateya, and the four branches reach the Bay of Bengal separately. Tributaries: Pravara, Purna, Manjira, Manair, Pranhita (largest), Indravati, Sabari, Wainganga and Bindusara. Dams/projects: Gangapur Bandh Sagar, Jayakwadi and Ghatghar in Maharashtra; Sriram Sagar (Pochampadu) in Telangana; Polavaram (under construction in the PDF) in Andhra Pradesh. Hills: Satmala, Mahadeo, Papi and Ajanta. Also called Dakshina Ganga; second-largest after Ganga and longest peninsular Indian river. Paderu is identified as the highest peak in its basin and the Eastern Ghats.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 2-3",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_narmada_river",
+      "category": "cat_rivers_dams",
+      "title": "Narmada River",
+      "type": "concept",
+      "content": "States: Madhya Pradesh, Maharashtra and Gujarat. Origin: Amarkantak Plateau (Narmada Kund), near Anuppur district, Madhya Pradesh. It drains from the Gulf of Khambhat (Cambay) into the Arabian Sea. Tributaries: Tawa (longest), Shakkar, Hiran, Sher, Ganjal and Dudhi. Dams: Sardar Sarovar in Gujarat; Maheshwar, Indira Sagar, Goi, Jobat (Shahid Chandra Shekhar Azad Sagar Project) and Omkareshwar in Madhya Pradesh. Hills/ranges: Vindhya, Maikala and Satpura. Also called Rewa; described as a lifeline of Gujarat and Madhya Pradesh. It flows east to west and is identified as the longest west-flowing river, together with Tapti and Mahi; it runs between Vindhya and Satpura. Dhuandhar Falls are at Bhedaghat, Jabalpur district.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 3-4",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_tapti_tapi_river",
+      "category": "cat_rivers_dams",
+      "title": "Tapti (Tapi) River",
+      "type": "concept",
+      "content": "States: Madhya Pradesh, Maharashtra and Gujarat. Origin: Multai, Betul district, Madhya Pradesh. It drains through the Gulf of Khambhat into the Arabian Sea. Tributaries: Mindhola, Purna, Gima, Panjhra, Vaghur and Bori. Dams: Ukai (Vallabh Sagar) in Gujarat; Hatnur and Dhaner in Maharashtra. Hills: Gawilgarh Hills and Satpura Range. It flows westward, east to west.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 4-5",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_mahi_river",
+      "category": "cat_rivers_dams",
+      "title": "Mahi River",
+      "type": "concept",
+      "content": "States: Madhya Pradesh, Rajasthan and Gujarat. Origin: Vindhyachal Hills in Madhya Pradesh; flows through Rajasthan's Vagad region before entering Gujarat. Terminus: Gulf of Khambhat/Arabian Sea in Gujarat. Tributaries: Som (principal), Anas and Panam. Dams: Mahi Bajaj Sagar (Banswara) in Rajasthan; Wanakbori and Kadana in Gujarat. It is one of India's west-flowing rivers, alongside Tapti, Sabarmati, Luni and Narmada.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 4-5",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_mahanadi_river",
+      "category": "cat_rivers_dams",
+      "title": "Mahanadi River",
+      "type": "concept",
+      "content": "States: Chhattisgarh and Odisha. Origin: Sihawa, Dhamtari district, Chhattisgarh. Seonath meets it in Bilaspur district; it enters the Odisha plains at Naraj. Near Cuttack it gives off the Kathjori distributary; Mahanadi (Birupa) and Brahmani together form a large delta, with outlets to the Bay of Bengal at Dhamra and, through channels, Paradeep/False Point. Tributaries: Seonath (longest), Tel, Mand, Hasdeo, Sondur and Jonk. Seonath originates in Rajnandgaon district. Dams: Hirakud and proposed Manibhadra in Odisha; Dudhawa, Gangrel (Ravi Shankar Sagar), Sondur and Hasdeo Bango in Chhattisgarh. Hills: Satpura, Lamdungri (left) and Chandili Dunguri (right). Hirakud was among the first major multipurpose river-valley projects after independence. The PDF explicitly says Brahmani is not a Mahanadi tributary; it is a seasonal river in Odisha.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 4-5",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_brahmaputra_river",
+      "category": "cat_rivers_dams",
+      "title": "Brahmaputra River",
+      "type": "concept",
+      "content": "States listed: Arunachal Pradesh and Assam. Origin: Angsi Glacier on the north side of the Himalayas in Burang County, Tibet; the source was earlier thought to be the Chemayungdung Glacier. Enters India in Arunachal Pradesh as Dihang/Siang and Assam as Brahmaputra. In Bangladesh it is called Jamuna and joins Teesta; the western branch continues as Jamuna and joins the lower Ganga/Padma, while the old/eastern Brahmaputra meets Meghna near Dhaka. Padma and Meghna converge near Chandpur and drain into the Bay of Bengal; the final reach is called Meghna. Tributaries: Dibang/Sikang, Lohit, Dhansiri, Kolong, Manas, Teesta, Beki, Raidak, Jaldhaka and Subansiri. Teesta (Tista) is called a Sikkim lifeline, borders Sikkim and West Bengal before joining Brahmaputra in Bangladesh, and is described as the largest tributary originating in Sikkim. Dams: Dibang (Arunachal Pradesh), Rangit (Sikkim), Subansiri Lower (Assam-Arunachal border), Pangduo (Tibet) and Zangmu (China). Also Tsangpo-Brahmaputra; called Yarlung Tsangpo in Tibet. Sundarbans delta is formed by Ganga, Brahmaputra and Meghna.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 5-6",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_yamuna_river",
+      "category": "cat_rivers_dams",
+      "title": "Yamuna River",
+      "type": "concept",
+      "content": "States: Uttarakhand, Himachal Pradesh, Uttar Pradesh, Haryana and Delhi. Origin: Yamunotri Glacier on Banderpooch slopes, Uttarkashi, Uttarakhand. After Paonta Sahib it reaches Tajewala in Yamuna Nagar, Haryana; enters Delhi near Palla village/Wazirabad; joins Ganga at Triveni Sangam, Allahabad (Kumbh Mela site). Tributaries: Tons (largest), Chambal (longest), Sindh, Betwa, Ken and Hindon. Tons rises at Bandarpunch and joins Yamuna in Dehradun. Chambal forms part of the Rajasthan-Madhya Pradesh boundary before turning southeast to join Yamuna in Uttar Pradesh. Hills/landforms: Shiwalik Hills and Doon Valley. Dams/barrages: Hathni Kund in Haryana; Lakhwar-Vyasi in Uttarakhand; Asan on Uttarakhand-Himachal border; Gandhi Sagar in Madhya Pradesh; Rana Pratap Sagar in Rajasthan. The PDF notes Yamuna does not pass through Himachal Pradesh but receives water from it via Tons.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 6-7",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_ganga_river",
+      "category": "cat_rivers_dams",
+      "title": "Ganga River",
+      "type": "concept",
+      "content": "States listed: Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal. Origin: Gangotri Glacier; the main stream begins where Bhagirathi and Alaknanda meet at Devprayag, Garhwal, Uttarakhand, from the Chaukhamba glacier range. In West Bengal it divides into Hooghly and Padma. Near Chapai Nawabganj in Bangladesh, Padma joins Jamuna and forms Meghna; Hooghly reaches the Bay of Bengal near Sagar Island, and Padma/Meghna branches also drain to the Bay. Tributaries listed: Ramganga, Gomti, Karnali, Gandaki, Koshi, Mahananda, Yamuna (longest), Tamsa, Son, Rishiganga and Hanuman Ganga. Hooghly is a distributary, not a tributary. Tehri, Koteshwar and Maneri dams are listed in Uttarakhand. Farakka Barrage, built in 1975, diverts Ganges water toward the Bhagirathi-Hooghly system. Five Prayags: Vishnuprayag (Alaknanda-Dhauliganga, Chamoli); Nandaprayag (Alaknanda-Nandakini, Chamoli); Karnaprayag (Alaknanda-Pindar, Chamoli); Rudraprayag (Alaknanda-Mandakini); Devprayag (Alaknanda-Bhagirathi, where they take the name Ganga, Tehri Garhwal).",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 7-8",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_indus_river",
+      "category": "cat_rivers_dams",
+      "title": "Indus River",
+      "type": "concept",
+      "content": "Countries/areas: India (Jammu and Kashmir), Pakistan and China. Origin: near Lake Mansarovar on the Tibetan Plateau. It crosses Ladakh and enters Pakistan-administered Kashmir in Baltistan; ends in the Arabian Sea near Karachi. Tributaries listed: Ravi, Beas, Sutlej, Jhelum, Kishenganga (Neelum), Chenab (largest), Soan, Zanskar and Shyok. Dams/projects: proposed Pakal Dul in Jammu and Kashmir; proposed Bunji/Rondu Bunji/Haramosh Bunji in Pakistan; proposed Dumkhar near Leh, Ladakh. The PDF associates the Indus Valley Civilization with this river and calls it Pakistan's longest river. Punjab means “Land of Five Waters,” referring to Jhelum, Chenab, Ravi, Sutlej and Beas.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 8-9",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_sutlej_river",
+      "category": "cat_rivers_dams",
+      "title": "Sutlej River",
+      "type": "concept",
+      "content": "Areas: Himachal Pradesh, Punjab and Haryana in India, plus Rajasthan, China and Pakistan as listed. Origin: west of Lake Rakshastal in Tibet. Enters India near Shipki La in Himachal Pradesh, meets Beas near Makhu, Firozpur district, Punjab, and enters Pakistan east of Bhedian Kalan. It joins Chenab to form Panjnad near Bahawalpur; Panjnad flows into Indus. Tributaries: Spiti, Beas and Baspa. Dams/projects in Himachal Pradesh: Bhakra, Koldam Hydropower Project and Nathpa Jhakri. Also known as Satadree.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 8-9",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_chenab_river",
+      "category": "cat_rivers_dams",
+      "title": "Chenab River",
+      "type": "concept",
+      "content": "Areas: Jammu and Kashmir and Pakistan. Formed by the Chandra and Bhaga rivers on opposite sides of Baralacha Pass in Himachal Pradesh. It joins Sutlej to form Panjnad near Bahawalpur district, Punjab, Pakistan. Tributary listed: Marsudar. Dams in Jammu and Kashmir: Baglihar and Dul Hasti. Traditionally called Chandrabhaga.",
+      "source": "Indian_rivers_and_dams_lyst1779023672686.pdf, Pages 9-9",
+      "tags": [
+        "rivers",
+        "dams",
+        "Indian geography"
+      ]
+    },
+    {
+      "id": "card_geography_static_definitions_and_andhra_pradesh_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Definitions and Andhra Pradesh protected areas",
+      "type": "concept",
+      "content": "National Parks, Wildlife\nSanctuaries, and Biosphere\nReserves in India\nImportant National Parks, Wildlife Sanctuaries\nand Biosphere Reserves in India\n📌 National Parks – It is the protected areas, which are established by the\ngovernment, to conserve wildlife and also develop them. Human activities are\nnot allowed. NP cannot be downgraded to Wildlife Sanctuary. National Parks\nand Wildlife Sanctuaries are created under the Wildlife Protection Act, 1972.\n📌 Wildlife Sanctuaries – It is a natural habitat, owned by the government or\nprivate agency, that safeguards particular species of birds and animals.\nLimited human activities are allowed. WS can be upgraded to be classified as\na National Park.\n📌 Biosphere Reserves – It is an international designation by UNESCO for an area\nwhich is set aside for the conservation of the resources of the biosphere and\nfor the improvement of the relationship between man and environment.\n📌 Eco-Sensitive Zones – Under the section 3 of the Environment Protection)\nAct, 1986, the Ministry of Environment, Forest and Climate Change notifies the\nland falling within 10 km of the boundaries of national parks and sanctuaries as\neco-fragile zones.\nGundla\nWildlife\nAndhra Pradesh Brahmeswaram\nSanctuary\nWLS\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 1",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 1",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_andhra_pradesh_and_arunachal_pradesh_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Andhra Pradesh and Arunachal Pradesh protected areas",
+      "type": "list",
+      "content": "Elephant Reserve – Only\nKoundinya WLS sanctuary in AP with Asian\nElephants\nNagarjuna Sagar- Tiger Reserve – Andhra Pradesh\nSrisailam WLS and Telangana\nPulicat Lake WLS Tamil Nadu & AP\nIt is considered as one of the\nKrishna WLS rarest eco-regions in the world\ndue to its mangrove forests.\nOnly habitat in the World which\nSri Lanka provides home for the Jerdon's\nMalleswara WLS Courser, a highly Endangered\nBird Species\nSri Penusila\nNarasimha WLS\nYellow-throated Bulbul, Oriental\nSri Venkateswara White-Backed Vulture (critically\nNational Parks\nNP endangered)\nIt is also a Biosphere Reserve.\nPapikonda NP\nBiosphere\nSeshachalam Hills Slender Loris\nReserve\nKolleru Bird\nBird Sanctuary\nSanctuary\nArunachal Pradesh Wildlife Sanctuary Dibang WLS\nKamlang WLS Named after Kamlang River\nMehao WLS\nPakhui/ Pakke WLS Tiger Reserve\nSessa Orchid WLS Elephant Reserve\nTalley Valley WLS\nYordi-Rabe Supse\nWLS\nUNESCO World Heritage\nNational Park Namdapha NP\nCentre – Tiger Reserve\nWhich stage?\nBiosphere\nDihang-Dibang Mishmi Takin, Musk Deer\nReserve\nAssam Wildlife Sanctuary Barail WLS\nChakrashila WLS Golden Langur\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 2",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 2",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_assam_and_bihar_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Assam and Bihar protected areas",
+      "type": "list",
+      "content": "Dehing Patkai WLS Elephant Reserve\nEast Karbi Anglong\nWLS\nLawkhowa WLS\nMarat Longri WLS\nNambor Doigrung WLS\nOne of the oldest sanctuaries\nGarampani WLS\ncontaining Hot Water Spring\nBura-Chapori Wildlife\nSanctuary\nNational Park Kaziranga NP One – Horned Rhino\nPobitora or Pabitora\nOne – Horned Rhino\nWLS\nUNESCO Natural World\nHeritage site - Assam Roofed\nManas NP\nTurtle, Hispid Hare, Golden\nLangur and Pygmy Hog\nNameri NP Elephant Reserve\nOrang Rajiv Gandhi\nOrang) NP\nDibru Saikhowa NP\nSimleng River\nImpenetrable\nNP (proposed)\nRaimona National Park Protects golden langurs\nBiosphere\nManas Golden Langur, Red Panda\nReserve\nDibru-Saikhowa\nGolden Langur\nBiosphere\nNote: Poba Reserve Forest in Assam will be upgraded to Wildlife Sanctuary.\nWildlife\nBihar Bhimbandh WLS\nSanctuary\nGautam Budha WLS Also located in Jharkhand\nKaimur WLS\nVikramshila Gangetic\nEndangered Gangetic Dolphins\nDolphin WLS\nTiger Reserve and WLS  Only\nNational Park Valmiki National Park\nNational park in Bihar\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 3",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 3",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_chhattisgarh_goa_and_gujarat_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Chhattisgarh, Goa and Gujarat protected areas",
+      "type": "list",
+      "content": "Nagi Dam and Nakti Dam are\nBiosphere Nagi- Nakti bird two sanctuaries so close to\nreserve sanctuary each other that they can be\ntaken as one bird area.\nWildlife\nChhattisgarh Achanakmar WLS\nSanctuary\nBadalkhol WLS\nBarnawapara WLS\nSarangarh-Gomardha\nWLS\nPamed Wild Buffalo\nWLS\nSitanadi WLS\nTamor Pingla WLS\nIndravati National\nNational Park Wild Buffalo\nPark\nKanger Valley\nNational Park\nGuru Ghasi Das\nSanjay NP\nAchanakmar-\nBiosphere\nAmarkantak MP and Chhattisgarh\nReserve\nBiosphere Reserve\nWildlife\nGoa Bondla WLS\nSanctuary\nCotigaon WLS\nMhadei WLS\nNetravali WLS\nBhagwan Mahavir\nNational Park\nMollem NP\nChorao Island\nBird Sanctuary Dr.Salim Ali )\nSanctuary\nWildlife\nGujarat Balaram Amji WLS\nSanctuary\nBarda WLS\nGirnar WLS\nJessore Sloth Bear\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 4",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 4",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_gujarat_haryana_and_himachal_pradesh_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Gujarat, Haryana and Himachal Pradesh protected areas",
+      "type": "list",
+      "content": "WLS\nKachchh Desert\nLargest WS in India area-wise\nWLS\nNarayan Sarovar\nChinkara) WLS\nPurna WLS\nShoolpaneswar\nSloth Bear\nDhumkhal) WLS\nWild Ass WLS\nBlackbuck National\nNational Park\nPark, Velavadar\nMarine National\nPark, Gulf of Kutch\nGir Forest National\nAlso known as Sasan Gir\nPark\nVansda National\nAlso known as Bansda NP\nPark\nlargest wetland bird sanctuary in\nNal Sarovar Bird\nBird Sanctuary Gujarat, and one of the largest in\nSanctuary\nIndia\nBiosphere\nGreat Rann of Kutch Indian Wild Ass\nReserve\nWildlife\nHaryana Abubshehar WLS\nSanctuary\nMorni Hills Khol-Hi-\nRaitan) WLS\nBir Shikargah WLS\nNational Park Kalesar NP\nSultanpur NP\nHimachal\nWildlife Sanctuary Chandratal WLS\nPradesh\nDaranghati WLS\nDhauladhar WLS\nGamgul Siyabehi WLS Kashmir Stag\nKanawar WLS\nKibber WLS\nKugti WLS\nPong Dam Lake WLS\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 5",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 5",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_himachal_pradesh_jammu_and_kashmir_and_jharkhand_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Himachal Pradesh, Jammu and Kashmir, and Jharkhand protected areas",
+      "type": "list",
+      "content": "Rupi Bhaba WLS\nSangla Valley\nRakchham Chitkul)\nWLS\nMusk deer, Pheasants and\nSech Tuan Nala WLS\nIbex\nTundah WLS\nNational Park Pin Valley NP\nGreat Himalayan UNESCOʼs World Heritage\nNational Park Site\nInderkilla National\nPark\nKhirganga National\nPark\nSimbalbara National\nPark\nBiosphere Reserve Cold Desert Snow Leopard\nJammu and\nWildlife Sanctuary Changthang WLS\nKashmir\nBaltal-Thajwas WLS\nKarakoram Nubra\nChiru or Tibetan Antelope\nShyok) WLS\nOvera Aru WLS\nSurinsar Mansar WLS\nHokersar WLS\nTrikuta WLS\nDachigam National\nNational Park Kashmir Stag\nPark\nHemis NP or Hemis\nSnow Leopard\nHigh Altitude NP\nKishtwar NP\nSalim Ali NP City\nForest NP₹\nJharkhand Wildlife Sanctuary Dalma WLS\nCountryʼs only Mahuadanr\nHazaribagh WLS\nwolf sanctuary\nLawalong WLS\nPalamau WLS Tiger Reserve\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 6",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 6",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_jharkhand_and_karnataka_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Jharkhand and Karnataka protected areas",
+      "type": "list",
+      "content": "Palkot WLS\nNational Park Betla National Park\nUdhwa Lake Bird\nBird Sanctuary\nSanctuary\nKarnataka Wildlife Sanctuary Cauvery WLS\nBhadra WLS Tiger Reserve\nBhimgad WLS\nBiligiri Rangaswamy\nTemple WLS\nDandeli WLS\nDaroji Sloth Bear\nSloth Bear\nWLS\nMalai\nMahadeshwara WLS\nMookambika WLS\nRanebennur Black\nBlack Bucks\nBuck WLS\nRangayyanadurga\nFour-Horned Antelopes;\nFour-horned\nAn eco-sensitive zone\nAntelope\nSharavathi Valley\nWLS\nShettihalli WLS\nSomeshwara WLS\nYadahalli Chinkara First WS for Chinkaras Indian\nWLS Gazelle) in Karnataka\nJogimatti WLS\nThimlapura WLS\nFirst dry land wildlife\nChincholi WLS\nsanctuary in South India\nKappatagudda,\nKammasandra,\nBukkaptana WLS\n(proposed)\nRajiv Gandhi\nNational Parks Nagarahole) Tiger Reserve\nNational Park\nKudremukh National\nPark\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 7",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 7",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_karnataka_and_kerala_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Karnataka and Kerala protected areas",
+      "type": "list",
+      "content": "Bandipur National\nTiger Reserve\nPark\nAnshi National Park\nBannerghatta\nNational Park\nBannerghatta\nBiosphere Reserve Part of Bannerghatta NP\nBiological Park\nKerala Wildlife Sanctuary Aralam WS\nIdukki WS\nMuthanga WS\nChimmini WS\nBegur WS\nChinnar WS Great Grizzled Squirrel\nNeyyar WS\nParambikulam Tiger Reserve,\nParambikulam WS\nUNESCO World Heritage Site\nPeechi-Vazhani WS\nShendurney WS\nWayanad WS or\nTholpetty WS\nPeppara Wildlife\nSanctuary\nEravikulam National\nNational Parks Nilgiri Tahr\nPark\nPeriyar National Park\nThekkady Wildlife Periyar Tiger Reserve\nSanctuary)\nSilent Valley National Lion-Tailed Macaques,\nPark Malabar Giant Squirrels\nAnaimudi NP Nilgiri Tahr\nVembanad Bird Sanctuary -\nKumarakom Bird\nBird Sanctuary Vembanad Lake is the biggest\nSanctuary\nfreshwater lake in Kerala\nChoolannur Pea\nPeacock\nFowl Sanctuary\nKadalundi Bird\nSanctuary\nThattekkad Bird\nSanctuary\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 8",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 8",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_kerala_and_madhya_pradesh_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Kerala and Madhya Pradesh protected areas",
+      "type": "list",
+      "content": "Mangalavanam Bird\nSanctuary\nNilgiri Biosphere Tamil Nadu, Kerala,\nBiosphere Reserve\nReserve Karnataka)\nAgasthyamalai\nKerala and Tamil Nadu\nBiosphere Reserve\nMadhya\nWildlife Sanctuary Bagdara WLS\nPradesh\nBori WLS\nGandhi Sagar WLS\nGhatigaon WLS Great Indian Bustard Sanctuary\nPotential site for the Cheetah\nNoradehi WLS\nReintroduction in India\nRatapani WLS Tiger Reserve\nKuno-Palpur WLS\nKanha NP Phen Largest National Park of MP,\nNational Park\nWS Tiger\nMadhav NP Tiger Reserve\nPanna NP Tiger Reserve\nPench NP Tiger\nSanjay NP\nSatpura NP Tiger Reserve\nBandhavgarh NP Bengal Tiger\nKarera Bird\nBird Sanctuary\nSanctuary\nPachmarhi\nBiosphere Reserve Giant squirrel, flying squirrel\nBiosphere Reserve\nChinkara, Sambhar and Sloth\nPanna BR\nBear\nAchanakmar-\nAmarkantak MP and Chhattisgarh\nBiosphere Reserve\nMaharashtra Wildlife Sanctuary Bhamragarh WLS\nBhimashankar WLS\nChaprala WLS\nDhyanganga WLS\nGreat Indian Bustard Also known as Jawaharlal\nWLS Nehru Bustard Sanctuary\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 9",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 9",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_madhya_pradesh_and_maharashtra_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Madhya Pradesh and Maharashtra protected areas",
+      "type": "list",
+      "content": "Koyana WLS\nMansingdeo WLS\nMelghat WLS Tiger Reserve\nPainganga WLS\nUmred-Kharngla\nWLS\nDeolgaon—Rehekuri\nBlackbuck Blackbuck\nSanctuary\nOnly marine Sanctuary in\nMalvan Marine WLS\nMaharashtra\nKanhalgaon WLS\nChandoli National\nNational Park\nPark\nGugamal National\nPark\nNavegaon National\nPark\nSanjay Gandhi\nKanheri caves within Park\nBorivilli) NP\nTadoba Andheri State's oldest and largest\nNational Park national park\nThane Creek\nBird Sanctuary Flamingo\nFlamingo Sanctuary\nKhongjaingamba\nManipur Wildlife Sanctuary\nChing WLS\nYangoupokpi-\nLokchao WLS\nNational Park Keibul Lamjao NP Only floating park in World\nSiroi NP Tragopan\nMeghalaya Wildlife Sanctuary Nongkhyllem WLS\nNarpuh WLS\nBaghmara Pitcher\nPlant WLS\nNational Park Nokrek NP UNESCOʼs Biosphere Reserve\nBalphakram NP\nBiosphere Reserve Nokrek Red Panda\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 10",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 10",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_maharashtra_manipur_meghalaya_mizoram_nagaland_and_odisha_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Maharashtra, Manipur, Meghalaya, Mizoram, Nagaland and Odisha protected areas",
+      "type": "list",
+      "content": "Mizoram Wildlife Sanctuary Dampa WLS Tiger Reserve\nNgengpui WLS\nHoolock Gibbon, Serow, Wild\nPualreng WLS boar, Barking deer and\nSambar\nTokalo Palak WLS\nLengteng WLS\nThorangtlang WLS\nIt bears the name of the\nmountain Phawngpui called\nthe Blue Mountain of Mizoram\nPhawngpui NP or\nBlyth's Tragopan, Falcon,\nNational Park Phawngpui Blue\nSunbirds, Dark-rumped Swift\nMountain NP\nand Mrs. Hume's Pheasant\n(state bird of Manipur and\nMizoram)\nMurlen NP\nBlythʼs Tragopan and Dark\nNagaland Wildlife Sanctuary Puliebadze WLS\nRumped Swift\nFakim WLS Slender Loris\nRangapahar WLS\nIntangki Ntangki) Hoolock Gibbon, Golden\nNational Park\nNP Langur, Hornbill\nOdisha Wildlife Sanctuary Debrigarh WS\nSunabeda WS\nKotagarh WS\nChilika WS\nSatkosia Tiger\nReserve\nBalukhand WS\nGahirmatha Marine\nSanctuaryf\nChandaka Wildlife\nSanctuary\nNational Park Simlipal NP Tiger Reserve\nSaltwater Crocodile, Indian\nBhitarkanika NP\nPython\nNandankanan\nZoological Park\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 11",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 11",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_odisha_punjab_rajasthan_and_sikkim_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Odisha, Punjab, Rajasthan and Sikkim protected areas",
+      "type": "list",
+      "content": "Royal Bengal Tiger - Part of\nBiosphere Reserve Simlipal BR the UNESCO World Network\nof Biosphere Reserves\nPunjab Wildlife Sanctuary Abohar WLS\nBir Bhadson WLS\nRajasthan Wildlife Sanctuary Mount Abu WLS Indian Leopard\nSariska Tiger\nReserve\nKailadevi WLS\nKumbhalgarh WLS Asiatic Lions\nPhulwari Ki Nal\nWLS\nSitamata WLS\nTodgarh Raoli WLS\nTal Chappar\nBlackbuck blackbucks\nSanctuary\nRanthambore NP\nNational Park Sawai Madhopur Tiger Reserve\nGame Sanctuary)\nDesert NP Great Indian Bustard\nMukundra Hills\nDarrah NP\nKeoladeo NP\nBird Sanctuary (former Bharatpur World Heritage Site\nbird sanctuary)\nVarsey\nSikkim Wildlife Sanctuary Rhododendron\nWLS\nFambong Lho WLS\nKhangchendzonga\nNational Park UNESCO World Heritage Site\nNP\nBiosphere Reserve Khangchendzonga Snow Leopard, Red Panda\nTamil Nadu Wildlife Sanctuary Indira Gandhi WS\nMegamalai WLS\nVellanadu\nBlackbuck) WLS\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 12",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 12",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_sikkim_and_tamil_nadu_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Sikkim and Tamil Nadu protected areas",
+      "type": "list",
+      "content": "Srivilliputhur\nGrizzled Squirrel\nWS\nSatyamangalam WS\nPulicat Lake WLS\nPoint Calimere WLS\nNellai WLS\nMundanthurai WLS\nKodaikanal WLS\nCauvery North WLS\nMukurthi National\nNational Parks\nPark\nMudumalai National\nPark\nIndira Gandhi\nAnnamalai) NP\nGulf of Mannar\nMarine NP\nKanjirankulam Bird\nBird Sanctuary\nSanctuary\nVedanthangal Bird It is the oldest water bird\nSanctuary sanctuary in the country\nIt is the second largest\nPulicat Lake Bird brackish-water eco-system in\nSanctuary India Tamil Nadu & Andhra\nPradesh)\nIt has been declared as a bird\nKaliveli wetlands\nsanctuary in Feb 2021.\nNilgiri Biosphere Tamil Nadu, Kerala,\nBiosphere Reserve\nReserve Karnataka)\nAgasthyamalai\nKerala and Tamil Nadu\nBiosphere Reserve\nGulf of Mannar Dugong or Sea Cow\nAnamalai Tiger Reserve\nTiger Reserve Kalakad\nMundanthurai\nAnamalai\nMudumalai\nSathyamangalam\nSrivilliputhur\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 13",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 13",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_tamil_nadu_telangana_tripura_and_uttarakhand_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Tamil Nadu, Telangana, Tripura and Uttarakhand protected areas",
+      "type": "list",
+      "content": "Megamalai\n(proposed)\nTelangana Wildlife Sanctuary Kinnersani WLS\nEturnagaram WLS\nKawal WLS Tiger Reserve\nPakhal WLS\nDeer National Park –\nMahavir Harina\nNational Parks Blackbucks State animal of\nVanasthali NP\nAP\nKasu Brahmananda\nPeacocks\nReddy National Park\nMrugavani National\nPark\nTripura Wildlife Sanctuary Gumti WLS\nTrishna WLS Indian Gaur\nSipahijola WLS\nClouded Leopard\nNational Park\nNP\nBison Rajbari) NP\nAskot Musk Deer\nUttarakhand Wildlife Sanctuary\nWLS\nNandhaur WLS Tiger\nKedarnath WLS Musk Deer\nSonanadi WLS\nGangotri National\nNational Park Snow Leopard, Tahr\nPark\nGovind Pashu Vihar\nJim Corbett\nOldest National Park - Tiger\nNational Park\nNanda Devi National World Heritage Site by\nPark UNESCO\nRajaji National Park Elephants\nValley of Flowers\nNational Park\nNanda Devi National\nUNESCO World Network of\nBiosphere Reserve Park & Biosphere\nBiosphere Reserves\nReserve\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 14",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 14",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_uttarakhand_uttar_pradesh_and_west_bengal_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Uttarakhand, Uttar Pradesh and West Bengal protected areas",
+      "type": "list",
+      "content": "Uttar Pradesh Wildlife Sanctuary Chandraprabha WS\nHastinapur WLS\nKaterniaghat WLS\nNational Chambal\nCritically Endangered Gharial\nWLS\nSohagi Barwa WLS\nSohelwa WLS\nPilibhit WLS Tiger Reserve\nRanipur WLS\nMahavirswami WLS\nTiger Reserve - Kishanpur\nWS and;\nNational Park Dudhwa NP\nKatarniaghat WS forms\nDhudhwa\nDr. Bhimrao\nBird Sanctuary Ambedkar Bird\nSanctuary\nNawabganj Bird Earlier known as Shahid\nSanctuary Chandra Shekhar Azad BS\nSoor Sarovar Bird\nSanctuary\nWest Bengal Wildlife Sanctuary Mahananda WS\nEstuarine crocodiles, Olive\nRidley sea turtles, spotted\nLothian Island WLS\ndeer, jungle cats and rhesus\nmacaques\nSajnakhali WLS\nWest Sunderban\nWLS\nJorepokhri WLS Himalayan Salamander\nNational Park Buxa National Park Tiger Reserve\nGorumara National One horned - Indian\nPark Rhinoceros\nNeora Valley NP Red Panda\nSingalila National\nPark\nJaldapara National One horned - Indian\nPark Rhinoceros\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 15",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 15",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_west_bengal_andaman_and_nicobar_islands_delhi_and_chandigarh_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "West Bengal, Andaman and Nicobar Islands, Delhi and Chandigarh protected areas",
+      "type": "list",
+      "content": "Sundarbans\nUNESCO world heritage site\nNational Park\nBiosphere Reserve Sundarbans Royal Bengal tiger\nDominated by Barren\nAndaman and\nWildlife Sanctuary Barren Island WS Volcano, the only confirmed\nNicobar Island\nactive volcano in South Asia\nPart of Mahatma Gandhi\nCinque Islands WLS\nMarine NP\nDefence Island WLS\nInterview Island\nElephants\nWLS\nLohabarrack\nMarine Turtles and Salt\nSaltwater\nWater Crocodiles\nCrocodile) WLS\nNational Park Campbell Bay NP\nSouth Button Island\nNP\nAndaman Wild Pig,\nAndaman Hill Myna,\nSaddle Peak NP\nAndaman Imperial Pigeon,\nWater Monitor\nAndaman Wood Pigeon,\nMount Harriet NP\nAndaman Cuckoo-Dove\nMahatma Gandhi\nMarine Wandoor)\nNP\nRani Jhansi Marine\nNP\nGalathea Bay NP\nMiddle Button Island\nNP\nNorth Button Island\nNP\nGreat Nicobar\nBiosphere Reserves Saltwater Crocodile\nBiosphere Reserve\nAsola Bhati Indira\nDelhi Wildlife Sanctuary\nPriyadarshini) WLS\nSukhna Wildlife\nChandigarh Wildlife Sanctuary\nSanctuary\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 16",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 16",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_chandigarh_lakshadweep_puducherry_and_daman_and_diu_protected_areas",
+      "category": "cat_protected_areas",
+      "title": "Chandigarh, Lakshadweep, Puducherry and Daman and Diu protected areas",
+      "type": "list",
+      "content": "City Bird Sanctuary or\nBird Sanctuary\nParrot Bird Sanctuary\nPitti Bird Sanctuary\nLakshadweep Bird Sanctuary\nPakshipitti)\nPuducherry Birds Sanctuary Oussudu Bird Sanctuary\nDaman and Diu Wildlife Sanctuary Fudam WLS\nNational Parks, Wildlife Sanctuaries, and Biosphere Reserves in India 17",
+      "source": "NP__WLS__BR__Updated_on_May_11__2026__lyst1778476706056.pdf, Page 17",
+      "tags": [
+        "national parks",
+        "wildlife sanctuaries",
+        "biosphere reserves"
+      ]
+    },
+    {
+      "id": "card_geography_static_hydropower_projects_jammu_and_kashmir_and_himachal_pradesh",
+      "category": "cat_infrastructure",
+      "title": "Hydropower projects: Jammu and Kashmir and Himachal Pradesh",
+      "type": "list",
+      "content": "Major Power Plants and Ports in\nIndia\nMajor Hydropower Projects in India\nMajor Solar Power Parks in India\nMajor Thermal Power Plants in India\nMajor Nuclear Power Plants in India\nMajor Airports in India\nMajor Seaports in India\nMajor Hydropower Projects in India\nDam State River\nUri Jammu and Kashmir Jhelum\nDul Hasti Jammu and Kashmir Chenab\nSalal Jammu and Kashmir Chenab\nLower Kalnai Jammu and Kashmir Chenab\nPakal Dul Jammu and Kashmir Chenab\nRatle (under construction) Jammu and Kashmir Chenab\nKirthai-II HEP Jammu and Kashmir Chenab\nSawalkot HEP Jammu and Kashmir Chenab\nDulhasti HEP Jammu and Kashmir Chenab\nUri-I Jammu and Kashmir Jhelum\nChamera – I Himachal Pradesh Ravi\nChamera – II Himachal Pradesh Ravi\nPong/ beas dam Himachal Pradesh Beas\nBaspa\nBaspa ii Himachal Pradesh (tributary of\nsutlej)\nNathpa Jhakri Himachal Pradesh Sutlej\nKarcham Wangtoo Himachal Pradesh Sutlej\nDehar Himachal Pradesh Beas\nMajor Power Plants and Ports in India 1",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 1",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    },
+    {
+      "id": "card_geography_static_hydropower_projects_remaining_states",
+      "category": "cat_infrastructure",
+      "title": "Hydropower projects: remaining states",
+      "type": "list",
+      "content": "Parbati River\nParbati-II Hydroelectric Project Himachal Pradesh (tributary of\nBeas)\nLuhri Stage-I Hydro Electric Project Himachal Pradesh Sutlej\nBhakra Nangal dam HP and Punjab Sutlej\nTehri dam Uttarakhand Bhagirathi\nSardar Sarovar Gujarat Narmada\nTeesta Sikkim Teesta\nRongnichu Hydroelectric Project Sikkim Rongnichu river\nRangit-IV hydro power project Sikkim Rangit\nWest Bengal and\nDamodar Valley Project Damodar\nJharkhand\nHirakud Odisha Mahanadi\nBelimela Odisha Sileru\nSubansiri Hydropower Project Arunachal Pradesh Subansiri\nEtalin Hydroelectric Project Arunachal Pradesh Dibang river\nKameng river\ntributaries\nKameng Hydro Power Station Arunachal Pradesh\nBichom and\nTenga)\nKoyna Maharashtra Koyna river\nLoktak hydroelectric project Manipur Loktak Lake\nIndira Sagar Madhya Pradesh Narmada\nOmkareshwar Madhya Pradesh Narmada\nShravathi Karnataka Shravathi\nKalinadi Karnataka Kalinadi\nIdukki Kerala Periyar river\nTungabhadra (a\nTungabhadra Andhra Pradesh tributary of the\nKrishna River)\nSrisailam Andhra Pradesh Krishna\nNagarjuna sagar Andhra Pradesh Krishna\nKopili Hydroelectric Power Assam Kopili river\nMajor Solar Power Parks in India\nMajor Power Plants and Ports in India 2",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 2",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    },
+    {
+      "id": "card_geography_static_solar_parks_and_thermal_plants_first_states",
+      "category": "cat_infrastructure",
+      "title": "Solar parks and thermal plants: first states",
+      "type": "list",
+      "content": "State Name of Power Plant\nRajasthan Bhadla Solar Park\nKarnataka Pavagada Solar Park (aka Shakti Sthala)\nAndhra Pradesh Kurnool Ultra Mega Solar Park\nAndhra Pradesh NP Kunta Solar Park (aka Ananthapuramu Ultra Mega Solar Park)\nMadhya Pradesh Rewa Ultra Mega Solar\nGujarat Charanka Solar Park\nTamil Nadu Kamuthi Solar Power Project\nMajor Thermal Power Plants in India\nState Power Plant\nAndhra Pradesh Simhadri TPS\nAndhra Pradesh Narla Tata Rao\nBihar Barauni TPS\nBihar Kahalgaon TPS\nBihar Buxar TPS\nBihar Barh Super TPS\nChhattisgarh Korba\nChhattisgarh Sipat\nChhattisgarh Bhilai\nChhattisgarh Shyama Prasad Mukherjee\nGujarat Mundra TPS\nGujarat Sikka\nGujarat Wanakbori TPS\nGujarat Jhanor-Gandhar TPS\nGujarat Kawas TPS\nGujarat Ukai TPS\nKarnataka Bellary TPS\nKarnataka Udupi TPS\nKarnataka Kudgi Super TPS\nMadhya Pradesh Vindhyanchal\nMadhya Pradesh Satpura\nMadhya Pradesh Sanjay Gandhi TPS\nMadhya Pradesh Amarkantak TPS\nMajor Power Plants and Ports in India 3",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 3",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    },
+    {
+      "id": "card_geography_static_thermal_power_plants_remaining_states",
+      "category": "cat_infrastructure",
+      "title": "Thermal power plants: remaining states",
+      "type": "list",
+      "content": "State Power Plant\nMaharashtra Amravati TPS\nMaharashtra Chandrapur Super TPS\nMaharashtra Bhusawal TPS\nMaharashtra Trombay\nMaharashtra Koradi TPS\nMaharashtra Khaperkheda TPS\nMaharashtra Paras TPS\nMaharashtra Tirora TPS\nJharkhand Bokaro\nJharkhand Maithon\nJharkhand Jojobera TPS\nJharkhand Patratu TPS\nJharkhand North Karanpura Super TPS\nOdisha Talcher\nOdisha Jharsuguda TPS\nRajasthan Anta TPS\nRajasthan Barsingsar TPS\nRajasthan Suratgarh Super TPS\nRajasthan Giral Lignite TPS\nUttar Pradesh Rihand, Anpara, Obra, Singrauli Super TPS\nUttar Pradesh Ghatampur TPS\nUttar Pradesh Tanda TPS\nUttar Pradesh Khurja TPS\nUttar Pradesh Obra‑C Super and Obra-D TPS\nWest Bengal Durgapur\nWest Bengal Bandel TPS\nWest Bengal Kolaghat TPS\nWest Bengal Farakka Super TPS\nWest Bengal Bakreswar TPS\nWest Bengal Sagardighi TPS\nWest Bengal Santaldih TPS\nTamil Nadu Mettur\nTamil Nadu Ennore TPS\nTamil Nadu Neyveli TPS\nMajor Power Plants and Ports in India 4",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 4",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    },
+    {
+      "id": "card_geography_static_nuclear_plants_and_airports_first_locations",
+      "category": "cat_infrastructure",
+      "title": "Nuclear plants and airports: first locations",
+      "type": "list",
+      "content": "State Power Plant\nTelangana Yadadri TPS\nMajor Nuclear Power Plants in India\nState Place Power Plant\nGujarat Kakrapar Kakrapar APP\nKarnataka Kaiga Kaiga APP\nMaharashtra Tarapur Tarapur APP\nMaharashtra Ratnagiri Jaitapur\nRajasthan Rajasthan Rajasthan Atomic Power Plant\nTamil Nadu Kalpakkam Kalpakkam\nTamil Nadu Madras Madras APP\nTamil Nadu Tirunelveli Kudankulam\nUttar Pradesh Narora Narora Atomic Power Plant\nMajor Airports in India\nSr. No. NAME OF AIRPORT PLACE\nPort Blair, Andaman &\n1. Veer Savarkar International Airport\nNicobar Islands\nVisakhapatnam,\n2. Visakhapatnam International Airport\nAndhra Pradesh\n3. Lokpriya Gopinath Bordoloi International Airport Guwahati, Assam\nItanagar, Arunachal\n4. Donyi Polo Airport\nPradesh\n5. Jai Prakash Narayan International Airport Patna, Bihar\n6. Gaya International Airport Gaya, Bihar\n7. Dabolim International Airport Dabolim, Goa\n8. Manohar International Airport Mopa, Goa\n9. Sardar Vallabh Bhai International Airport Ahmedabad, Gujarat\n10. Rajkot International Airport Hirasar, Gujarat\nSrinagar, Jammu and\n11. Sheikh Ul Alam International Airport\nKashmir\n12. Hindustan International Airport Bengaluru, Karnataka\n13. Kempegowda International Airport Bengaluru, Karnataka\n14. Mangalore International Airport Mangalore, Karnataka\nMajor Power Plants and Ports in India 5",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 5",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    },
+    {
+      "id": "card_geography_static_airports_remaining_locations_and_first_seaports",
+      "category": "cat_infrastructure",
+      "title": "Airports: remaining locations and first seaports",
+      "type": "list",
+      "content": "Sr. No. NAME OF AIRPORT PLACE\nShivamogga,\n15. Shivamogga Airport\nKarnataka\nThiruvananthapuram,\n16. Trivandrum International Airport\nKerala\n17. Calicut aka Karipur International Airport Kozhikode, Kerala\nIndore, Madhya\n18. Devi Ahilyabai Holkar International Airport\nPradesh\n19. Chhatrapati Shivaji International Airport Santa Cruz) Mumbai, Maharashtra\n20. Dr. Babasaheb Ambedkar International Airport Nagpur, Maharashtra\n21. Tulihal International Airport Imphal, Manipur\n22. Indira Gandhi International Airport New Delhi\n23. Biju Patnaik International Airport Bhubaneswar, Odisha\n24. Sri Guru Ram Dass Jee International Airport Amritsar, Punjab\nChennai International Airport MAA — Anna\n25. International Terminal and Kamaraj (domestic) Terminal Chennai, Tamil Nadu\nare part of it.\nHyderabad,\n26. Rajiv Gandhi International Airport\nTelangana\nAgartala Airport Maharaja Bir Bikram Manikya Kishor\n27. Tripura\nAirport)\nVaranasi, Uttar\n28. Lal Bahadur Shastri International Airport\nPradesh\nLucknow, Uttar\n29. Chaudhary Charan Singh International Airport\nPradesh\n30. Kheria International Airport Agra, Uttar Pradesh\nJewar International Airport (aka Noida International Jewar, Noida, Uttar\n31.\nGreenfield Airport) Pradesh\nAyodhya, Uttar\n32. Maharishi Valmiki International Airport\nPradesh\nNetaji Subhash Chandra Bose International Airport\n33. Kolkata, West Bengal\nDum Dum Airport)\n34. Bagdogra International Airport Siliguri, West Bengal\nMajor Seaports in India\nS. No. NAME OF PORT STATE\nVishakhapatnam, Andhra\n1. Vizag Port\nPradesh\nMajor Power Plants and Ports in India 6",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 6",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    },
+    {
+      "id": "card_geography_static_seaports_remaining_locations",
+      "category": "cat_infrastructure",
+      "title": "Seaports: remaining locations",
+      "type": "list",
+      "content": "S. No. NAME OF PORT STATE\n2. Marmagao Port Goa\n3. Kandla (aka Deendayal Port Trust) Gujarat\n4. Hazira Port Gujarat\n5. Mundra Port Gujarat\n6. Panambur Port (aka New Mangalore Port) Karnataka\n7. Cochin Port Kochi, Kerala\nThiruvananthapuram,\n8. Vizhinjam International Seaport\nKerala\nNhava Sheva (aka Jawaharlal Nehru Port)- largest\n9. Mumbai, Maharashtra\ncontainer port in India\n10. Paradip Port Odisha\n11. Ennore Port Ennore, Tamil Nadu\n12. V. O. Chidambaranar Port (aka New Tuticorin Port) Tuticorin, Tamil Nadu\n13. Chennai Port – 2nd largest container port in India Chennai, Tamil Nadu\nSyama Prasad Mookerjee Port Trust (aka Kolkata\n14. Kolkata, West Bengal\nPort)\nMajor Power Plants and Ports in India 7",
+      "source": "Major_Plants_and_Ports__Updated_on_May_11__2026__lyst1778476631540.pdf, Page 7",
+      "tags": [
+        "power plants",
+        "airports",
+        "seaports"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+export type CardType = 'fact' | 'question' | 'concept' | 'formula' | 'definition' | 'list' | 'note' | 'rule' | 'shortcut' | 'example' | 'comparison' | 'exception' | 'process' | 'theorem' | 'trick' | 'table';
+export type Difficulty = 'easy' | 'medium' | 'hard';
+
+export interface Category {
+  id: string;
+  name: string;
+}
+
+export interface RevisionCard {
+  id: string;
+  category: string;
+  content: string;
+  title?: string;
+  type?: CardType;
+  highlights?: string[];
+  explanation?: string;
+  question?: string;
+  answer?: string;
+  date?: string;
+  source?: string;
+  tags?: string[];
+  difficulty?: Difficulty;
+}
+
+export interface RevisionStatus {
+  revised: boolean;
+  revisionCount: number;
+  lastRevised: string | null;
+  bookmarked: boolean;
+  difficult: boolean;
+  nextReviewAt: string | null;
+}
+
+export interface RevisionDocument {
+  categories: Category[];
+  cards: RevisionCard[];
+}
+
+export interface AppData extends RevisionDocument {
+  version: 1;
+  progress: Record<string, RevisionStatus>;
+  theme: 'dark' | 'light';
+}

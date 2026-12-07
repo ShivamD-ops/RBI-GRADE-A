@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "id": "cat_reforms",
+      "name": "Banking Reforms and Nationalisation"
+    },
+    {
+      "id": "cat_public_banks",
+      "name": "Public Sector Banks"
+    },
+    {
+      "id": "cat_private_banks",
+      "name": "Private Sector Banks"
+    },
+    {
+      "id": "cat_small_finance",
+      "name": "Small Finance Banks"
+    },
+    {
+      "id": "cat_payments",
+      "name": "Payments Banks"
+    },
+    {
+      "id": "cat_international_banks",
+      "name": "International Banks in India"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_indian_banking_narasimham_committees_and_banking_reforms",
+      "category": "cat_reforms",
+      "title": "Narasimham Committees and banking reforms",
+      "type": "concept",
+      "content": "Maidavolu Narasimham, identified in the PDF as the father of banking reforms, served as the 13th RBI Governor in 1977. Narasimham Committee I argued to end dual control, put RBI firmly in command, reduce SLR from 38.5% to 25% in phases, abolish branch licensing, and open banking to private and foreign players. Committee II (1998) supported consolidating public sector banks into larger institutions and reducing government ownership to 33%.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 1",
+      "tags": [
+        "banking reforms",
+        "Narasimham Committee"
+      ]
+    },
+    {
+      "id": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "category": "cat_reforms",
+      "title": "Nationalisation of banks: dates and background",
+      "type": "fact",
+      "content": "Bank Nationalisation Day is observed on 19 July. The PDF identifies P. N. (Parmeshwar Narayan) Haksar, an Indian bureaucrat, diplomat and Principal Secretary to Prime Minister Indira Gandhi, as the mastermind of bank nationalisation. Fourteen banks were nationalised in 1969 and six more in 1980.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation"
+      ]
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "content": "1969 (14): Central Bank of India; Indian Overseas Bank; Bank of Maharashtra; Bank of Baroda; Dena Bank; Union Bank; Punjab National Bank; Allahabad Bank; Syndicate Bank; United Bank of India; Canara Bank; UCO Bank; Indian Bank; Bank of India. 1980 (6): Andhra Bank; Punjab & Sind Bank; New Bank of India; Vijaya Bank; Corporation Bank; Oriental Bank of Commerce.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ]
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "content": "After the 2020 mega-merger, the PDF lists 12 public sector banks: Bank of Baroda - Alkapuri, Vadodara, Gujarat - “India's International Relationships beyond Banking”; Bank of India - Mumbai, Maharashtra - “Relationships beyond Banking”; Bank of Maharashtra - Pune, Maharashtra - “Ek Parivar Ek Bank”; Canara Bank - Bengaluru, Karnataka - “Together we can build a better life around us”; Central Bank of India - Mumbai, Maharashtra - “Central to you since 1911” (line extraction in the PDF reads “To you Since 1911”); Indian Bank - Chennai, Tamil Nadu - “Your own Bank”; Indian Overseas Bank - Chennai, Tamil Nadu - “Good people to grow with”; Punjab National Bank - New Delhi - “The name you can bank upon”; Punjab & Sind Bank - New Delhi - “Where service is a way of life”; Union Bank of India - Mumbai, Maharashtra - “Good people to bank with”; UCO Bank - Kolkata, West Bengal - “Honours your Trust”; State Bank of India - Mumbai, Maharashtra - “The Banker to every Indian”.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ]
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "content": "Federal Bank - Aluva, Kerala - “Your perfect banking Partner”; Catholic Syrian Bank Ltd. - Thrissur, Kerala - “Support all the way”; Dhanlaxmi Bank Ltd. - Thrissur, Kerala - “Tann, Mann, Dhan”; Karnataka Bank Ltd. - Mangalore, Karnataka - “Your family bank across India”; Lakshmi Vilas Bank Ltd. - Chennai, Tamil Nadu - “The changing face of Prosperity”; City Union Bank Ltd. - Kumbakonam, Tamil Nadu - “Trust and Excellence”; Karur Vysya Bank Ltd. - Karur, Tamil Nadu - “Smart way to Bank”; Tamilnad Mercantile Bank Ltd. - Thoothukudi, Tamil Nadu - “Be a step ahead of life”; Bandhan Bank - Kolkata, West Bengal - “Aapka Bhala, Sabki Bhalai”; YES Bank - Mumbai, Maharashtra - “Experience our Expertise” (old) / “Life Ko Banao Rich” (new).",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ]
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "content": "Axis Bank - Mumbai, Maharashtra - “Badhti ka Naam Zindagi”; HDFC Bank - Mumbai, Maharashtra - “We understand your world”; ICICI Bank - Vadodara/Mumbai, Gujarat/Maharashtra - “Khayaal Aapka” / “Hum Hain Na”; DCB Bank Ltd. - Mumbai, Maharashtra - no tagline shown; IndusInd Bank Ltd. - Mumbai, Maharashtra - “We Care Dil se” / “We make you feel richer”; Kotak Mahindra Bank Ltd. - Mumbai, Maharashtra - “Let's Make money Simple” / “Ab Kona Kona Kotak”; RBL Bank Ltd. - Mumbai, Maharashtra - “Apno ka Bank”; IDFC First Bank Ltd. - Chennai/Mumbai, Tamil Nadu/Maharashtra - “Banking Hatke”; Jammu & Kashmir Bank Ltd. - Srinagar, Jammu & Kashmir - “Serving to Empower”; Nainital Bank Ltd. - Nainital, Uttarakhand - “Banking with personal touch”; IDBI (Development Finance Institution) - Mumbai, Maharashtra - “Banking For All, Aao Sochein Bada” / “Bank Aisa Dost Jaisa”. The PDF note says where two headquarters are given, the first is the registered office and the second is the corporate office.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ]
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "content": "AU Small Finance Bank - Jaipur, Rajasthan - “Chalo Aage Badhein”; Capital Small Finance Bank - Jalandhar, Punjab - “Vishwas se Vikas Tak”; Fincare Small Finance Bank - Bengaluru, Karnataka - no tagline shown; Equitas Small Finance Bank - Chennai, Tamil Nadu - “It's Fun Banking”; ESAF Small Finance Bank - Thrissur, Kerala - “Joy of Banking”; Suryoday Small Finance Bank - Mumbai, Maharashtra - “A Bank of Smiles”; Ujjivan Small Finance Bank - Bengaluru, Karnataka - “Build a better life” / “We believe in your Belief”; Utkarsh Small Finance Bank - Varanasi, Uttar Pradesh - “Aapki umeed ka Khata”; North East Small Finance Bank - Guwahati, Assam - “Your Door Step Banker”; Jana Small Finance Bank - Bengaluru, Karnataka - “Paise ki kadar” / “Likho apni Kahani”.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ]
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "content": "Airtel Payments Bank - New Delhi - “India's first payments bank”; India Post Payments Bank - New Delhi - “Aapka Bank, Aapke Dwaar”; Fino Payments Bank - Mumbai - “Qadar aapki Mehnat ki”; Paytm Payments Bank - Noida - no official tagline shown; Jio Payments Bank - Mumbai - “India ka naya Bank”; NSDL Payments Bank - Mumbai - “Technology Trust and Reach”. The PDF annex says Fino Payments Bank Ltd., a Fino PayTech subsidiary, received RBI in-principle approval on 5 December 2025 to convert into a small finance bank; it describes Fino as the first and only payments bank to apply, as of March 2026.",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ]
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "content": "Citibank - New York; established 1812; operating in India since 1902; “Citi never sleeps” / “Let's Get it Done”. Standard Chartered Bank - London, UK; established 1969; operating in India since 1858; “Your Right Partner”. American Express Bank - New York; established 1850; India since 1921; “Don't Leave Home Without It”. HSBC - London, UK; established 1865; India since 1959; “The World's Local Bank”. Royal Bank of Scotland - Edinburgh; established 1727; India since 1921; “Make It Happen” / “Tomorrow Begins Today”. Deutsche Bank - Frankfurt, Germany; established 1870; India since 1980; “A Passion to Perform”. DBS Bank - Singapore; established 1968; India since 1995; “Live More, Bank Less”. BNP Paribas - Paris, France; established 2000; India since 1860; “The Bank for a Changing World”. Notes in the PDF: Standard Chartered is described as India's largest international bank, with 100 branches in 43 cities. HSBC was established in Hong Kong in 1865, moved its global HQ to London in 1993, and began in India in 1959 after acquiring Mercantile Bank of India (established in Mumbai in 1853).",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ]
+    }
+  ]
+}

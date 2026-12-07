@@ -1,0 +1,482 @@
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import {
+  ArrowDown, ArrowRight, ArrowUp, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight,
+  CircleHelp, Copy, Download, FileDown, FileUp, Filter, Layers3, LayoutGrid, ListChecks, Moon,
+  MoreHorizontal, Pencil, Plus, Search, Shuffle, SlidersHorizontal, Sun, Trash2, X, Zap,
+} from 'lucide-react';
+import type { AppData, CardType, Category, Difficulty, RevisionCard, RevisionDocument, RevisionStatus } from './types';
+import { defaultDocument, emptyStatus, makeAppData, mergeBundledLibrary, validateImport } from './data/loadData';
+import { loadLibrary, saveLibrary } from './data/storage';
+
+const STORAGE_KEY = 'reels-revision-v1';
+type View = 'home' | 'categories' | 'common' | 'bookmarks' | 'manage';
+type FeedMode = 'all' | 'random' | 'unrevised' | 'difficult' | 'bookmarked' | 'recent' | 'due';
+type Modal = { kind: 'card'; card?: RevisionCard; categoryId?: string } | { kind: 'category'; category?: Category } | { kind: 'delete-category'; category: Category } | { kind: 'import'; document: RevisionDocument & { progress?: Record<string, RevisionStatus> } } | null;
+
+const navigation: { id: View; label: string; icon: typeof Layers3 }[] = [
+  { id: 'home', label: 'Home', icon: Layers3 },
+  { id: 'categories', label: 'Categories', icon: LayoutGrid },
+  { id: 'common', label: 'Common', icon: Shuffle },
+  { id: 'bookmarks', label: 'Saved', icon: Bookmark },
+  { id: 'manage', label: 'Manage', icon: ListChecks },
+];
+
+const cardTypes: { value: CardType; label: string }[] = [
+  { value: 'fact', label: 'Fact' }, { value: 'question', label: 'Question & answer' }, { value: 'concept', label: 'Concept' },
+  { value: 'formula', label: 'Formula' }, { value: 'definition', label: 'Definition' }, { value: 'list', label: 'List' }, { value: 'note', label: 'Note' },
+  { value: 'rule', label: 'Rule' }, { value: 'shortcut', label: 'Shortcut' }, { value: 'example', label: 'Example' }, { value: 'comparison', label: 'Comparison' },
+  { value: 'exception', label: 'Exception' }, { value: 'process', label: 'Process' }, { value: 'theorem', label: 'Theorem' }, { value: 'trick', label: 'Trick' }, { value: 'table', label: 'Table' },
+];
+
+function uid(prefix: string) {
+  return `${prefix}_${crypto.randomUUID().replaceAll('-', '').slice(0, 12)}`;
+}
+
+function statusFor(data: AppData, cardId: string) {
+  return data.progress[cardId] ?? emptyStatus();
+}
+
+function saveFile(data: unknown, name: string) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  link.click();
+  URL.revokeObjectURL(url);
+}
+
+function IconButton({ label, onClick, children, className = '' }: { label: string; onClick: () => void; children: ReactNode; className?: string }) {
+  return <button type="button" className={`icon-button ${className}`} aria-label={label} title={label} onClick={onClick}>{children}</button>;
+}
+
+function Feed({
+  cards, categories, data, onStatus, onEdit, onDelete,
+}: {
+  cards: RevisionCard[]; categories: Category[]; data: AppData;
+  onStatus: (id: string, update: Partial<RevisionStatus>) => void;
+  onEdit: (card: RevisionCard) => void; onDelete: (card: RevisionCard) => void;
+}) {
+  const viewport = useRef<HTMLDivElement>(null);
+  const [range, setRange] = useState<[number, number]>([0, Math.min(5, cards.length)]);
+  const [position, setPosition] = useState(0);
+  const [viewportHeight, setViewportHeight] = useState(520);
+  const [answerOpen, setAnswerOpen] = useState(false);
+  const [showMenu, setShowMenu] = useState(false);
+  const frame = useRef(0);
+  const categoryNames = useMemo(() => new Map(categories.map((category) => [category.id, category.name])), [categories]);
+  const idsKey = cards.map((card) => card.id).join('\u0000');
+
+  useEffect(() => {
+    const element = viewport.current;
+    if (!element) return;
+    const resize = new ResizeObserver(() => setViewportHeight(element.clientHeight));
+    resize.observe(element);
+    setViewportHeight(element.clientHeight);
+    return () => resize.disconnect();
+  }, []);
+
+  useEffect(() => {
+    setRange([0, Math.min(5, cards.length)]);
+    setPosition(0);
+    setAnswerOpen(false);
+    if (viewport.current) viewport.current.scrollTop = 0;
+  }, [idsKey]);
+
+  function onScroll() {
+    if (frame.current) return;
+    frame.current = requestAnimationFrame(() => {
+      frame.current = 0;
+      if (!viewport.current || !cards.length) return;
+      const height = viewport.current.clientHeight;
+      const index = Math.min(cards.length - 1, Math.max(0, Math.round(viewport.current.scrollTop / height)));
+      const start = Math.max(0, index - 2);
+      const end = Math.min(cards.length, index + 3);
+      setPosition(index);
+      setRange((current) => current[0] === start && current[1] === end ? current : [start, end]);
+    });
+  }
+
+  function goTo(index: number) {
+    if (!viewport.current || !cards.length) return;
+    viewport.current.scrollTo({ top: Math.max(0, Math.min(cards.length - 1, index)) * viewport.current.clientHeight, behavior: 'smooth' });
+  }
+
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement || event.target instanceof HTMLSelectElement) return;
+      if (event.key === 'ArrowDown' || event.key.toLowerCase() === 'j') { event.preventDefault(); goTo(position + 1); }
+      if (event.key === 'ArrowUp' || event.key.toLowerCase() === 'k') { event.preventDefault(); goTo(position - 1); }
+    }
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [position, cards.length]);
+
+  if (!cards.length) return <div className="empty-feed"><div className="empty-mark"><Layers3 size={22} /></div><h2>No cards in this mix yet</h2><p>Add a card or choose another revision mode.</p></div>;
+
+  const height = viewportHeight;
+  return <div className="feed-shell">
+    <div className="feed-topline"><span className="feed-counter">{String(position + 1).padStart(2, '0')} <span>/ {String(cards.length).padStart(2, '0')}</span></span><div className="feed-meter"><span style={{ width: `${((position + 1) / cards.length) * 100}%` }} /></div><div className="feed-keyhint"><ArrowUp size={13} /><ArrowDown size={13} /><span>to move</span></div></div>
+    <div className="feed-viewport" ref={viewport} onScroll={onScroll}>
+      <div className="feed-window" style={{ paddingTop: range[0] * height, paddingBottom: Math.max(0, cards.length - range[1]) * height }}>
+        {cards.slice(range[0], range[1]).map((card, localIndex) => {
+          const index = range[0] + localIndex;
+          const status = statusFor(data, card.id);
+          return <article key={card.id} className="feed-slide" style={{ height }}>
+            <div className={`knowledge-card card-tone-${(index % 4) + 1}`}>
+              <div className="card-top"><span className="type-mark"><span className="type-dot" />{card.type ? cardTypes.find((item) => item.value === card.type)?.label : 'Knowledge card'}</span><div className="card-actions-top"><IconButton label={status.bookmarked ? 'Remove bookmark' : 'Bookmark'} onClick={() => onStatus(card.id, { bookmarked: !status.bookmarked })}><Bookmark size={18} fill={status.bookmarked ? 'currentColor' : 'none'} /></IconButton><div className="menu-wrap"><IconButton label="Card options" onClick={() => setShowMenu(!showMenu)}><MoreHorizontal size={19} /></IconButton>{showMenu && <div className="card-menu"><button onClick={() => { onEdit(card); setShowMenu(false); }}>Edit card</button><button className="danger-text" onClick={() => { onDelete(card); setShowMenu(false); }}>Delete card</button></div>}</div></div></div>
+              <div className="card-reading"><div className="card-copy">
+                <div className="card-category">{categoryNames.get(card.category) ?? 'Unsorted'}</div>
+                {card.title && <h2>{card.title}</h2>}
+                {card.question && <div className="question-line"><CircleHelp size={16} />{card.question}</div>}
+                <p className={`card-content ${card.type === 'table' || card.type === 'list' ? 'preserve-lines' : ''}`}>{card.content}</p>
+                {card.highlights?.length ? <ul className="highlight-list">{card.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul> : null}
+                {card.answer && <div className={`answer-box ${answerOpen ? 'is-open' : ''}`}><button onClick={() => setAnswerOpen(!answerOpen)}>{answerOpen ? 'Hide answer' : 'Reveal answer'}<ChevronDown size={15} /></button>{answerOpen && <p>{card.answer}</p>}</div>}
+                {card.explanation && <div className="explanation"><span>In context</span><p>{card.explanation}</p></div>}
+              </div></div>
+              <div className="card-bottom"><div className="tag-list">{(card.tags ?? []).slice(0, 3).map((tag) => <span key={tag}>#{tag}</span>)}</div><div className="card-bottom-meta">{card.source && <span>{card.source}</span>}{status.difficult && <span className="difficulty-badge">Needs another look</span>}</div></div>
+              <div className="card-orbit" aria-hidden="true" />
+            </div>
+            <div className="slide-actions"><button className={`quick-action ${status.revised ? 'is-done' : ''}`} onClick={() => onStatus(card.id, { revised: !status.revised, ...(status.revised ? {} : { revisionCount: status.revisionCount + 1, lastRevised: new Date().toISOString(), nextReviewAt: nextReviewDate(status.revisionCount) }) })}><Check size={16} />{status.revised ? 'Revised' : 'Mark revised'}</button><button className={`quick-action ${status.difficult ? 'is-difficult' : ''}`} onClick={() => onStatus(card.id, { difficult: !status.difficult, revised: status.difficult ? status.revised : false, ...(status.difficult ? {} : { nextReviewAt: nextReviewDate(status.revisionCount, true) }) })}><Zap size={16} />{status.difficult ? 'Difficult' : 'Mark difficult'}</button></div>
+          </article>;
+        })}
+      </div>
+    </div>
+    <div className="feed-controls"><button className="round-nav" aria-label="Previous card" onClick={() => goTo(position - 1)} disabled={position === 0}><ChevronLeft size={18} /></button><span>{position === cards.length - 1 ? 'End of this mix' : 'Keep going at your pace'}</span><button className="round-nav next" aria-label="Next card" onClick={() => goTo(position + 1)} disabled={position === cards.length - 1}><ChevronRight size={18} /></button></div>
+  </div>;
+}
+
+function nextReviewDate(count: number, sooner = false) {
+  const days = sooner ? 1 : [1, 3, 7, 14, 30][Math.min(count, 4)];
+  const date = new Date();
+  date.setDate(date.getDate() + days);
+  return date.toISOString();
+}
+
+function App() {
+  const [data, setData] = useState<AppData>(() => makeAppData(defaultDocument));
+  const [storageReady, setStorageReady] = useState(false);
+  const [view, setView] = useState<View>('home');
+  const [mode, setMode] = useState<FeedMode>('all');
+  const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
+  const [categorySheet, setCategorySheet] = useState(false);
+  const [mobileControlsOpen, setMobileControlsOpen] = useState(false);
+  const [categorySearch, setCategorySearch] = useState('');
+  const [search, setSearch] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [modal, setModal] = useState<Modal>(null);
+  const [toast, setToast] = useState('');
+  const [sampleWelcome, setSampleWelcome] = useState(false);
+  const [categoryFilter, setCategoryFilter] = useState('all');
+  const [importMode, setImportMode] = useState<'append' | 'replace'>('append');
+  const [duplicateMode, setDuplicateMode] = useState<'skip' | 'update'>('skip');
+  const importInput = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    let active = true;
+    void loadLibrary(STORAGE_KEY).then((saved) => {
+      if (!active) return;
+      setData(mergeBundledLibrary(saved));
+      if (!saved) setSampleWelcome(true);
+      setStorageReady(true);
+    }).catch(() => {
+      if (!active) return;
+      setSampleWelcome(true);
+      setStorageReady(true);
+      setToast('Could not read saved data. The bundled library is ready to use.');
+    });
+    return () => { active = false; };
+  }, []);
+
+  useEffect(() => {
+    if (!storageReady || sampleWelcome) return;
+    void saveLibrary(data, STORAGE_KEY).catch((error: unknown) => setToast(error instanceof Error ? error.message : 'Could not save this library.'));
+  }, [data, sampleWelcome, storageReady]);
+
+  useEffect(() => {
+    if (!toast) return;
+    const timer = window.setTimeout(() => setToast(''), 2600);
+    return () => window.clearTimeout(timer);
+  }, [toast]);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = data.theme;
+  }, [data.theme]);
+
+  const categoryById = useMemo(() => new Map(data.categories.map((category) => [category.id, category.name])), [data.categories]);
+  const randomOrder = useMemo(() => {
+    const cards = [...data.cards];
+    for (let i = cards.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [cards[i], cards[j]] = [cards[j], cards[i]];
+    }
+    return cards;
+  }, [data.cards]);
+  const feedCards = useMemo(() => {
+    let cards = (mode === 'random' ? randomOrder : data.cards).filter((card) => {
+      if (view === 'bookmarks' && !statusFor(data, card.id).bookmarked) return false;
+      if (selectedCategories.length && ['home', 'common'].includes(view) && !selectedCategories.includes(card.category)) return false;
+      const query = search.trim().toLowerCase();
+      if (query && !`${card.title ?? ''} ${card.content} ${card.explanation ?? ''} ${card.question ?? ''} ${card.answer ?? ''} ${(card.tags ?? []).join(' ')} ${categoryById.get(card.category) ?? ''}`.toLowerCase().includes(query)) return false;
+      return true;
+    });
+    if (mode === 'unrevised') cards = cards.filter((card) => !statusFor(data, card.id).revised);
+    if (mode === 'difficult') cards = cards.filter((card) => statusFor(data, card.id).difficult);
+    if (mode === 'due') cards = cards.filter((card) => {
+      const next = statusFor(data, card.id).nextReviewAt;
+      return Boolean(next && new Date(next).getTime() <= Date.now());
+    });
+    if (mode === 'bookmarked' || view === 'bookmarks') cards = cards.filter((card) => statusFor(data, card.id).bookmarked);
+    if (mode === 'recent') cards = [...cards].reverse();
+    return cards;
+  }, [data, view, selectedCategories, search, categoryById, mode, randomOrder]);
+
+  const stats = useMemo(() => {
+    const revised = data.cards.filter((card) => statusFor(data, card.id).revised).length;
+    return {
+      total: data.cards.length,
+      categories: data.categories.length,
+      revised,
+      unrevised: data.cards.length - revised,
+      difficult: data.cards.filter((card) => statusFor(data, card.id).difficult).length,
+      bookmarked: data.cards.filter((card) => statusFor(data, card.id).bookmarked).length,
+      progress: data.cards.length ? Math.round((revised / data.cards.length) * 100) : 0,
+    };
+  }, [data]);
+
+  const title = navigation.find((item) => item.id === view)?.label ?? 'Home';
+  const isFeed = ['home', 'common', 'bookmarks'].includes(view);
+
+  function updateStatus(id: string, update: Partial<RevisionStatus>) {
+    setData((current) => ({ ...current, progress: { ...current.progress, [id]: { ...statusFor(current, id), ...update } } }));
+  }
+
+  function showFeed(nextMode: FeedMode, categories: string[] = []) {
+    setMode(nextMode);
+    setSelectedCategories(categories);
+    setCategorySheet(false);
+    setView(nextMode === 'bookmarked' ? 'bookmarks' : nextMode === 'all' && categories.length === 0 ? 'home' : 'common');
+  }
+
+  function navigate(next: View) {
+    setView(next);
+    setSearch('');
+    if (next === 'home') { setMode('all'); setSelectedCategories([]); }
+    else if (next === 'common') setMode('all');
+    else if (next === 'bookmarks') setMode('bookmarked');
+  }
+
+  function saveCategory(name: string, category?: Category) {
+    const value = name.trim();
+    if (!value) return;
+    setData((current) => category
+      ? { ...current, categories: current.categories.map((item) => item.id === category.id ? { ...item, name: value } : item) }
+      : { ...current, categories: [...current.categories, { id: uid('cat'), name: value }] });
+    setModal(null);
+    setToast(category ? 'Category renamed' : 'Category created');
+  }
+
+  function saveCard(card: RevisionCard) {
+    setData((current) => {
+      const exists = current.cards.some((item) => item.id === card.id);
+      return { ...current, cards: exists ? current.cards.map((item) => item.id === card.id ? card : item) : [...current.cards, card] };
+    });
+    setModal(null);
+    setToast('Card saved');
+  }
+
+  function deleteCard(card: RevisionCard) {
+    if (!window.confirm(`Delete “${card.title || card.content.slice(0, 48)}”?`)) return;
+    setData((current) => {
+      const progress = { ...current.progress };
+      delete progress[card.id];
+      return { ...current, cards: current.cards.filter((item) => item.id !== card.id), progress };
+    });
+    setToast('Card deleted');
+  }
+
+  function duplicateCard(card: RevisionCard) {
+    saveCard({ ...card, id: uid('card'), title: card.title ? `${card.title} copy` : undefined });
+  }
+
+  function completeCategoryDelete(category: Category, action: 'move' | 'delete', destination?: string) {
+    setData((current) => {
+      let cards = current.cards;
+      let progress = current.progress;
+      const linked = cards.filter((card) => card.category === category.id);
+      if (action === 'move' && destination) cards = cards.map((card) => card.category === category.id ? { ...card, category: destination } : card);
+      if (action === 'delete') {
+        const removed = new Set(linked.map((card) => card.id));
+        cards = cards.filter((card) => !removed.has(card.id));
+        progress = Object.fromEntries(Object.entries(progress).filter(([id]) => !removed.has(id)));
+      }
+      return { ...current, categories: current.categories.filter((item) => item.id !== category.id), cards, progress };
+    });
+    setModal(null);
+    setToast('Category deleted');
+  }
+
+  function importFile(file?: File) {
+    if (!file) return;
+    void file.text().then((text) => {
+      const document = validateImport(JSON.parse(text));
+      setModal({ kind: 'import', document });
+    }).catch((error: unknown) => setToast(error instanceof Error ? error.message : 'Could not read this JSON file.'));
+    if (importInput.current) importInput.current.value = '';
+  }
+
+  function applyImport() {
+    if (!modal || modal.kind !== 'import') return;
+    const incoming = modal.document;
+    if (importMode === 'replace') {
+      setData((current) => makeAppData(incoming, current.theme, incoming.progress ?? {}));
+      setToast('Library replaced from JSON');
+    } else {
+      const currentCategoryIds = new Map(data.categories.map((category) => [category.id, category.name]));
+      const conflict = incoming.categories.find((category) => currentCategoryIds.has(category.id) && currentCategoryIds.get(category.id) !== category.name);
+      if (conflict) { setToast(`Category ID “${conflict.id}” already has a different name.`); return; }
+      setData((current) => {
+        const categories = [...current.categories];
+        const knownCategories = new Set(categories.map((category) => category.id));
+        incoming.categories.forEach((category) => { if (!knownCategories.has(category.id)) categories.push(category); });
+        const cards = [...current.cards];
+        const progress = { ...current.progress };
+        const indexById = new Map(cards.map((card, index) => [card.id, index]));
+        incoming.cards.forEach((card) => {
+          const existing = indexById.get(card.id);
+          if (existing === undefined) { indexById.set(card.id, cards.length); cards.push(card); }
+          else if (duplicateMode === 'update') cards[existing] = card;
+          if (incoming.progress?.[card.id] && (existing === undefined || duplicateMode === 'update')) progress[card.id] = incoming.progress[card.id];
+        });
+        return makeAppData({ categories, cards }, current.theme, progress);
+      });
+      setToast('JSON added to your library');
+    }
+    setModal(null);
+  }
+
+  function resetLibrary() {
+    if (!window.confirm('Reset the library to the bundled JSON files? Your browser edits will be removed.')) return;
+    setData((current) => makeAppData(defaultDocument, current.theme));
+    setSampleWelcome(false);
+    setToast('Bundled library restored');
+  }
+
+  function startFresh(useSamples: boolean) {
+    setData((current) => makeAppData(useSamples ? defaultDocument : { categories: [], cards: [] }, current.theme));
+    setSampleWelcome(false);
+  }
+
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.key === 'Escape') { setModal(null); setCategorySheet(false); setMobileControlsOpen(false); }
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); setSearchOpen(true); window.setTimeout(() => document.querySelector<HTMLInputElement>('.global-search input')?.focus(), 0); }
+    }
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  if (!storageReady) return <div className="boot-screen"><span className="brand-symbol"><Layers3 size={19} /></span><span>Opening your library…</span></div>;
+
+  return <div className={`app-frame ${isFeed ? 'mobile-feed-active' : ''}`} data-theme={data.theme}>
+    <aside className="sidebar">
+      <button className="brand" onClick={() => showFeed('all')} aria-label="Go to home"><span className="brand-symbol"><Layers3 size={19} /></span><span className="brand-name">Reels<span>Revision</span></span></button>
+      <div className="sidebar-section-label">Your space</div>
+      <nav className="primary-nav">{navigation.map(({ id, label, icon: Icon }) => <button key={id} className={view === id ? 'active' : ''} onClick={() => navigate(id)}>{<Icon size={18} strokeWidth={1.8} />}<span>{label}</span>{id === 'bookmarks' && stats.bookmarked > 0 && <small>{stats.bookmarked}</small>}</button>)}</nav>
+      <div className="sidebar-categories"><div className="sidebar-section-label">Collections <button aria-label="Add category" onClick={() => setModal({ kind: 'category' })}><Plus size={15} /></button></div>{data.categories.slice(0, 5).map((category, index) => <button key={category.id} onClick={() => showFeed('all', [category.id])}><span className={`collection-dot dot-${index % 4}`} />{category.name}<small>{data.cards.filter((card) => card.category === category.id).length}</small></button>)}{data.categories.length > 5 && <button className="all-collections" onClick={() => setView('categories')}>See all {data.categories.length}</button>}</div>
+      <div className="sidebar-foot"><div className="local-badge"><span />Stored on this device</div><button className="theme-toggle" onClick={() => setData((current) => ({ ...current, theme: current.theme === 'dark' ? 'light' : 'dark' }))}>{data.theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}{data.theme === 'dark' ? 'Light appearance' : 'Dark appearance'}</button><div className="sidebar-footnote">A little, remembered well.</div></div>
+    </aside>
+
+    <div className="app-main">
+      <header className="topbar"><div className="topbar-title"><span className="mobile-brand-icon"><Layers3 size={17} /></span><div><div className="eyebrow">Your personal library</div><h1>{title}</h1></div></div><div className="topbar-actions">
+        {searchOpen ? <div className="global-search"><Search size={16} /><input autoFocus value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search cards and categories" onKeyDown={(event) => event.key === 'Escape' && setSearchOpen(false)} /><button onClick={() => { setSearch(''); setSearchOpen(false); }} aria-label="Close search"><X size={16} /></button></div> : <IconButton label="Search" onClick={() => setSearchOpen(true)}><Search size={18} /></IconButton>}
+        <button className="add-card-button" onClick={() => setModal({ kind: 'card' })}><Plus size={16} /><span>Add card</span></button>
+      </div></header>
+
+      <main className="view-content">
+        {isFeed && <>
+          <div className="feed-heading"><div><h2>{view === 'bookmarks' ? 'Worth keeping close' : view === 'common' ? 'A little from everywhere' : selectedCategories.length ? categoryById.get(selectedCategories[0]) ?? 'Your cards' : 'One thought at a time'}</h2><p>{view === 'bookmarks' ? 'The ideas you saved for another pass.' : `${feedCards.length} ${feedCards.length === 1 ? 'card' : 'cards'} in this mix`}</p></div><div className="feed-heading-actions">{view !== 'bookmarks' && <button className={`filter-button ${selectedCategories.length ? 'selected' : ''}`} onClick={() => setCategorySheet(true)}><Filter size={15} />{selectedCategories.length ? `${selectedCategories.length} selected` : 'Choose categories'}<ChevronDown size={14} /></button>}<div className="shuffle-count"><Shuffle size={15} /><span>{stats.progress}% revised</span></div></div></div>
+          {view === 'common' && <div className="mode-pills" role="group" aria-label="Revision mix">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Bookmarked' }, { id: 'recent', label: 'Recently added' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); if (item.id === 'bookmarked') setView('bookmarks'); }}>{item.label}</button>)}</div>}
+          <Feed cards={feedCards} categories={data.categories} data={data} onStatus={updateStatus} onEdit={(card) => setModal({ kind: 'card', card })} onDelete={deleteCard} />
+        </>}
+
+        {view === 'categories' && <section className="page-section"><div className="section-heading"><div><p>Make the structure your own</p><h2>Your categories</h2></div><button className="primary-button" onClick={() => setModal({ kind: 'category' })}><Plus size={16} />New category</button></div>
+          {data.categories.length ? <div className="category-grid">{data.categories.map((category, index) => { const cards = data.cards.filter((card) => card.category === category.id); const done = cards.filter((card) => statusFor(data, card.id).revised).length; return <article className="category-card" key={category.id}><div className="category-card-top"><span className={`collection-icon icon-${index % 4}`}><Layers3 size={18} /></span><button className="quiet-icon" onClick={() => setModal({ kind: 'category', category })} aria-label={`Edit ${category.name}`}><Pencil size={15} /></button></div><h3>{category.name}</h3><p>{cards.length} {cards.length === 1 ? 'card' : 'cards'} · {done} revised</p><div className="category-progress"><span style={{ width: `${cards.length ? done / cards.length * 100 : 0}%` }} /></div><div className="category-card-actions"><button onClick={() => showFeed('all', [category.id])}>Open feed<ArrowRight size={15} /></button><button onClick={() => setModal({ kind: 'card', categoryId: category.id })}>Add card<Plus size={15} /></button></div></article>; })}<button className="new-category-tile" onClick={() => setModal({ kind: 'category' })}><span><Plus size={20} /></span><strong>Create a category</strong><small>Group cards in a way that works for you.</small></button></div> : <div className="empty-panel"><div className="empty-mark"><LayoutGrid size={21} /></div><h3>No categories yet</h3><p>Create your first category, then start adding cards.</p><button className="primary-button" onClick={() => setModal({ kind: 'category' })}><Plus size={16} />Create category</button></div>}
+        </section>}
+
+        {view === 'manage' && <section className="page-section manage-page"><div className="section-heading"><div><p>Everything you have saved</p><h2>Library overview</h2></div><div className="manage-actions"><button className="secondary-button" onClick={() => saveFile(data, 'revision-library.json')}><FileDown size={16} />Export JSON</button><button className="secondary-button" onClick={() => importInput.current?.click()}><FileUp size={16} />Import JSON</button><input ref={importInput} type="file" accept=".json,application/json" hidden onChange={(event) => importFile(event.target.files?.[0])} /></div></div>
+          <div className="stat-grid"><Stat label="Cards" value={stats.total} note="Across your library" icon={<Layers3 size={17} />} /><Stat label="Categories" value={stats.categories} note="Made for your way of thinking" icon={<LayoutGrid size={17} />} /><Stat label="Revised" value={stats.revised} note={`${stats.progress}% of all cards`} icon={<Check size={17} />} /><Stat label="Needs a look" value={stats.difficult} note={`${stats.unrevised} not revised yet`} icon={<Zap size={17} />} /></div>
+          <div className="manage-toolbar"><div className="manage-title"><h3>All cards</h3><span>{feedCards.length} shown</span></div><div className="toolbar-filters"><select value={categoryFilter} onChange={(event) => setCategoryFilter(event.target.value)} aria-label="Filter by category"><option value="all">Every category</option>{data.categories.map((category) => <option key={category.id} value={category.id}>{category.name}</option>)}</select><button className="secondary-button compact" onClick={resetLibrary}><Download size={15} />Reset library</button></div></div>
+          {data.cards.length ? <div className="card-table">{data.cards.filter((card) => (categoryFilter === 'all' || card.category === categoryFilter) && (!search || `${card.title ?? ''} ${card.content} ${categoryById.get(card.category) ?? ''} ${(card.tags ?? []).join(' ')}`.toLowerCase().includes(search.toLowerCase()))).map((card) => { const status = statusFor(data, card.id); return <div className="card-row" key={card.id}><span className={`row-type-dot row-${card.type ?? 'fact'}`} /><div className="row-copy"><strong>{card.title || card.content.slice(0, 66)}</strong><span>{categoryById.get(card.category) ?? 'Unsorted'} · {card.type ?? 'fact'}</span></div><div className="row-status">{status.revised && <span className="state-pill done-pill">Revised</span>}{status.difficult && <span className="state-pill hard-pill">Difficult</span>}{status.bookmarked && <Bookmark size={14} />}</div><div className="row-actions"><IconButton label="Duplicate card" onClick={() => duplicateCard(card)}><Copy size={15} /></IconButton><IconButton label="Edit card" onClick={() => setModal({ kind: 'card', card })}><Pencil size={15} /></IconButton><IconButton label="Delete card" onClick={() => deleteCard(card)}><Trash2 size={15} /></IconButton></div></div>; })}</div> : <div className="empty-panel"><h3>Your library is clear</h3><p>Add a card or import a JSON collection to get started.</p><button className="primary-button" onClick={() => setModal({ kind: 'card' })}><Plus size={16} />Create first card</button></div>}
+          <div className="storage-note"><span className="local-badge"><span />Local only</span><p>Your library lives in this browser. Export a JSON backup to move it to another device.</p></div>
+        </section>}
+      </main>
+      <nav className="mobile-nav">{navigation.map(({ id, label, icon: Icon }) => <button key={id} className={view === id ? 'active' : ''} onClick={() => navigate(id)}><Icon size={19} strokeWidth={1.8} /><span>{label}</span></button>)}</nav>
+    </div>
+
+    {isFeed && <div className="mobile-controls-wrap">
+      <button className="mobile-controls-toggle" aria-label={mobileControlsOpen ? 'Close controls' : 'Open controls'} aria-expanded={mobileControlsOpen} onClick={() => setMobileControlsOpen((open) => !open)}><SlidersHorizontal size={20} /></button>
+      {mobileControlsOpen && <>
+        <button className="mobile-controls-scrim" aria-label="Close controls" onClick={() => setMobileControlsOpen(false)} />
+        <section className="mobile-controls-panel" role="dialog" aria-modal="true" aria-labelledby="mobile-controls-title">
+          <div className="mobile-controls-heading"><div className="mobile-controls-brand"><span className="brand-symbol"><Layers3 size={18} /></span><div><strong id="mobile-controls-title">Reels Revision</strong><small>{stats.total} cards · {stats.progress}% revised</small></div></div><IconButton label="Close controls" onClick={() => setMobileControlsOpen(false)}><X size={18} /></IconButton></div>
+          <label className="mobile-panel-search"><Search size={16} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search cards" /></label>
+          <div className="mobile-panel-section"><strong>Revision mode</strong><div className="mobile-mode-grid">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Saved' }, { id: 'recent', label: 'Recent' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); if (item.id === 'bookmarked') setView('bookmarks'); }}>{item.label}</button>)}</div></div>
+          <div className="mobile-panel-section"><strong>Choose categories</strong><label className="mobile-panel-search compact"><Search size={15} /><input value={categorySearch} onChange={(event) => setCategorySearch(event.target.value)} placeholder="Search categories" /></label><div className="mobile-category-list">{data.categories.filter((category) => category.name.toLowerCase().includes(categorySearch.trim().toLowerCase())).map((category) => <label key={category.id}><input type="checkbox" checked={selectedCategories.includes(category.id)} onChange={(event) => setSelectedCategories((current) => event.target.checked ? [...current, category.id] : current.filter((id) => id !== category.id))} /><span>{category.name}</span><small>{data.cards.filter((card) => card.category === category.id).length}</small></label>)}{!data.categories.some((category) => category.name.toLowerCase().includes(categorySearch.trim().toLowerCase())) && <p className="category-empty">No categories match.</p>}</div><button className="primary-button mobile-apply" onClick={() => { setView(selectedCategories.length ? 'common' : 'home'); setMode('all'); setMobileControlsOpen(false); }}>Show cards</button></div>
+          <div className="mobile-panel-links">{navigation.filter((item) => !['home','common'].includes(item.id)).map(({ id, label, icon: Icon }) => <button key={id} onClick={() => { navigate(id); setMobileControlsOpen(false); }}><Icon size={17} />{label}<ChevronRight size={15} /></button>)}<button onClick={() => setData((current) => ({ ...current, theme: current.theme === 'dark' ? 'light' : 'dark' }))}>{data.theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}{data.theme === 'dark' ? 'Light appearance' : 'Dark appearance'}<ChevronRight size={15} /></button></div>
+        </section>
+      </>}
+    </div>}
+
+    {categorySheet && <div className="sheet-backdrop" onMouseDown={(event) => event.target === event.currentTarget && setCategorySheet(false)}><section className="category-sheet" role="dialog" aria-modal="true" aria-labelledby="category-sheet-title"><div className="sheet-handle" /><div className="modal-heading"><div><p>Build a custom mix</p><h2 id="category-sheet-title">Choose categories</h2></div><IconButton label="Close" onClick={() => setCategorySheet(false)}><X size={18} /></IconButton></div>{data.categories.length ? <div className="category-check-list">{data.categories.map((category) => <label key={category.id}><input type="checkbox" checked={selectedCategories.includes(category.id)} onChange={(event) => setSelectedCategories((current) => event.target.checked ? [...current, category.id] : current.filter((id) => id !== category.id))} /><span>{category.name}</span><small>{data.cards.filter((card) => card.category === category.id).length}</small></label>)}</div> : <p className="muted-copy">Create a category to make a custom mix.</p>}<div className="modal-footer"><button className="text-button" onClick={() => setSelectedCategories([])}>Clear selection</button><button className="primary-button" onClick={() => { setView('common'); setMode('all'); setCategorySheet(false); }}>Show mix <ArrowRight size={15} /></button></div></section></div>}
+
+    {sampleWelcome && <div className="welcome-backdrop"><section className="welcome-dialog"><span className="welcome-glyph"><Layers3 size={23} /></span><p className="eyebrow">A space for what you want to keep</p><h2>Start with a few cards,<br />or make this your own.</h2><p className="welcome-copy">Reels Revision works with anything you want to remember. Your library stays on this device.</p><div className="welcome-options"><button className="primary-button" onClick={() => startFresh(true)}>Explore sample cards<ArrowRight size={16} /></button><button className="secondary-button" onClick={() => startFresh(false)}>Start with an empty library</button></div><span className="welcome-footnote">Edit, remove, or replace every sample.</span></section></div>}
+
+    {modal?.kind === 'card' && <CardEditor card={modal.card} categoryId={modal.categoryId} categories={data.categories} onClose={() => setModal(null)} onSave={saveCard} onCreateCategory={() => setModal({ kind: 'category' })} />}
+    {modal?.kind === 'category' && <CategoryEditor category={modal.category} onClose={() => setModal(null)} onSave={(name) => saveCategory(name, modal.category)} onDelete={() => setModal({ kind: 'delete-category', category: modal.category! })} />}
+    {modal?.kind === 'delete-category' && <DeleteCategoryDialog category={modal.category} categories={data.categories} cardCount={data.cards.filter((card) => card.category === modal.category.id).length} onClose={() => setModal(null)} onDelete={completeCategoryDelete} />}
+    {modal?.kind === 'import' && <div className="dialog-backdrop"><section className="dialog import-dialog" role="dialog" aria-modal="true"><div className="modal-heading"><div><p>Bring cards into your library</p><h2>Import JSON</h2></div><IconButton label="Close" onClick={() => setModal(null)}><X size={18} /></IconButton></div><div className="import-summary"><strong>{modal.document.cards.length} cards</strong><span>in {modal.document.categories.length} categories</span></div><label className="field-label">Import mode<select value={importMode} onChange={(event) => setImportMode(event.target.value as 'append' | 'replace')}><option value="append">Add to my library</option><option value="replace">Replace my library</option></select></label>{importMode === 'append' && <label className="field-label">When a card ID already exists<select value={duplicateMode} onChange={(event) => setDuplicateMode(event.target.value as 'skip' | 'update')}><option value="skip">Keep my existing card</option><option value="update">Update it from this file</option></select></label>}<p className="dialog-hint">The file must use the standard categories and cards JSON structure. Invalid files are not applied.</p><div className="modal-footer"><button className="secondary-button" onClick={() => setModal(null)}>Cancel</button><button className="primary-button" onClick={applyImport}>{importMode === 'replace' ? 'Replace library' : 'Add cards'}</button></div></section></div>}
+    {toast && <div className="toast" role="status">{toast}</div>}
+  </div>;
+}
+
+function Stat({ label, value, note, icon }: { label: string; value: number; note: string; icon: ReactNode }) {
+  return <article className="stat-card"><span className="stat-icon">{icon}</span><span className="stat-label">{label}</span><strong>{value}</strong><small>{note}</small></article>;
+}
+
+function CardEditor({ card, categoryId, categories, onClose, onSave, onCreateCategory }: { card?: RevisionCard; categoryId?: string; categories: Category[]; onClose: () => void; onSave: (card: RevisionCard) => void; onCreateCategory: () => void }) {
+  const [form, setForm] = useState(() => ({
+    title: card?.title ?? '', category: card?.category ?? categoryId ?? categories[0]?.id ?? '', type: card?.type ?? 'fact' as CardType,
+    content: card?.content ?? '', question: card?.question ?? '', answer: card?.answer ?? '', explanation: card?.explanation ?? '',
+    highlights: card?.highlights?.join('\n') ?? '', tags: card?.tags?.join(', ') ?? '', source: card?.source ?? '', date: card?.date ?? '', difficulty: card?.difficulty ?? '' as Difficulty | '',
+  }));
+  function set<K extends keyof typeof form>(key: K, value: (typeof form)[K]) { setForm((current) => ({ ...current, [key]: value })); }
+  function submit(event: FormEvent) {
+    event.preventDefault();
+    if (!form.category) return;
+    onSave({
+      id: card?.id ?? uid('card'), category: form.category, content: form.content.trim(),
+      ...(form.title.trim() ? { title: form.title.trim() } : {}), ...(form.type ? { type: form.type } : {}),
+      ...(form.question.trim() ? { question: form.question.trim() } : {}), ...(form.answer.trim() ? { answer: form.answer.trim() } : {}),
+      ...(form.explanation.trim() ? { explanation: form.explanation.trim() } : {}),
+      ...(form.highlights.trim() ? { highlights: form.highlights.split('\n').map((item) => item.trim()).filter(Boolean) } : {}),
+      ...(form.tags.trim() ? { tags: form.tags.split(',').map((item) => item.trim()).filter(Boolean) } : {}),
+      ...(form.source.trim() ? { source: form.source.trim() } : {}), ...(form.date ? { date: form.date } : {}),
+      ...(form.difficulty ? { difficulty: form.difficulty as Difficulty } : {}),
+    });
+  }
+  return <div className="dialog-backdrop"><section className="dialog card-editor" role="dialog" aria-modal="true" aria-labelledby="card-editor-title"><div className="modal-heading"><div><p>Your notes, your format</p><h2 id="card-editor-title">{card ? 'Edit card' : 'New card'}</h2></div><IconButton label="Close" onClick={onClose}><X size={18} /></IconButton></div>{categories.length ? <form onSubmit={submit}><div className="form-grid"><label className="field-label">Title <span>optional</span><input value={form.title} onChange={(event) => set('title', event.target.value)} placeholder="Give this card a name" /></label><label className="field-label">Category<select value={form.category} onChange={(event) => set('category', event.target.value)}>{categories.map((category) => <option value={category.id} key={category.id}>{category.name}</option>)}</select></label><label className="field-label">Card type<select value={form.type} onChange={(event) => set('type', event.target.value as CardType)}>{cardTypes.map((type) => <option value={type.value} key={type.value}>{type.label}</option>)}</select></label><label className="field-label">Difficulty<select value={form.difficulty} onChange={(event) => set('difficulty', event.target.value as Difficulty | '')}><option value="">Not set</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></label><label className="field-label field-wide">Content <span>required</span><textarea required rows={4} value={form.content} onChange={(event) => set('content', event.target.value)} placeholder="Write the idea in your own words" /></label><label className="field-label field-wide">Question <span>optional</span><textarea rows={2} value={form.question} onChange={(event) => set('question', event.target.value)} placeholder="A prompt to recall" /></label><label className="field-label field-wide">Answer <span>optional</span><textarea rows={2} value={form.answer} onChange={(event) => set('answer', event.target.value)} placeholder="Reveal after you think" /></label><label className="field-label field-wide">Explanation <span>optional</span><textarea rows={2} value={form.explanation} onChange={(event) => set('explanation', event.target.value)} placeholder="Add context or a worked explanation" /></label><label className="field-label">Highlights <span>one per line</span><textarea rows={2} value={form.highlights} onChange={(event) => set('highlights', event.target.value)} placeholder="A key point" /></label><label className="field-label">Tags <span>comma separated</span><input value={form.tags} onChange={(event) => set('tags', event.target.value)} placeholder="ideas, review" /></label><label className="field-label">Source <span>optional</span><input value={form.source} onChange={(event) => set('source', event.target.value)} placeholder="Where this came from" /></label><label className="field-label">Date <span>optional</span><input type="date" value={form.date} onChange={(event) => set('date', event.target.value)} /></label></div><div className="modal-footer"><button type="button" className="secondary-button" onClick={onClose}>Cancel</button><button className="primary-button" type="submit">Save card</button></div></form> : <div className="empty-inline"><p>Create a category before adding a card.</p><button className="primary-button" onClick={onCreateCategory}><Plus size={15} />Create category</button></div>}</section></div>;
+}
+
+function CategoryEditor({ category, onClose, onSave, onDelete }: { category?: Category; onClose: () => void; onSave: (name: string) => void; onDelete: () => void }) {
+  const [name, setName] = useState(category?.name ?? '');
+  return <div className="dialog-backdrop"><section className="dialog small-dialog" role="dialog" aria-modal="true"><div className="modal-heading"><div><p>Organize your knowledge</p><h2>{category ? 'Rename category' : 'Create category'}</h2></div><IconButton label="Close" onClick={onClose}><X size={18} /></IconButton></div><form onSubmit={(event) => { event.preventDefault(); onSave(name); }}><label className="field-label">Category name<input autoFocus required maxLength={80} value={name} onChange={(event) => setName(event.target.value)} placeholder="A name that makes sense to you" /></label><div className="modal-footer">{category && <button type="button" className="text-button danger-text" onClick={onDelete}><Trash2 size={15} />Delete</button>}<span className="spacer" /><button type="button" className="secondary-button" onClick={onClose}>Cancel</button><button type="submit" className="primary-button">{category ? 'Save name' : 'Create category'}</button></div></form></section></div>;
+}
+
+function DeleteCategoryDialog({ category, categories, cardCount, onClose, onDelete }: { category: Category; categories: Category[]; cardCount: number; onClose: () => void; onDelete: (category: Category, action: 'move' | 'delete', destination?: string) => void }) {
+  const destinations = categories.filter((item) => item.id !== category.id);
+  const [action, setAction] = useState<'move' | 'delete'>(destinations.length ? 'move' : 'delete');
+  const [destination, setDestination] = useState(destinations[0]?.id ?? '');
+  return <div className="dialog-backdrop"><section className="dialog small-dialog" role="dialog" aria-modal="true"><div className="modal-heading"><div><p>Remove this collection</p><h2>Delete “{category.name}”?</h2></div><IconButton label="Close" onClick={onClose}><X size={18} /></IconButton></div><p className="dialog-hint">{cardCount ? `This category has ${cardCount} ${cardCount === 1 ? 'card' : 'cards'}.` : 'This category is empty.'}</p>{cardCount > 0 && <div className="delete-options">{destinations.length > 0 && <label><input type="radio" checked={action === 'move'} onChange={() => setAction('move')} />Move cards to another category</label>}<label><input type="radio" checked={action === 'delete'} onChange={() => setAction('delete')} />Delete its cards too</label></div>}{action === 'move' && cardCount > 0 && <label className="field-label">Move cards to<select value={destination} onChange={(event) => setDestination(event.target.value)}>{destinations.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select></label>}<div className="modal-footer"><button className="secondary-button" onClick={onClose}>Cancel</button><button className="primary-button" onClick={() => onDelete(category, action, destination)}>{action === 'move' && cardCount > 0 ? 'Move and delete' : 'Delete category'}</button></div></section></div>;
+}
+
+export default App;

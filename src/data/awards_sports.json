@@ -1,0 +1,324 @@
+{
+  "categories": [
+    {
+      "id": "cat_international_awards",
+      "name": "International Awards"
+    },
+    {
+      "id": "cat_indian_awards",
+      "name": "Indian Awards and Honours"
+    },
+    {
+      "id": "cat_national_sports_awards",
+      "name": "National Sports Awards"
+    },
+    {
+      "id": "cat_international_sports_agencies",
+      "name": "International Sports Agencies"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_awards_sports_nobel_prize_categories",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "content": "Alfred Nobel's 1895 will funded the prizes; first awarded in 1901. Physics and Chemistry are awarded by the Royal Swedish Academy of Sciences; Physiology or Medicine by the Karolinska Institute; Literature by the Swedish Academy; Peace by the Norwegian Nobel Committee. The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel was established in 1968 and first awarded in 1969 by the Royal Swedish Academy of Sciences.",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ]
+    },
+    {
+      "id": "card_awards_sports_pulitzer_prize",
+      "category": "cat_international_awards",
+      "title": "Pulitzer Prize",
+      "type": "fact",
+      "content": "Established through Joseph Pulitzer's 1904 will and awarded since 1917. Columbia University administers the prizes, which recognize journalism, literature and music.",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Pulitzer",
+        "journalism",
+        "literature"
+      ]
+    },
+    {
+      "id": "card_awards_sports_academy_awards_oscars",
+      "category": "cat_international_awards",
+      "title": "Academy Awards (Oscars)",
+      "type": "concept",
+      "content": "The Academy of Motion Picture Arts and Sciences presents the Oscars annually for cinematic achievement. The source identifies Dolby Theatre in Los Angeles as the fixed venue since 2002. Its “big five” categories are Best Picture, Best Director, Best Actor in a Leading Role, Best Actress in a Leading Role, and Best Screenplay (Original and Adapted). The Best International Feature Film category recognizes full-length non-English films.",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Oscars",
+        "film"
+      ]
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "content": "The source lists: Bhanu Athaiya, Best Costume Design for Gandhi (1983); Satyajit Ray, Honorary Academy Award (1992); A. R. Rahman, Best Original Score for Slumdog Millionaire (2009), and with Gulzar, Best Original Song for “Jai Ho”; Resul Pookutty, Best Sound Mixing for Slumdog Millionaire (2009); M. M. Keeravaani and Chandrabose, Best Original Song for “Naatu Naatu” (RRR, 2023); Kartiki Gonsalves and Guneet Monga, Documentary Short Film for The Elephant Whisperers (2023); Alexandre Singh, Best Live Action Short Film for Two People Exchanging Saliva (2026).",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ]
+    },
+    {
+      "id": "card_awards_sports_kalinga_prize_for_science_communication",
+      "category": "cat_international_awards",
+      "title": "Kalinga Prize for science communication",
+      "type": "fact",
+      "content": "Created by UNESCO following an initiative and donation from Biju Patnaik, founder-president of the Kalinga Foundation Trust. Established in 1951 and presented biennially, it rewards people who make science understandable to the public. The source lists science communication and popularization roles such as writers, educators, journalists and broadcasters rather than laboratory research.",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Kalinga Prize",
+        "science communication"
+      ]
+    },
+    {
+      "id": "card_awards_sports_booker_prize",
+      "category": "cat_international_awards",
+      "title": "Booker Prize",
+      "type": "fact",
+      "content": "Founded in the UK in 1969 by the Booker Prize Foundation. It is awarded annually to a single work of fiction originally written in English and published in the UK or Ireland.",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Booker Prize",
+        "fiction"
+      ]
+    },
+    {
+      "id": "card_awards_sports_international_booker_prize",
+      "category": "cat_international_awards",
+      "title": "International Booker Prize",
+      "type": "comparison",
+      "content": "Established in 2005 and changed to its current annual format in 2016. It rewards fiction translated into English and published in the UK and/or Ireland; the prize money is split equally between author and translator. The regular Booker Prize recognizes fiction originally written in English.",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "International Booker",
+        "translated fiction"
+      ]
+    },
+    {
+      "id": "card_awards_sports_grammy_award",
+      "category": "cat_international_awards",
+      "title": "Grammy Award",
+      "type": "fact",
+      "content": "The Recording Academy (originally the National Academy of Recording Arts and Sciences) established the Grammys in 1958. They are awarded annually for achievement in music and recording, including singers, songwriters, musicians, producers and audio engineers.",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Grammy",
+        "music"
+      ]
+    },
+    {
+      "id": "card_awards_sports_ramon_magsaysay_award",
+      "category": "cat_international_awards",
+      "title": "Ramon Magsaysay Award",
+      "type": "concept",
+      "content": "Established in 1957 by the Rockefeller Brothers Fund and the Philippine government; first presented in 1958. It recognizes selfless service to society in Asia and is often called the “Nobel Prize of Asia.” The source lists the original fields as government service, public service, community leadership, journalism, literature and creative communication arts, peace and international understanding, and emergent leadership; since 2009 there are no fixed categories except Emergent Leadership for changemakers aged 40 or under.",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Ramon Magsaysay",
+        "Asia"
+      ]
+    },
+    {
+      "id": "card_awards_sports_bharat_ratna",
+      "category": "cat_indian_awards",
+      "title": "Bharat Ratna",
+      "type": "fact",
+      "content": "Instituted by the Government of India in 1954 and announced annually on Republic Day. It recognizes exceptional service or performance of the highest order in any field. The Prime Minister recommends recipients to the President; no formal recommendation is required, and at most three awards may be given in a year.",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Bharat Ratna",
+        "India"
+      ]
+    },
+    {
+      "id": "card_awards_sports_padma_awards",
+      "category": "cat_indian_awards",
+      "title": "Padma Awards",
+      "type": "comparison",
+      "content": "The three Padma Awards were instituted in 1954 and are announced on Republic Day for service across fields: Padma Vibhushan for exceptional and distinguished service; Padma Bhushan for distinguished service of a high order; Padma Shri for distinguished service. The Padma Awards Committee is headed by the Cabinet Secretary and includes the Home Secretary, Secretary to the President and four to six eminent persons; its recommendations go to the Prime Minister and President for approval.",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Padma Awards",
+        "India"
+      ]
+    },
+    {
+      "id": "card_awards_sports_dadasaheb_phalke_award",
+      "category": "cat_indian_awards",
+      "title": "Dadasaheb Phalke Award",
+      "type": "fact",
+      "content": "Established in 1969 by the Government of India and presented annually by the Directorate of Film Festivals under the Ministry of Information and Broadcasting. It is India's highest cinema award and recognizes lifetime contribution to Indian cinema. It commemorates Dadasaheb Phalke, director of India's first full-length feature film, Raja Harishchandra (1913).",
+      "source": "Awards_lyst1780574540660.pdf, Pages 5-6",
+      "tags": [
+        "Dadasaheb Phalke",
+        "cinema"
+      ]
+    },
+    {
+      "id": "card_awards_sports_jnanpith_award",
+      "category": "cat_indian_awards",
+      "title": "Jnanpith Award",
+      "type": "fact",
+      "content": "Instituted in 1961 by Bharatiya Jnanpith to honor Indian authors' lifetime contributions to literature. The source says it is limited to Indian citizens writing in English or one of the 22 languages in the Constitution's Eighth Schedule.",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Jnanpith",
+        "literature"
+      ]
+    },
+    {
+      "id": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "category": "cat_indian_awards",
+      "title": "Saraswati Samman and Vyasa Samman",
+      "type": "comparison",
+      "content": "Both were established in 1991 by the K. K. Birla Foundation. Saraswati Samman is awarded annually for outstanding prose or poetry by Indian citizens in any of the 22 Eighth Schedule languages, with the work published in the previous 10 years. Vyasa Samman recognizes outstanding Hindi literary works by Indian citizens published in the previous 10 years.",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Saraswati Samman",
+        "Vyasa Samman"
+      ]
+    },
+    {
+      "id": "card_awards_sports_national_sports_awards_overview",
+      "category": "cat_national_sports_awards",
+      "title": "National Sports Awards: overview",
+      "type": "list",
+      "content": "The PDF says the Ministry of Youth Affairs and Sports confers six major National Sports Awards annually: Dronacharya Award, Arjuna Award, Maulana Abul Kalam Azad (MAKA) Trophy, Major Dhyan Chand Khel Ratna Award, Dhyan Chand Award for Lifetime Achievement, and Rashtriya Khel Protsahan Puruskar.",
+      "source": "Awards_lyst1780574540660.pdf, Pages 6-7",
+      "tags": [
+        "National Sports Awards",
+        "India"
+      ]
+    },
+    {
+      "id": "card_awards_sports_dronacharya_award",
+      "category": "cat_national_sports_awards",
+      "title": "Dronacharya Award",
+      "type": "fact",
+      "content": "Established in 1985 by the Government of India to honor outstanding sports coaches. The regular category recognizes performance over the last four years; the lifetime category recognizes dedication spanning 20 years or more.",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Dronacharya",
+        "coaching"
+      ]
+    },
+    {
+      "id": "card_awards_sports_major_dhyan_chand_khel_ratna_award",
+      "category": "cat_national_sports_awards",
+      "title": "Major Dhyan Chand Khel Ratna Award",
+      "type": "fact",
+      "content": "Established in 1991 as the Rajiv Gandhi Khel Ratna Award and renamed in 2021. It recognizes a sportsperson's most spectacular performance over four years and is India's highest sporting honor, covering individual or team achievement at international levels.",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Khel Ratna",
+        "sports"
+      ]
+    },
+    {
+      "id": "card_awards_sports_arjuna_award",
+      "category": "cat_national_sports_awards",
+      "title": "Arjuna Award",
+      "type": "fact",
+      "content": "Established in 1961 to recognize athletes' performance, leadership, sportsmanship and discipline over four years. The PDF describes it as India's second-highest sporting honor and lists Olympic, non-Olympic, indigenous and para-sports disciplines.",
+      "source": "Awards_lyst1780574540660.pdf, Pages 7-8",
+      "tags": [
+        "Arjuna Award",
+        "sports"
+      ]
+    },
+    {
+      "id": "card_awards_sports_maulana_abul_kalam_azad_trophy",
+      "category": "cat_national_sports_awards",
+      "title": "Maulana Abul Kalam Azad Trophy",
+      "type": "fact",
+      "content": "Established in 1956 as a rolling trophy for the university with the best overall performance in sports tournaments, promoting competitive sport among young people.",
+      "source": "Awards_lyst1780574540660.pdf, Page 8",
+      "tags": [
+        "MAKA Trophy",
+        "university sports"
+      ]
+    },
+    {
+      "id": "card_awards_sports_dhyan_chand_award_for_lifetime_achievement",
+      "category": "cat_national_sports_awards",
+      "title": "Dhyan Chand Award for Lifetime Achievement",
+      "type": "comparison",
+      "content": "Established in 2002 to honor lifetime contributions to sports development, including continued promotion of sport after retirement. The source distinguishes its whole-career and post-retirement focus from the Khel Ratna's four-year performance window.",
+      "source": "Awards_lyst1780574540660.pdf, Page 8",
+      "tags": [
+        "Dhyan Chand Award",
+        "lifetime achievement"
+      ]
+    },
+    {
+      "id": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "category": "cat_national_sports_awards",
+      "title": "Rashtriya Khel Protsahan Puruskar",
+      "type": "list",
+      "content": "Established in 2009 to recognize companies, sports boards and individuals promoting sport. The four categories in the source are: identification and nurturing of young talent; sports encouragement through CSR; employment of sportspersons; and sports for development.",
+      "source": "Awards_lyst1780574540660.pdf, Pages 8-9",
+      "tags": [
+        "sports promotion",
+        "India"
+      ]
+    },
+    {
+      "id": "card_awards_sports_tenzing_norgay_national_adventure_award",
+      "category": "cat_national_sports_awards",
+      "title": "Tenzing Norgay National Adventure Award",
+      "type": "list",
+      "content": "Established in 1994 to recognize Indian youth's achievements and spirit of adventure. The four categories are land adventure, water adventure, air adventure and lifetime achievement.",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "adventure sports",
+        "Tenzing Norgay"
+      ]
+    },
+    {
+      "id": "card_awards_sports_sastra_ramanujan_award",
+      "category": "cat_national_sports_awards",
+      "title": "SASTRA Ramanujan Award",
+      "type": "fact",
+      "content": "Established in 2005 by SASTRA University in Tamil Nadu. It recognizes young mathematicians worldwide for work in areas influenced by Srinivasa Ramanujan; recipients must be under age 32.",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "SASTRA Ramanujan",
+        "mathematics"
+      ]
+    },
+    {
+      "id": "card_awards_sports_dhanwantri_award",
+      "category": "cat_national_sports_awards",
+      "title": "Dhanwantri Award",
+      "type": "fact",
+      "content": "Established in 1972 by the Ministry of AYUSH to honor eminent medical professionals and contributions to medicine, including Allopathy, Ayurveda and medical research.",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "Dhanwantri",
+        "medicine"
+      ]
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "content": "International Sports Agencies\nHeadquarters\nAgency Headquarters\nInternational Olympic Committee Lausanne, Switzerland\nInternational Hockey Federation FIH Lausanne, Switzerland\nInternational Boxing Association AIBA Lausanne, Switzerland\nInternational Swimming Federation FINA Lausanne, Switzerland\nWorld Archery Federation FITA Lausanne, Switzerland\nInternational Gymnastics Federation FIG Lausanne, Switzerland\nInternational Table Tennis Federation ITTF Lausanne, Switzerland\nFédération internationale des échecs FIDE) or World Chess\nLausanne, Switzerland\nFederation\nInternational Basketball Federation FIBA Mies, Switzerland\nInternational Judo Federation Budapest, Hungary\nFédération Internationale de Football Association FIFA Zurich, Switzerland\nUnited World Wrestling Switzerland\nWorld Athletics Association Monaco\nInternational Cricket Council Dubai, UAE\nInternational Shooting Sports Federation ISSF Munich, Germany\nBadminton World Federation BWF Kuala Lumpur, Malaysia\nInternational Tennis Federation ITF London, Great Britain\nInternational Weightlifting Federation IWF Lausanne, Switzerland\nWorld Rugby Dublin, Ireland\nInternational Sports Agencies Headquarters 1",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ]
+    }
+  ]
+}

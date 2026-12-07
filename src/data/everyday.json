@@ -1,0 +1,26 @@
+{
+  "categories": [
+    { "id": "cat_everyday", "name": "Everyday Systems" }
+  ],
+  "cards": [
+    {
+      "id": "card_check_digit",
+      "category": "cat_everyday",
+      "title": "Check digits",
+      "type": "definition",
+      "content": "A check digit is a number added to an identifier so simple typing errors can be detected.",
+      "highlights": ["Detects common input mistakes"],
+      "source": "Generic example",
+      "tags": ["systems", "definitions"]
+    },
+    {
+      "id": "card_formula_example",
+      "category": "cat_everyday",
+      "title": "Average speed",
+      "type": "formula",
+      "content": "Average speed = total distance ÷ total time.",
+      "explanation": "Use the totals for the whole journey, even when the speed changed along the way.",
+      "tags": ["formula", "everyday"]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "categories": [
+    {
+      "id": "cat_fundamental_rights",
+      "name": "Fundamental Rights and Writs"
+    },
+    {
+      "id": "cat_legislatures",
+      "name": "State Legislatures and Federal Powers"
+    },
+    {
+      "id": "cat_constitutional_offices",
+      "name": "Constitutional Offices"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_indian_polity_static_article_13",
+      "category": "cat_fundamental_rights",
+      "title": "Article 13",
+      "type": "definition",
+      "content": "Government cannot make laws that take away fundamental rights; an existing law inconsistent with these rights becomes invalid.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_14",
+      "category": "cat_fundamental_rights",
+      "title": "Article 14",
+      "type": "definition",
+      "content": "Every person is treated equally before the law and receives equal protection of the laws.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_15",
+      "category": "cat_fundamental_rights",
+      "title": "Article 15",
+      "type": "definition",
+      "content": "Government cannot discriminate on grounds of religion, caste, gender, race or place of birth.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_16",
+      "category": "cat_fundamental_rights",
+      "title": "Article 16",
+      "type": "definition",
+      "content": "People receive an equal opportunity to apply for government jobs without unfair discrimination.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_17",
+      "category": "cat_fundamental_rights",
+      "title": "Article 17",
+      "type": "definition",
+      "content": "Untouchability is abolished; treating someone as inferior because of caste is a punishable offence.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_18",
+      "category": "cat_fundamental_rights",
+      "title": "Article 18",
+      "type": "definition",
+      "content": "The State cannot confer titles such as “Raja” or “Sir,” except military or educational distinctions.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_19",
+      "category": "cat_fundamental_rights",
+      "title": "Article 19",
+      "type": "definition",
+      "content": "Citizens may speak freely, assemble peacefully, form associations, move throughout India, reside anywhere, and choose an occupation.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_20",
+      "category": "cat_fundamental_rights",
+      "title": "Article 20",
+      "type": "definition",
+      "content": "A person cannot be punished retroactively, punished twice for the same offence, or compelled to testify against themselves.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_21",
+      "category": "cat_fundamental_rights",
+      "title": "Article 21",
+      "type": "definition",
+      "content": "No person may be deprived of life or personal liberty except according to procedure established by law.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_21a",
+      "category": "cat_fundamental_rights",
+      "title": "Article 21A",
+      "type": "definition",
+      "content": "Children aged 6 to 14 are entitled to free and compulsory education.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_22",
+      "category": "cat_fundamental_rights",
+      "title": "Article 22",
+      "type": "definition",
+      "content": "An arrested person must be informed of the grounds, allowed a lawyer, and produced before a magistrate within 24 hours.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_24",
+      "category": "cat_fundamental_rights",
+      "title": "Article 24",
+      "type": "definition",
+      "content": "Children below 14 cannot be employed in factories, mines, or other hazardous work.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_32",
+      "category": "cat_fundamental_rights",
+      "title": "Article 32",
+      "type": "definition",
+      "content": "A person may directly approach the Supreme Court to enforce fundamental rights; the Court may issue writs.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 1",
+      "tags": [
+        "constitution",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_five_constitutional_writs",
+      "category": "cat_fundamental_rights",
+      "title": "Five constitutional writs",
+      "type": "list",
+      "content": "Habeas Corpus: orders that a detained person be brought before the court to test whether detention is lawful. Mandamus: directs a public officer to perform a legal duty they have refused or failed to perform. Prohibition: a higher court stops a lower court from continuing a case beyond its jurisdiction. Certiorari: a higher court quashes a lower court's decision for acting beyond its powers or violating fair procedure. Quo Warranto: asks a person to show legal authority for holding a public office and removes them if ineligible.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 2",
+      "tags": [
+        "writs",
+        "fundamental rights"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_articles_32_and_226_supreme_court_and_high_court_writs",
+      "category": "cat_fundamental_rights",
+      "title": "Articles 32 and 226: Supreme Court and High Court writs",
+      "type": "comparison",
+      "content": "Article 32 allows a person whose fundamental rights are violated to approach the Supreme Court, which can issue writs for their protection. Article 226 gives High Courts power to issue orders and writs for fundamental rights and other legal rights.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Pages 1-2",
+      "tags": [
+        "writs",
+        "Supreme Court",
+        "High Courts"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_article_246_and_the_seventh_schedule",
+      "category": "cat_legislatures",
+      "title": "Article 246 and the Seventh Schedule",
+      "type": "concept",
+      "content": "Article 246 distributes law-making powers between the Union and States through the Union, State and Concurrent Lists in the Seventh Schedule. Union List subjects include defence, railways and banking; Parliament legislates on them. State List subjects include police, agriculture and public health; State Legislatures legislate on them. Concurrent List subjects include education and forests; both can legislate, but under Article 254 a conflicting Union law prevails. Residuary subjects, such as cyber laws, belong to Parliament.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 2",
+      "tags": [
+        "Article 246",
+        "Seventh Schedule",
+        "federalism"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_vidhan_sabha_state_legislative_assembly",
+      "category": "cat_legislatures",
+      "title": "Vidhan Sabha: State Legislative Assembly",
+      "type": "definition",
+      "content": "The Vidhan Sabha is the elected lower house and main law-making chamber of a State. Every State has one. A State with only this house is unicameral. Members normally serve five years; the Governor may dissolve the assembly earlier under Article 174(2)(b).",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 2",
+      "tags": [
+        "state legislature",
+        "Vidhan Sabha"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_vidhan_parishad_state_legislative_council",
+      "category": "cat_legislatures",
+      "title": "Vidhan Parishad: State Legislative Council",
+      "type": "definition",
+      "content": "The Vidhan Parishad is the permanent upper house in a bicameral State; one-third of its members retire every two years. Under Article 171, its membership cannot exceed one-third of the Vidhan Sabha or 40 members, whichever is greater, as stated in the source. Parliament may create or abolish a council under Article 169. The six States listed with two houses are Uttar Pradesh, Bihar, Maharashtra, Karnataka, Andhra Pradesh and Telangana.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Pages 2-3",
+      "tags": [
+        "state legislature",
+        "Vidhan Parishad"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_president_of_india_office_and_tenure",
+      "category": "cat_constitutional_offices",
+      "title": "President of India: office and tenure",
+      "type": "fact",
+      "content": "The President is elected for five years by an Electoral College of MPs and MLAs under Articles 52-62. Parliament may remove the President by impeachment. The President may be re-elected and is described in the source as head of the country and protector of the Constitution.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 3",
+      "tags": [
+        "President",
+        "Articles 52-62"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_vice_president_office_and_tenure",
+      "category": "cat_constitutional_offices",
+      "title": "Vice-President: office and tenure",
+      "type": "fact",
+      "content": "The Vice-President serves five years under Articles 63-71 and is elected by members of both Houses of Parliament. The office manages the Rajya Sabha; the Vice-President acts as President when required.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 3",
+      "tags": [
+        "Vice-President",
+        "Rajya Sabha"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_prime_minister_office_and_tenure",
+      "category": "cat_constitutional_offices",
+      "title": "Prime Minister: office and tenure",
+      "type": "fact",
+      "content": "The President appoints the Prime Minister under Articles 74-75. The source describes the term as five years (until elections) and says the Prime Minister leads the Council of Ministers and government, and must retain the Lok Sabha's confidence.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 3",
+      "tags": [
+        "Prime Minister",
+        "Articles 74-75"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_attorney_general_of_india",
+      "category": "cat_constitutional_offices",
+      "title": "Attorney General of India",
+      "type": "fact",
+      "content": "Under Article 76, the President appoints the Attorney General after consultation with the Council of Ministers headed by the Prime Minister. The Attorney General is the government's top lawyer and may appear in any court. The source lists no fixed term and says the President may remove the office-holder.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Pages 3-4",
+      "tags": [
+        "Attorney General",
+        "Article 76"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_comptroller_and_auditor_general_cag",
+      "category": "cat_constitutional_offices",
+      "title": "Comptroller and Auditor General (CAG)",
+      "type": "fact",
+      "content": "The CAG is appointed by the President under Article 148. The source lists a six-year term or until age 65, whichever comes first, and says the CAG audits government spending. Removal follows a procedure similar to removal of a Supreme Court judge.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 3",
+      "tags": [
+        "CAG",
+        "Article 148"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_chief_election_commissioner",
+      "category": "cat_constitutional_offices",
+      "title": "Chief Election Commissioner",
+      "type": "fact",
+      "content": "The Chief Election Commissioner is appointed by the President under Article 324. The source lists a six-year term or until age 65 and says removal follows the procedure for a Supreme Court judge. The CEC conducts elections in India.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 3",
+      "tags": [
+        "Election Commission",
+        "Article 324"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_solicitor_general",
+      "category": "cat_constitutional_offices",
+      "title": "Solicitor General",
+      "type": "fact",
+      "content": "The Solicitor General is not listed in the Constitution. The source lists a three-year term, appointment by the government and removal by the government. The office assists the Attorney General in legal work.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 3",
+      "tags": [
+        "Solicitor General"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_presidents_pardoning_power_article_72",
+      "category": "cat_constitutional_offices",
+      "title": "President’s pardoning power: Article 72",
+      "type": "rule",
+      "content": "Article 72 covers pardon, reprieve, respite, remission and commutation, including death sentences and court-martial cases. The source notes that a Governor cannot pardon a death sentence under central law.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 4",
+      "tags": [
+        "President",
+        "Article 72",
+        "pardoning power"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_appointments_made_by_the_president_under_the_constitution",
+      "category": "cat_constitutional_offices",
+      "title": "Appointments made by the President under the Constitution",
+      "type": "list",
+      "content": "Prime Minister (Article 75(1)): on the advice of the majority party or coalition leader in the Lok Sabha. Attorney General (76(1)) and CAG (148(1)): after consultation with the Council of Ministers headed by the Prime Minister. Governors (155): five-year term. Finance Commission (280(1)): constituted every five years or earlier if the President considers it necessary. CEC and Election Commissioners (324(2)): the CEC has precedence over other ECs. Supreme Court judges (124(2)): in consultation with the CJI. High Court judges (217(1)): in consultation with the CJI and Governor. Inter-State Council (263(1)): to improve coordination and cooperation between the Union and States and among States.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 4",
+      "tags": [
+        "President",
+        "appointments",
+        "constitutional articles"
+      ]
+    },
+    {
+      "id": "card_indian_polity_static_vice_president_vacancies_election_and_removal",
+      "category": "cat_constitutional_offices",
+      "title": "Vice-President: vacancies, election and removal",
+      "type": "list",
+      "content": "Normal vacancy at the end of a term: election must be completed before the term expires (Article 68(1)). Casual vacancy due to death, resignation or removal: election is held “as soon as possible,” with no specific time limit stated (Article 68(2)). The Election Commission of India conducts the election. Both Houses of Parliament sit together; State MLAs do not vote, unlike in the presidential election. The Vice-President resigns to the President. Removal: Rajya Sabha passes a resolution by simple majority and Lok Sabha agrees; 14 days' notice is required. The Vice-President acts as President if the office falls vacant or the President cannot discharge duties.",
+      "source": "Indian_Polity_Static_Facts_lyst1779098062370.pdf, Page 4",
+      "tags": [
+        "Vice-President",
+        "Article 68",
+        "election"
+      ]
+    }
+  ]
+}

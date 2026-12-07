@@ -1,0 +1,9 @@
+{
+  "name": "Reels Revision",
+  "short_name": "Revision",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#151922",
+  "theme_color": "#151922",
+  "icons": []
+}
