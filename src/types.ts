@@ -4,6 +4,7 @@ export type Difficulty = 'easy' | 'medium' | 'hard';
 export interface Category {
   id: string;
   name: string;
+  parentId?: string;
 }
 
 export interface RevisionCard {

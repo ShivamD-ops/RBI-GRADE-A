@@ -28,10 +28,18 @@ function validateDocument(value: unknown, source: string): RevisionDocument {
     if (!object(item) || typeof item.id !== 'string' || !item.id.trim() || typeof item.name !== 'string' || !item.name.trim()) {
       throw new Error(`${source}: category ${index + 1} needs a non-empty id and name.`);
     }
+    if (item.parentId !== undefined && (typeof item.parentId !== 'string' || !item.parentId.trim())) {
+      throw new Error(`${source}: category "${item.id}" has an invalid parent ID.`);
+    }
     if (categoryIds.has(item.id)) throw new Error(`${source}: duplicate category ID "${item.id}".`);
     categoryIds.add(item.id);
-    return { id: item.id, name: item.name.trim() };
+    return { id: item.id, name: item.name.trim(), ...(typeof item.parentId === 'string' ? { parentId: item.parentId } : {}) };
   });
+  for (const category of categories) {
+    if (category.parentId && (!categoryIds.has(category.parentId) || category.parentId === category.id || categories.find((item) => item.id === category.parentId)?.parentId)) {
+      throw new Error(`${source}: category "${category.id}" has an invalid parent category.`);
+    }
+  }
 
   const cardIds = new Set<string>();
   const cards = value.cards.map((item, index): RevisionCard => {
@@ -86,12 +94,16 @@ export function combineDocuments(files: Record<string, unknown>): RevisionDocume
 
   for (const source of Object.keys(files).sort((a, b) => a.localeCompare(b))) {
     const document = validateDocument(files[source], source.replace(/^\.\//, ''));
+    const fileName = source.split('/').pop()?.replace(/\.json$/i, '') || 'data';
+    const groupId = uniqueId('source', source, categoryIds);
+    categoryIds.add(groupId);
+    categories.push({ id: groupId, name: fileName });
     const categoryMap = new Map<string, string>();
     for (const category of document.categories) {
       const id = categoryIds.has(category.id) ? uniqueId(category.id, source, categoryIds) : category.id;
       categoryIds.add(id);
       categoryMap.set(category.id, id);
-      categories.push({ ...category, id });
+      categories.push({ ...category, id, parentId: groupId });
     }
     for (const card of document.cards) {
       const id = cardIds.has(card.id) ? uniqueId(card.id, source, cardIds) : card.id;
