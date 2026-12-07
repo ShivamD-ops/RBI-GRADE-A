@@ -1,0 +1,2431 @@
+{
+  "categories": [
+    {
+      "id": "cat_english",
+      "name": "English"
+    }
+  ],
+  "cards": [
+    {
+      "id": "eng_001_english_exam_strategy",
+      "category": "cat_english",
+      "title": "English exam strategy",
+      "type": "strategy",
+      "content": "Treat English as an accuracy-and-comprehension section. Secure grammar and vocabulary questions first, then attempt reading comprehension and lengthy rearrangement questions according to strength.",
+      "highlights": [
+        "Use a first pass for error spotting, fillers and vocabulary; return to RC and para-jumbles. Do not spend several minutes on one uncertain question."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "exam strategy",
+        "accuracy"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_002_parts_of_speech",
+      "category": "cat_english",
+      "title": "Parts of speech",
+      "type": "grammar",
+      "content": "A word's part of speech depends on its function in the sentence: noun names, pronoun replaces, verb expresses action/state, adjective modifies a noun, adverb modifies a verb/adjective/adverb, preposition shows relation, conjunction connects, interjection expresses emotion.",
+      "highlights": [
+        "In “She sings beautifully”, sings is a verb and beautifully is an adverb. In “a beautiful song”, beautiful is an adjective."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "grammar",
+        "basics"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_003_sentence_structure",
+      "category": "cat_english",
+      "title": "Sentence structure",
+      "type": "grammar",
+      "content": "A clause has a subject and a finite verb. An independent clause expresses a complete thought; a dependent clause cannot stand alone. A phrase lacks a complete subject–finite-verb combination.",
+      "highlights": [
+        "“Although it rained” is dependent; “we stayed home” is independent. Together: “Although it rained, we stayed home.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "clauses",
+        "syntax"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_004_subject_verb_agreement_core_rule",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: core rule",
+      "type": "grammar",
+      "content": "A singular subject takes a singular verb; a plural subject takes a plural verb. Ignore intervening phrases when locating the true subject.",
+      "highlights": [
+        "“The quality of the apples is good.” Subject = quality, not apples; therefore use is."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_005_subject_verb_agreement_either_neithe",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: either/neither",
+      "type": "grammar",
+      "content": "With either…or / neither…nor / not only…but also, the verb generally agrees with the nearer subject.",
+      "highlights": [
+        "“Neither the manager nor the employees are available.” Nearer subject employees is plural, so are."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_006_subject_verb_agreement_each_every",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: each/every",
+      "type": "grammar",
+      "content": "Each, every, everyone, everybody, someone, anybody, neither and either are grammatically singular and normally take singular verbs.",
+      "highlights": [
+        "“Each of the candidates has submitted the form.” The phrase of the candidates does not change the singular subject each."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_007_subject_verb_agreement_collective_no",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: collective nouns",
+      "type": "grammar",
+      "content": "A collective noun such as team, committee, family or audience is usually singular when acting as one unit; plural agreement may occur when members act individually, depending on variety and context.",
+      "highlights": [
+        "“The committee has reached its decision.” The committee acts as one body."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_008_subject_verb_agreement_quantities_an",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: quantities and titles",
+      "type": "grammar",
+      "content": "Amounts, distances, periods and sums treated as one unit usually take a singular verb. Book, film and organisation titles are usually singular.",
+      "highlights": [
+        "“Ten kilometres is a long walk.” The distance is one unit."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_009_subject_verb_agreement_there_here",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: there/here",
+      "type": "grammar",
+      "content": "In existential there- and here-sentences, the verb agrees with the real subject that follows it.",
+      "highlights": [
+        "“There are two reasons.” Real subject = two reasons, so are."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_010_subject_verb_agreement_one_of",
+      "category": "cat_english",
+      "title": "Subject–verb agreement: one of",
+      "type": "grammar",
+      "content": "In “one of + plural noun + who/that”, the main verb is singular for one, while a relative-clause verb may agree with the plural noun when it refers to the members.",
+      "highlights": [
+        "“She is one of the players who train daily.” She is one; the players train."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "subject verb agreement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_011_tense_simple_present",
+      "category": "cat_english",
+      "title": "Tense: simple present",
+      "type": "grammar",
+      "content": "Use simple present for habits, general truths, schedules and states. Add -s/-es with third-person singular subjects.",
+      "highlights": [
+        "“Water boils at 100°C.” General truth; “The train leaves at six.” Timetable."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_012_tense_present_continuous",
+      "category": "cat_english",
+      "title": "Tense: present continuous",
+      "type": "grammar",
+      "content": "Use am/is/are + verb-ing for an action happening now, a temporary situation or a planned near-future arrangement.",
+      "highlights": [
+        "“I am preparing for the examination.” The preparation is in progress."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_013_tense_present_perfect",
+      "category": "cat_english",
+      "title": "Tense: present perfect",
+      "type": "grammar",
+      "content": "Use has/have + past participle for a past action connected to the present, experience up to now, or an unfinished time period.",
+      "highlights": [
+        "“She has completed the report.” The result matters now."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_014_tense_present_perfect_continuous",
+      "category": "cat_english",
+      "title": "Tense: present perfect continuous",
+      "type": "grammar",
+      "content": "Use has/have been + verb-ing for an action that began in the past and continues, often emphasizing duration.",
+      "highlights": [
+        "“They have been waiting for two hours.” The waiting continues or has just stopped with present relevance."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_015_tense_simple_past",
+      "category": "cat_english",
+      "title": "Tense: simple past",
+      "type": "grammar",
+      "content": "Use simple past for a completed action at a definite or understood past time.",
+      "highlights": [
+        "“He submitted the application yesterday.” Yesterday signals completed past time."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_016_tense_past_continuous",
+      "category": "cat_english",
+      "title": "Tense: past continuous",
+      "type": "grammar",
+      "content": "Use was/were + verb-ing for an action in progress at a past time or as background to another event.",
+      "highlights": [
+        "“I was reading when the phone rang.” Reading was in progress; rang interrupted it."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_017_tense_past_perfect",
+      "category": "cat_english",
+      "title": "Tense: past perfect",
+      "type": "grammar",
+      "content": "Use had + past participle for the earlier of two past actions when the sequence needs clarification.",
+      "highlights": [
+        "“The meeting had started before we arrived.” Starting happened first."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_018_tense_future_forms",
+      "category": "cat_english",
+      "title": "Tense: future forms",
+      "type": "grammar",
+      "content": "Use will + base verb for predictions, instant decisions and promises; be going to for intention or evidence-based prediction; present continuous for arranged plans.",
+      "highlights": [
+        "“I will help you.” Instant offer; “Look at the clouds—it is going to rain.” Evidence-based prediction."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_019_sequence_of_tenses",
+      "category": "cat_english",
+      "title": "Sequence of tenses",
+      "type": "grammar",
+      "content": "Keep tense relationships logical. A past reporting verb often shifts a general past statement back, but universal truths generally remain in the present.",
+      "highlights": [
+        "“The teacher said that the Earth revolves around the Sun.” Universal truth remains revolves."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_020_stative_verbs",
+      "category": "cat_english",
+      "title": "Stative verbs",
+      "type": "grammar",
+      "content": "Verbs expressing states, senses, possession, thought or emotion are generally not used in continuous forms when they retain their stative meaning.",
+      "highlights": [
+        "Prefer “I understand the rule” to “I am understanding the rule.” Some verbs change meaning: “I am thinking about it.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "tenses"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_021_articles_a_an",
+      "category": "cat_english",
+      "title": "Articles: a/an",
+      "type": "grammar",
+      "content": "Use a before a consonant sound and an before a vowel sound. The choice depends on pronunciation, not spelling.",
+      "highlights": [
+        "“a university” begins with /y/; “an hour” begins with a vowel sound."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "articles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_022_articles_the",
+      "category": "cat_english",
+      "title": "Articles: the",
+      "type": "grammar",
+      "content": "Use the for a specific or already identified noun, unique things, superlatives, ordinal numbers and many geographical names.",
+      "highlights": [
+        "“Please close the door.” A particular door is understood; “the highest mountain”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "articles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_023_zero_article",
+      "category": "cat_english",
+      "title": "Zero article",
+      "type": "grammar",
+      "content": "Use no article with plural or uncountable nouns when speaking generally, most proper names, languages, meals and many institutional uses.",
+      "highlights": [
+        "“Books are useful.” General plural; “She speaks Hindi.” Language name."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "articles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_024_articles_institutions_and_places",
+      "category": "cat_english",
+      "title": "Articles: institutions and places",
+      "type": "grammar",
+      "content": "A place name may take zero article when referring to its primary purpose, but the is used when referring to a particular building or a different purpose.",
+      "highlights": [
+        "“He is at school” (student purpose); “I went to the school to meet the principal” (specific building)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "articles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_025_prepositions_time",
+      "category": "cat_english",
+      "title": "Prepositions: time",
+      "type": "grammar",
+      "content": "Use at for clock times and precise points, on for days/dates, and in for months, years, seasons and longer periods.",
+      "highlights": [
+        "at 7 p.m.; on Monday; in December; in 2026."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "prepositions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_026_prepositions_place",
+      "category": "cat_english",
+      "title": "Prepositions: place",
+      "type": "grammar",
+      "content": "Use at for a point/location, in for an enclosed area or larger area, and on for a surface or line.",
+      "highlights": [
+        "at the station; in Mumbai; on the table."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "prepositions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_027_prepositions_since_for",
+      "category": "cat_english",
+      "title": "Prepositions: since/for",
+      "type": "grammar",
+      "content": "Use since with a starting point and for with a duration.",
+      "highlights": [
+        "“She has worked here since 2022” versus “She has worked here for four years.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "prepositions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_028_prepositions_between_among",
+      "category": "cat_english",
+      "title": "Prepositions: between/among",
+      "type": "grammar",
+      "content": "Between is used for distinct, individually considered entities (not only two); among is used for a group or collective relationship.",
+      "highlights": [
+        "“The agreement was between the three banks” (distinct parties); “Share the sweets among the children.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "prepositions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_029_prepositions_by_until",
+      "category": "cat_english",
+      "title": "Prepositions: by/until",
+      "type": "grammar",
+      "content": "By indicates a deadline or latest time; until indicates continuation up to a time.",
+      "highlights": [
+        "“Submit it by Friday” means no later than Friday; “The office is open until Friday” means it remains open up to then."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "prepositions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_030_preposition_gerund",
+      "category": "cat_english",
+      "title": "Preposition + gerund",
+      "type": "grammar",
+      "content": "A verb following a preposition normally takes the -ing form (gerund), not the infinitive.",
+      "highlights": [
+        "“She is interested in learning.” In is a preposition, so learning is used."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "prepositions",
+        "gerund"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_031_conjunctions_although_despite",
+      "category": "cat_english",
+      "title": "Conjunctions: although/despite",
+      "type": "grammar",
+      "content": "Although/even though introduce a clause; despite/in spite of take a noun, pronoun or gerund phrase. Avoid double contrast markers.",
+      "highlights": [
+        "“Although it rained, we played.” / “Despite the rain, we played.” Not “Although it rained, but…”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conjunctions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_032_conjunctions_because_because_of",
+      "category": "cat_english",
+      "title": "Conjunctions: because/because of",
+      "type": "grammar",
+      "content": "Because introduces a clause; because of introduces a noun phrase or gerund phrase.",
+      "highlights": [
+        "“The match was cancelled because it rained.” / “because of the rain.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conjunctions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_033_conjunctions_unless",
+      "category": "cat_english",
+      "title": "Conjunctions: unless",
+      "type": "grammar",
+      "content": "Unless means if…not. Avoid adding another negative that creates an unintended double negative.",
+      "highlights": [
+        "“Unless you hurry, you will miss the bus” = if you do not hurry, you will miss it."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conjunctions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_034_conjunctions_no_sooner_hardly",
+      "category": "cat_english",
+      "title": "Conjunctions: no sooner/hardly",
+      "type": "grammar",
+      "content": "Use “No sooner…than” and “Hardly/Scarcely…when” for closely successive past events; inversion commonly follows the opening negative expression.",
+      "highlights": [
+        "“No sooner had we arrived than it started raining.” Had comes before subject."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conjunctions",
+        "inversion"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_035_conjunctions_either_neither_both",
+      "category": "cat_english",
+      "title": "Conjunctions: either/neither/both",
+      "type": "grammar",
+      "content": "Use either…or for alternatives, neither…nor for two negatives, and both…and for inclusion of two items. Keep paired structures parallel.",
+      "highlights": [
+        "“Both the manager and the staff were present.” Both… and is the pair."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conjunctions"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_036_pronouns_case",
+      "category": "cat_english",
+      "title": "Pronouns: case",
+      "type": "grammar",
+      "content": "Use subject forms (I, he, she, we, they) as subjects and object forms (me, him, her, us, them) after verbs and prepositions.",
+      "highlights": [
+        "“She and I attended.” / “The coach praised her and me.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "pronouns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_037_pronouns_who_whom_whose",
+      "category": "cat_english",
+      "title": "Pronouns: who/whom/whose",
+      "type": "grammar",
+      "content": "Who is a subject form, whom is an object form, and whose indicates possession. Use the he/him substitution test when unsure.",
+      "highlights": [
+        "“Who called?” → he called. “Whom did you invite?” → you invited him."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "pronouns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_038_pronouns_reflexive",
+      "category": "cat_english",
+      "title": "Pronouns: reflexive",
+      "type": "grammar",
+      "content": "Use myself, yourself, himself, etc. when the subject and object refer to the same person or for emphasis. Do not use reflexives merely to sound formal.",
+      "highlights": [
+        "“I taught myself.” Correct; “Please contact myself” should be “Please contact me.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "pronouns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_039_pronouns_each_other_one_another",
+      "category": "cat_english",
+      "title": "Pronouns: each other/one another",
+      "type": "grammar",
+      "content": "Each other and one another express reciprocal action. Use a clear antecedent so the pronoun reference is unambiguous.",
+      "highlights": [
+        "“The two colleagues helped each other.” Each helped the other."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "pronouns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_040_pronoun_agreement",
+      "category": "cat_english",
+      "title": "Pronoun agreement",
+      "type": "grammar",
+      "content": "A pronoun should agree with its antecedent in number and person, and its reference should be clear. Singular they is accepted in modern English for an unknown or non-binary person.",
+      "highlights": [
+        "“Every applicant must bring their identity proof” is common modern usage; follow the exam's prescribed style if it specifies a convention."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "pronouns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_041_adjectives_order",
+      "category": "cat_english",
+      "title": "Adjectives: order",
+      "type": "grammar",
+      "content": "When several adjectives precede a noun, a common order is opinion, size, age, shape, colour, origin, material, purpose, noun.",
+      "highlights": [
+        "“A beautiful small old round red Italian wooden table.” Use only as many adjectives as needed."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "adjectives"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_042_adjective_vs_adverb",
+      "category": "cat_english",
+      "title": "Adjective vs adverb",
+      "type": "grammar",
+      "content": "Adjectives modify nouns or pronouns; adverbs modify verbs, adjectives or other adverbs. Linking verbs generally take adjectives.",
+      "highlights": [
+        "“She looks happy” (linking verb + adjective); “She smiled happily” (verb + adverb)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "adverbs"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_043_comparative_and_superlative",
+      "category": "cat_english",
+      "title": "Comparative and superlative",
+      "type": "grammar",
+      "content": "Use comparative forms to compare two and superlatives for a group of three or more. Avoid double comparatives and double superlatives.",
+      "highlights": [
+        "“Better” not “more better”; “the best” not “the most best”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "adjectives"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_044_fewer_vs_less",
+      "category": "cat_english",
+      "title": "Fewer vs less",
+      "type": "grammar",
+      "content": "Use fewer with countable plural nouns and less with uncountable quantities; less may also be used for measurements treated as a single amount.",
+      "highlights": [
+        "fewer errors; less water; less than five kilometres (measurement)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "determiners"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_045_much_many_a_lot_of",
+      "category": "cat_english",
+      "title": "Much/many/a lot of",
+      "type": "grammar",
+      "content": "Use many with countable plurals, much with uncountable nouns (especially negatives/questions), and a lot of with both.",
+      "highlights": [
+        "many questions; much information; a lot of books/water."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "determiners"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_046_few_a_few_the_few",
+      "category": "cat_english",
+      "title": "Few/a few/the few",
+      "type": "grammar",
+      "content": "Few means almost none (negative sense); a few means some (positive sense); the few means the small number that exists, considered as a whole.",
+      "highlights": [
+        "“Few candidates passed” (almost none); “A few candidates passed” (some did)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "determiners"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_047_little_a_little_the_little",
+      "category": "cat_english",
+      "title": "Little/a little/the little",
+      "type": "grammar",
+      "content": "Little means almost no amount; a little means some; the little means the small amount available.",
+      "highlights": [
+        "“We have little time” (almost none); “We have a little time” (some)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "determiners"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_048_gerund_vs_infinitive",
+      "category": "cat_english",
+      "title": "Gerund vs infinitive",
+      "type": "grammar",
+      "content": "A gerund is an -ing form functioning as a noun; an infinitive is to + base verb. The verb before it determines which form is used.",
+      "highlights": [
+        "“Enjoy reading” (gerund); “decide to read” (infinitive). Learn common verb patterns."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "verb patterns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_049_verbs_followed_by_gerunds",
+      "category": "cat_english",
+      "title": "Verbs followed by gerunds",
+      "type": "grammar",
+      "content": "Common verbs followed by gerunds include enjoy, avoid, admit, deny, finish, mind, suggest, consider and practise.",
+      "highlights": [
+        "“They avoided discussing the issue.” Avoid is followed by discussing, not to discuss."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "verb patterns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_050_verbs_followed_by_infinitives",
+      "category": "cat_english",
+      "title": "Verbs followed by infinitives",
+      "type": "grammar",
+      "content": "Common verbs followed by infinitives include agree, decide, hope, plan, promise, refuse, want and afford.",
+      "highlights": [
+        "“She decided to apply.” Decide is followed by to + base verb."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "verb patterns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_051_meaning_changes_stop_remember_try",
+      "category": "cat_english",
+      "title": "Meaning changes: stop/remember/try",
+      "type": "grammar",
+      "content": "Some verbs change meaning with gerund versus infinitive: stop doing = cease an activity; stop to do = pause for another purpose; remember doing = recall; remember to do = not forget.",
+      "highlights": [
+        "“He stopped smoking” (quit). “He stopped to smoke” (paused another activity in order to smoke)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "verb patterns"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_052_modals_form_and_meaning",
+      "category": "cat_english",
+      "title": "Modals: form and meaning",
+      "type": "grammar",
+      "content": "A modal is followed by the base form of a verb without to (except semi-modals such as ought to). Modals express ability, permission, possibility, obligation or advice.",
+      "highlights": [
+        "“She can solve it”; “You should revise”; “They may arrive.” Not “can solves”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "modals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_053_must_vs_have_to",
+      "category": "cat_english",
+      "title": "Must vs have to",
+      "type": "grammar",
+      "content": "Must often expresses strong obligation or speaker authority; have to often expresses external necessity. Must not means prohibition; do not have to means lack of necessity.",
+      "highlights": [
+        "“You must not enter” = prohibited; “You do not have to attend” = optional."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "modals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_054_should_vs_ought_to",
+      "category": "cat_english",
+      "title": "Should vs ought to",
+      "type": "grammar",
+      "content": "Should and ought to express advice, expectation or mild duty. Ought is followed by to + base verb.",
+      "highlights": [
+        "“You should check the figures.” / “You ought to check the figures.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "modals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_055_conditionals_zero_and_first",
+      "category": "cat_english",
+      "title": "Conditionals: zero and first",
+      "type": "grammar",
+      "content": "Zero conditional: if + present, present for general truths. First conditional: if + present, will + base verb for a real future possibility.",
+      "highlights": [
+        "“If water reaches 100°C, it boils.” / “If you practise, you will improve.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conditionals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_056_conditionals_second",
+      "category": "cat_english",
+      "title": "Conditionals: second",
+      "type": "grammar",
+      "content": "Second conditional: if + simple past, would + base verb for an unreal, unlikely or hypothetical present/future situation.",
+      "highlights": [
+        "“If I had more time, I would read more.” The condition is hypothetical."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conditionals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_057_conditionals_third",
+      "category": "cat_english",
+      "title": "Conditionals: third",
+      "type": "grammar",
+      "content": "Third conditional: if + past perfect, would have + past participle for an unreal past condition and its imagined result.",
+      "highlights": [
+        "“If she had left earlier, she would have caught the train.” Neither event happened as stated."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conditionals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_058_mixed_conditionals",
+      "category": "cat_english",
+      "title": "Mixed conditionals",
+      "type": "grammar",
+      "content": "Mixed conditionals connect a past condition to a present result, or a present condition to a past result. Choose forms based on the time meaning.",
+      "highlights": [
+        "“If I had studied medicine, I would be a doctor now.” Past condition, present result."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "conditionals"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_059_passive_voice_formation",
+      "category": "cat_english",
+      "title": "Passive voice: formation",
+      "type": "grammar",
+      "content": "Form passive voice with the appropriate form of be + past participle. The object of the active sentence becomes the passive subject; retain tense and aspect.",
+      "highlights": [
+        "Active: “They are repairing the road.” Passive: “The road is being repaired.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "voice"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_060_passive_voice_tense_patterns",
+      "category": "cat_english",
+      "title": "Passive voice: tense patterns",
+      "type": "grammar",
+      "content": "Present simple: am/is/are + V3; past simple: was/were + V3; present perfect: has/have been + V3; future: will be + V3; modal: modal + be + V3.",
+      "highlights": [
+        "“The report has been approved.” Present perfect passive = has been + approved."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "voice"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_061_passive_voice_two_objects",
+      "category": "cat_english",
+      "title": "Passive voice: two objects",
+      "type": "grammar",
+      "content": "Some verbs with two objects allow two passive forms. Choose the form that preserves the intended focus and sounds natural.",
+      "highlights": [
+        "“They gave me a prize.” → “I was given a prize” or “A prize was given to me.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "voice"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_062_passive_voice_reporting_verbs",
+      "category": "cat_english",
+      "title": "Passive voice: reporting verbs",
+      "type": "grammar",
+      "content": "Reporting verbs can form impersonal passives: It is said that… / He is said to… Match the infinitive tense to the reported action.",
+      "highlights": [
+        "“People believe that he is honest.” → “He is believed to be honest.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "voice"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_063_active_passive_limitations",
+      "category": "cat_english",
+      "title": "Active/passive limitations",
+      "type": "grammar",
+      "content": "Intransitive verbs without an object generally cannot form a normal passive. Do not force passive voice where the verb has no object.",
+      "highlights": [
+        "“The baby slept” has no object, so “was slept” is not a valid passive transformation."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "voice"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_064_direct_and_indirect_speech",
+      "category": "cat_english",
+      "title": "Direct and indirect speech",
+      "type": "grammar",
+      "content": "In reported speech, pronouns, tense, time and place expressions may shift according to the reporting context. Backshift is common after a past reporting verb but not automatic for continuing truths.",
+      "highlights": [
+        "Direct: He said, “I am tired.” Reported: He said that he was tired."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "narration"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_065_reported_questions",
+      "category": "cat_english",
+      "title": "Reported questions",
+      "type": "grammar",
+      "content": "Reported yes/no questions use if/whether; wh-questions retain the wh-word. Use statement word order and remove do/does/did support.",
+      "highlights": [
+        "“Where do you live?” → She asked where I lived. Not “where did I live”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "narration"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_066_reported_commands_and_requests",
+      "category": "cat_english",
+      "title": "Reported commands and requests",
+      "type": "grammar",
+      "content": "Use tell/ask/order + object + (not) to-infinitive for commands and requests.",
+      "highlights": [
+        "“Please wait.” → He asked me to wait. “Do not touch it.” → He warned us not to touch it."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "narration"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_067_reported_speech_time_words",
+      "category": "cat_english",
+      "title": "Reported speech: time words",
+      "type": "grammar",
+      "content": "Depending on the reporting context, now may become then, today that day, yesterday the previous day, tomorrow the next day, and here there.",
+      "highlights": [
+        "“I will return tomorrow,” he said. → He said he would return the next day."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "narration"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_068_question_tags_basic",
+      "category": "cat_english",
+      "title": "Question tags: basic",
+      "type": "grammar",
+      "content": "A positive statement usually takes a negative tag; a negative statement usually takes a positive tag. Repeat the auxiliary and use a pronoun.",
+      "highlights": [
+        "“She is ready, isn't she?” / “They don't agree, do they?”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "question tags"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_069_question_tags_special_cases",
+      "category": "cat_english",
+      "title": "Question tags: special cases",
+      "type": "grammar",
+      "content": "Use do-support when there is no auxiliary. “I am” commonly takes “aren't I?”; imperatives often take “will you?”; “Let's” takes “shall we?”",
+      "highlights": [
+        "“You finished, didn't you?”; “Let's begin, shall we?”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "question tags"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_070_parallelism",
+      "category": "cat_english",
+      "title": "Parallelism",
+      "type": "grammar",
+      "content": "Items joined in a list or comparison should use grammatically parallel forms. Check all coordinated elements for matching structure.",
+      "highlights": [
+        "“She likes reading, writing and swimming.” All three are gerunds."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence correction"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_071_modifier_placement",
+      "category": "cat_english",
+      "title": "Modifier placement",
+      "type": "grammar",
+      "content": "Place modifiers close to the words they modify. Avoid dangling introductory phrases whose implied subject does not match the main clause.",
+      "highlights": [
+        "Incorrect: “Walking to work, the rain started.” Correct: “Walking to work, I was caught in the rain.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence correction"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_072_pronoun_reference_ambiguity",
+      "category": "cat_english",
+      "title": "Pronoun reference ambiguity",
+      "type": "grammar",
+      "content": "A pronoun must point clearly to one logical antecedent. Rewrite when two nouns could be its referent.",
+      "highlights": [
+        "Ambiguous: “Ravi told Aman that he had won.” Clarify who won by repeating the name."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence correction"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_073_faulty_comparison",
+      "category": "cat_english",
+      "title": "Faulty comparison",
+      "type": "grammar",
+      "content": "Compare like with like and include the correct comparison group. Use than I do / than that of… when needed for clarity.",
+      "highlights": [
+        "“The climate of Delhi is hotter than that of Shimla” compares climates, not Delhi with climate."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence correction"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_074_redundancy",
+      "category": "cat_english",
+      "title": "Redundancy",
+      "type": "grammar",
+      "content": "Remove words that repeat the same meaning, such as “return back”, “advance planning”, “past history” and “each and every” when unnecessary.",
+      "highlights": [
+        "Prefer “return” to “return back”. In exams, identify needless repetition without changing intended meaning."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence correction"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_075_double_negatives",
+      "category": "cat_english",
+      "title": "Double negatives",
+      "type": "grammar",
+      "content": "In standard formal English, avoid two negative elements that unintentionally cancel or distort meaning.",
+      "highlights": [
+        "“I don't know anything” is standard; avoid “I don't know nothing” in formal exam English."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence correction"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_076_commonly_confused_affect_effect",
+      "category": "cat_english",
+      "title": "Commonly confused: affect/effect",
+      "type": "vocabulary",
+      "content": "Affect is usually a verb meaning influence; effect is usually a noun meaning result. Effect can be a verb meaning bring about in formal usage.",
+      "highlights": [
+        "“The policy may affect growth.” / “The effect was significant.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_077_commonly_confused_accept_except",
+      "category": "cat_english",
+      "title": "Commonly confused: accept/except",
+      "type": "vocabulary",
+      "content": "Accept means receive or agree; except means excluding.",
+      "highlights": [
+        "“I accept the offer, except for the final condition.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_078_commonly_confused_advice_advise",
+      "category": "cat_english",
+      "title": "Commonly confused: advice/advise",
+      "type": "vocabulary",
+      "content": "Advice is a noun; advise is a verb. Their pronunciation also differs.",
+      "highlights": [
+        "“She gave useful advice.” / “I advise you to revise.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_079_commonly_confused_principal_principl",
+      "category": "cat_english",
+      "title": "Commonly confused: principal/principle",
+      "type": "vocabulary",
+      "content": "Principal means main or a school head; principle means a rule, belief or fundamental truth.",
+      "highlights": [
+        "“The principal reason” / “a basic principle of law”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_080_commonly_confused_complement_complim",
+      "category": "cat_english",
+      "title": "Commonly confused: complement/compliment",
+      "type": "vocabulary",
+      "content": "Complement means complete or go well with; compliment means praise.",
+      "highlights": [
+        "“The sauce complements the dish.” / “He paid her a compliment.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_081_commonly_confused_its_it_s",
+      "category": "cat_english",
+      "title": "Commonly confused: its/it's",
+      "type": "vocabulary",
+      "content": "Its is possessive; it's is the contraction of it is or it has.",
+      "highlights": [
+        "“The company changed its policy.” / “It's raining.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_082_commonly_confused_your_you_re",
+      "category": "cat_english",
+      "title": "Commonly confused: your/you're",
+      "type": "vocabulary",
+      "content": "Your is possessive; you're means you are.",
+      "highlights": [
+        "“Your answer is correct.” / “You're correct.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_083_commonly_confused_their_there_they_r",
+      "category": "cat_english",
+      "title": "Commonly confused: their/there/they're",
+      "type": "vocabulary",
+      "content": "Their is possessive; there refers to a place or introduces existence; they're means they are.",
+      "highlights": [
+        "“Their books are there, and they're ready.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_084_commonly_confused_than_then",
+      "category": "cat_english",
+      "title": "Commonly confused: than/then",
+      "type": "vocabulary",
+      "content": "Than is used in comparisons; then refers to time, sequence or consequence.",
+      "highlights": [
+        "“She is taller than me.” / “Finish this, then call me.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_085_commonly_confused_lie_lay",
+      "category": "cat_english",
+      "title": "Commonly confused: lie/lay",
+      "type": "vocabulary",
+      "content": "Lie (recline) is intransitive: lie, lay, lain. Lay (put something down) is transitive: lay, laid, laid and needs an object.",
+      "highlights": [
+        "“I lie down.” / “I lay the book on the desk.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_086_commonly_confused_rise_raise",
+      "category": "cat_english",
+      "title": "Commonly confused: rise/raise",
+      "type": "vocabulary",
+      "content": "Rise is intransitive and does not take a direct object; raise is transitive and takes an object.",
+      "highlights": [
+        "“Prices rise.” / “The bank raised its rates.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_087_commonly_confused_imply_infer",
+      "category": "cat_english",
+      "title": "Commonly confused: imply/infer",
+      "type": "vocabulary",
+      "content": "A speaker or writer implies (suggests); a listener or reader infers (draws a conclusion).",
+      "highlights": [
+        "“The report implies a slowdown; investors infer that profits may fall.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_088_commonly_confused_economic_economica",
+      "category": "cat_english",
+      "title": "Commonly confused: economic/economical",
+      "type": "vocabulary",
+      "content": "Economic relates to the economy; economical means efficient or not wasteful.",
+      "highlights": [
+        "“Economic growth” / “an economical car”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_089_commonly_confused_historic_historica",
+      "category": "cat_english",
+      "title": "Commonly confused: historic/historical",
+      "type": "vocabulary",
+      "content": "Historic means important in history; historical means related to or concerning history.",
+      "highlights": [
+        "“A historic agreement” / “historical records”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_090_commonly_confused_beside_besides",
+      "category": "cat_english",
+      "title": "Commonly confused: beside/besides",
+      "type": "vocabulary",
+      "content": "Beside means next to; besides means in addition to or apart from.",
+      "highlights": [
+        "“Sit beside me.” / “Besides English, she studies Hindi.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_091_commonly_confused_stationary_station",
+      "category": "cat_english",
+      "title": "Commonly confused: stationary/stationery",
+      "type": "vocabulary",
+      "content": "Stationary means not moving; stationery means writing materials.",
+      "highlights": [
+        "“The vehicle remained stationary.” / “Buy office stationery.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_092_commonly_confused_allusion_illusion",
+      "category": "cat_english",
+      "title": "Commonly confused: allusion/illusion",
+      "type": "vocabulary",
+      "content": "Allusion is an indirect reference; illusion is a misleading appearance or false perception.",
+      "highlights": [
+        "“The poem contains an allusion to mythology.” / “The mirror created an illusion.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_093_commonly_confused_eminent_imminent",
+      "category": "cat_english",
+      "title": "Commonly confused: eminent/imminent",
+      "type": "vocabulary",
+      "content": "Eminent means distinguished or famous; imminent means about to happen.",
+      "highlights": [
+        "“An eminent scientist” / “an imminent deadline”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_094_commonly_confused_loose_lose",
+      "category": "cat_english",
+      "title": "Commonly confused: loose/lose",
+      "type": "vocabulary",
+      "content": "Loose is an adjective meaning not tight; lose is a verb meaning fail to keep or win.",
+      "highlights": [
+        "“A loose button” / “Do not lose hope.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_095_commonly_confused_ensure_insure_assu",
+      "category": "cat_english",
+      "title": "Commonly confused: ensure/insure/assure",
+      "type": "vocabulary",
+      "content": "Ensure means make certain; insure means provide insurance; assure means tell someone confidently or remove doubt.",
+      "highlights": [
+        "“Ensure accuracy”; “insure the car”; “I assure you”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_096_commonly_confused_beside_besides_and",
+      "category": "cat_english",
+      "title": "Commonly confused: beside/besides and between/among",
+      "type": "vocabulary",
+      "content": "Check the exact relationship: beside = next to; besides = additionally; between = distinct entities; among = within a group.",
+      "highlights": [
+        "“Besides Meera, two others sat beside me.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "confusables"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_097_synonyms_context_first",
+      "category": "cat_english",
+      "title": "Synonyms: context first",
+      "type": "vocabulary",
+      "content": "A synonym is a near-equivalent, not always an exact replacement. Identify the sentence's tone, grammatical role and context before choosing.",
+      "highlights": [
+        "“A sharp rise” means sudden/steep, while “a sharp knife” means having a fine cutting edge."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_098_antonyms_identify_the_sense",
+      "category": "cat_english",
+      "title": "Antonyms: identify the sense",
+      "type": "vocabulary",
+      "content": "Choose an antonym that opposes the intended meaning in context; a word may have several senses and therefore several possible opposites.",
+      "highlights": [
+        "“Transparent policy” → opaque/unclear; “transparent glass” → opaque."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_099_root_words_common_prefixes",
+      "category": "cat_english",
+      "title": "Root words: common prefixes",
+      "type": "vocabulary",
+      "content": "Prefixes modify a root: un-/in-/im-/dis- often negate; re- means again; pre- before; post- after; mis- wrongly; anti- against.",
+      "highlights": [
+        "“Reconsider” = consider again; “misinterpret” = interpret wrongly."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "word roots"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_100_root_words_common_suffixes",
+      "category": "cat_english",
+      "title": "Root words: common suffixes",
+      "type": "vocabulary",
+      "content": "Suffixes often signal part of speech: -tion/-ment/-ness form nouns; -ous/-ful/-less form adjectives; -ly often forms adverbs; -ise/-ize often form verbs.",
+      "highlights": [
+        "“Develop” → “development”; “care” → “careless”; “quick” → “quickly”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "word roots"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_101_common_latin_greek_roots",
+      "category": "cat_english",
+      "title": "Common Latin/Greek roots",
+      "type": "vocabulary",
+      "content": "Recognising roots helps infer unfamiliar words: bio = life, geo = earth, tele = distance, graph = write, phon = sound, bene = good, mal = bad, dict = say.",
+      "highlights": [
+        "“Biography” = writing about a life; “telephone” = sound from a distance."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "word roots"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_102_idioms_approach",
+      "category": "cat_english",
+      "title": "Idioms: approach",
+      "type": "vocabulary",
+      "content": "Learn idioms as complete units with meaning and usage, not by translating each word literally. Check whether the idiom fits the sentence's grammar and tone.",
+      "highlights": [
+        "“A blessing in disguise” = something that seems bad but proves beneficial."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "idioms"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_103_idioms_common_exam_set_1",
+      "category": "cat_english",
+      "title": "Idioms: common exam set 1",
+      "type": "vocabulary",
+      "content": "Break the ice = start a conversation; once in a blue moon = very rarely; hit the nail on the head = be exactly right; spill the beans = reveal a secret.",
+      "highlights": [
+        "“Her explanation hit the nail on the head” means it was exactly right."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "idioms"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_104_idioms_common_exam_set_2",
+      "category": "cat_english",
+      "title": "Idioms: common exam set 2",
+      "type": "vocabulary",
+      "content": "A piece of cake = very easy; under the weather = unwell; at the eleventh hour = at the last moment; call it a day = stop working.",
+      "highlights": [
+        "“They submitted the form at the eleventh hour” means just before the deadline."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "idioms"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_105_phrasal_verbs_separable_inseparable",
+      "category": "cat_english",
+      "title": "Phrasal verbs: separable/inseparable",
+      "type": "vocabulary",
+      "content": "A phrasal verb combines a verb with a particle. Some are separable (turn the light off/turn off the light); with a pronoun, the object usually comes between verb and particle (turn it off).",
+      "highlights": [
+        "“Please turn it down.” Not “turn down it.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "phrasal verbs"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_106_phrasal_verbs_common_set_1",
+      "category": "cat_english",
+      "title": "Phrasal verbs: common set 1",
+      "type": "vocabulary",
+      "content": "Carry out = perform; look into = investigate; put off = postpone; call off = cancel; bring about = cause; set up = establish.",
+      "highlights": [
+        "“The committee will look into the complaint” means investigate it."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "phrasal verbs"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_107_phrasal_verbs_common_set_2",
+      "category": "cat_english",
+      "title": "Phrasal verbs: common set 2",
+      "type": "vocabulary",
+      "content": "Come across = encounter/find by chance; run into = meet unexpectedly; get over = recover; give up = quit; take after = resemble; make up for = compensate.",
+      "highlights": [
+        "“She quickly got over the illness” means recovered."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "phrasal verbs"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_108_one_word_substitution",
+      "category": "cat_english",
+      "title": "One-word substitution",
+      "type": "vocabulary",
+      "content": "Use the defining phrase to identify a single word. Watch for subtle distinctions between a person, place, system, fear or practice.",
+      "highlights": [
+        "A person who loves books = bibliophile; a person who speaks many languages = polyglot."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "one word substitution"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_109_one_word_substitution_people",
+      "category": "cat_english",
+      "title": "One-word substitution: people",
+      "type": "vocabulary",
+      "content": "Optimist = expects good outcomes; pessimist = expects bad outcomes; philanthropist = promotes human welfare; misanthrope = dislikes humankind; novice = beginner; veteran = experienced person.",
+      "highlights": [
+        "“A novice in coding” means a beginner."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "one word substitution"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_110_one_word_substitution_systems_and_te",
+      "category": "cat_english",
+      "title": "One-word substitution: systems and terms",
+      "type": "vocabulary",
+      "content": "Democracy = rule by the people; monarchy = rule by a monarch; autobiography = life story written by oneself; biography = life story written by another; manuscript = handwritten or original text.",
+      "highlights": [
+        "“She wrote her autobiography” means she wrote her own life story."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "one word substitution"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_111_spelling_strategy",
+      "category": "cat_english",
+      "title": "Spelling strategy",
+      "type": "vocabulary",
+      "content": "Check common patterns, doubled consonants, silent letters, suffix changes and commonly confused spellings. Read the whole word rather than relying only on sound.",
+      "highlights": [
+        "Separate (not seperate); accommodation (double c and double m); definitely (not definately)."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "spelling"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_112_common_spelling_traps",
+      "category": "cat_english",
+      "title": "Common spelling traps",
+      "type": "vocabulary",
+      "content": "Frequently tested spellings include accommodate, embarrass, committee, occurrence, privilege, questionnaire, maintenance, millennium, pronunciation and independent.",
+      "highlights": [
+        "Break “accommodation” into ac-com-mo-da-tion to remember the double c and double m."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "spelling"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_113_cloze_test_solve_by_context",
+      "category": "cat_english",
+      "title": "Cloze test: solve by context",
+      "type": "cloze",
+      "content": "Read the complete passage first to identify topic, tone, tense and logical flow. Then fill each blank using grammar and meaning together.",
+      "highlights": [
+        "If the passage describes a recovery, “gradually improved” is more coherent than “suddenly deteriorated” unless a contrast is signalled."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "cloze test"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_114_cloze_test_grammar_clues",
+      "category": "cat_english",
+      "title": "Cloze test: grammar clues",
+      "type": "cloze",
+      "content": "Use subject–verb agreement, tense, articles, prepositions, pronoun reference and collocations to eliminate options before considering fine meaning.",
+      "highlights": [
+        "After “has”, expect a past participle: “has increased”, not “has increase”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "cloze test"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_115_cloze_test_connector_clues",
+      "category": "cat_english",
+      "title": "Cloze test: connector clues",
+      "type": "cloze",
+      "content": "Identify logical relationships: however/yet signal contrast; therefore/thus signal result; moreover/furthermore add information; because/since give reason.",
+      "highlights": [
+        "“The plan was costly; however, it was effective.” Contrast is required."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "cloze test"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_116_reading_comprehension_first_read",
+      "category": "cat_english",
+      "title": "Reading comprehension: first read",
+      "type": "reading comprehension",
+      "content": "Read the passage's opening, topic sentences and conclusion to understand its central argument. Then read the questions and return to the relevant evidence.",
+      "highlights": [
+        "For a question about the author's conclusion, inspect the final paragraph and the passage's overall direction."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_117_reading_comprehension_evidence_rule",
+      "category": "cat_english",
+      "title": "Reading comprehension: evidence rule",
+      "type": "reading comprehension",
+      "content": "Choose answers supported by the passage, not by outside knowledge or personal opinion. A plausible statement is wrong if the text does not support it.",
+      "highlights": [
+        "If the passage says a policy “may reduce costs”, do not infer that costs definitely fell."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_118_reading_comprehension_main_idea",
+      "category": "cat_english",
+      "title": "Reading comprehension: main idea",
+      "type": "reading comprehension",
+      "content": "The main idea covers the passage as a whole. Avoid options that focus on only one example, introduce an unsupported claim or are too broad.",
+      "highlights": [
+        "If a passage discusses benefits and limits of digital banking, an option mentioning only mobile payments is too narrow."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_119_reading_comprehension_inference",
+      "category": "cat_english",
+      "title": "Reading comprehension: inference",
+      "type": "reading comprehension",
+      "content": "An inference must follow logically from textual evidence but need not be stated word-for-word. Prefer the least extreme conclusion that is supported.",
+      "highlights": [
+        "If a passage says rural internet access is expanding but remains uneven, infer progress with persistent gaps—not universal access."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_120_reading_comprehension_tone_and_attit",
+      "category": "cat_english",
+      "title": "Reading comprehension: tone and attitude",
+      "type": "reading comprehension",
+      "content": "Tone describes the author's attitude: critical, cautious, optimistic, sceptical, analytical, persuasive, neutral, ironic or appreciative. Base it on word choice and argument.",
+      "highlights": [
+        "A passage that recognises benefits but repeatedly warns of risks is likely cautious, not wholly optimistic."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_121_reading_comprehension_vocabulary_in_",
+      "category": "cat_english",
+      "title": "Reading comprehension: vocabulary in context",
+      "type": "reading comprehension",
+      "content": "Replace the target word with each option and reread the sentence. The contextual meaning may differ from the word's most familiar meaning.",
+      "highlights": [
+        "“The proposal was tabled” can mean presented or postponed depending on regional usage and context; use surrounding sentences."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_122_reading_comprehension_eliminate_opti",
+      "category": "cat_english",
+      "title": "Reading comprehension: eliminate options",
+      "type": "reading comprehension",
+      "content": "Eliminate choices that contradict the passage, are too absolute, reverse cause and effect, confuse example with conclusion or add outside facts.",
+      "highlights": [
+        "Words such as always, never, entirely and only deserve scrutiny unless the passage supports them."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_123_reading_comprehension_fact_vs_opinio",
+      "category": "cat_english",
+      "title": "Reading comprehension: fact vs opinion",
+      "type": "reading comprehension",
+      "content": "A fact can be verified; an opinion expresses judgement or interpretation. A passage may report an opinion without endorsing it.",
+      "highlights": [
+        "“The survey found 60% support” is a reportable fact; “the policy is excellent” is an opinion."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_124_reading_comprehension_paragraph_func",
+      "category": "cat_english",
+      "title": "Reading comprehension: paragraph function",
+      "type": "reading comprehension",
+      "content": "Identify whether a paragraph introduces the issue, gives evidence, presents a counterargument, provides an example, explains a cause or concludes.",
+      "highlights": [
+        "A paragraph beginning “For instance” is likely illustrating a previous claim."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "reading comprehension"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_125_para_jumbles_opening_sentence",
+      "category": "cat_english",
+      "title": "Para-jumbles: opening sentence",
+      "type": "para jumble",
+      "content": "Find a sentence that introduces the topic without depending on an earlier pronoun, example, contrast or conclusion. Broad context often precedes details.",
+      "highlights": [
+        "A sentence introducing “Artificial intelligence in banking” may precede one beginning “These systems…”, because these needs an antecedent."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "para jumbles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_126_para_jumbles_mandatory_pairs",
+      "category": "cat_english",
+      "title": "Para-jumbles: mandatory pairs",
+      "type": "para jumble",
+      "content": "Build pairs using pronoun references, articles, repeated nouns, cause–effect links, contrast markers and chronology. A pair is stronger than a vague thematic similarity.",
+      "highlights": [
+        "“A new scheme was launched” → “It aims to…” is a likely pair because it introduces the antecedent for it."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "para jumbles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_127_para_jumbles_connectors",
+      "category": "cat_english",
+      "title": "Para-jumbles: connectors",
+      "type": "para jumble",
+      "content": "Words such as however, therefore, moreover, consequently, instead and for example signal relationships and usually cannot begin a passage without prior context.",
+      "highlights": [
+        "A sentence beginning “However” normally follows a statement it contrasts with."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "para jumbles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_128_para_jumbles_chronology_and_cause",
+      "category": "cat_english",
+      "title": "Para-jumbles: chronology and cause",
+      "type": "para jumble",
+      "content": "Arrange events in time order and causes before their effects unless the passage deliberately uses flashback or reverse explanation.",
+      "highlights": [
+        "“The rainfall failed” may precede “crop output declined” when the second is the consequence."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "para jumbles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_129_para_jumbles_closing_sentence",
+      "category": "cat_english",
+      "title": "Para-jumbles: closing sentence",
+      "type": "para jumble",
+      "content": "A concluding sentence often summarises, recommends, predicts or states an implication. It usually does not introduce an unexplained new entity.",
+      "highlights": [
+        "A sentence beginning “Thus, these measures…” is likely near the end after the measures have been described."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "para jumbles"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_130_para_completion",
+      "category": "cat_english",
+      "title": "Para-completion",
+      "type": "para completion",
+      "content": "Read the sentence before and after the blank. The missing sentence must connect logically, maintain topic and tone, and preserve pronoun and tense references.",
+      "highlights": [
+        "If the next sentence begins “This approach”, the blank should introduce a specific approach."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "para completion"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_131_odd_sentence_out",
+      "category": "cat_english",
+      "title": "Odd sentence out",
+      "type": "para completion",
+      "content": "Find the four sentences that form one coherent theme and identify the sentence that changes topic, time, referent or logical direction.",
+      "highlights": [
+        "If four sentences discuss monetary policy and one discusses wildlife conservation, the wildlife sentence is likely odd."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "odd sentence"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_132_sentence_rearrangement_approach",
+      "category": "cat_english",
+      "title": "Sentence rearrangement: approach",
+      "type": "para completion",
+      "content": "Mark each sentence's role: introduction, definition, explanation, evidence, contrast, example and conclusion. Use mandatory pairs first, then test the complete sequence.",
+      "highlights": [
+        "A definition usually precedes examples; a claim often precedes evidence introduced by “for example”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence rearrangement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_133_error_spotting_scan_order",
+      "category": "cat_english",
+      "title": "Error spotting: scan order",
+      "type": "error spotting",
+      "content": "Check subject–verb agreement, tense, pronouns, articles, prepositions, modifiers, parallelism, conjunctions and word choice. Read for meaning after checking grammar.",
+      "highlights": [
+        "In “Each of the boys have a book”, identify singular each and correct have to has."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "error spotting"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_134_error_spotting_no_error_option",
+      "category": "cat_english",
+      "title": "Error spotting: no-error option",
+      "type": "error spotting",
+      "content": "Do not assume every sentence contains an error. Test each segment against grammar and meaning; choose no error only after checking the full sentence.",
+      "highlights": [
+        "“Neither of the answers is correct” is grammatically acceptable in formal exam English."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "error spotting"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_135_error_spotting_common_traps",
+      "category": "cat_english",
+      "title": "Error spotting: common traps",
+      "type": "error spotting",
+      "content": "Look for redundant pairs, incorrect comparison, wrong verb pattern, double conjunctions, faulty idioms and preposition collocations.",
+      "highlights": [
+        "“Despite of the rain” is wrong; use “despite the rain” or “in spite of the rain”."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "error spotting"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_136_phrase_replacement",
+      "category": "cat_english",
+      "title": "Phrase replacement",
+      "type": "sentence improvement",
+      "content": "Replace only the underlined phrase while preserving meaning, tense, voice and logical connection. Prefer concise, idiomatic standard English.",
+      "highlights": [
+        "“Due to the fact that” can often be replaced by “because” without changing meaning."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence improvement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_137_sentence_improvement_parallel_forms",
+      "category": "cat_english",
+      "title": "Sentence improvement: parallel forms",
+      "type": "sentence improvement",
+      "content": "Check that coordinated verbs, nouns, clauses and comparisons have matching grammatical forms.",
+      "highlights": [
+        "“The role requires analysing data, preparing reports and presenting findings.” All items are -ing forms."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "sentence improvement"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_138_fillers_collocations",
+      "category": "cat_english",
+      "title": "Fillers: collocations",
+      "type": "fillers",
+      "content": "Choose words that naturally occur together (collocations), not merely words with similar dictionary meanings.",
+      "highlights": [
+        "“Make a decision”, “take responsibility”, “heavy rain”, “strong evidence” are standard collocations."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "fillers"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_139_fillers_grammar_first",
+      "category": "cat_english",
+      "title": "Fillers: grammar first",
+      "type": "fillers",
+      "content": "Before selecting a meaning, identify the required part of speech, singular/plural form, tense, article and preposition around the blank.",
+      "highlights": [
+        "“The proposal was ___ accepted” requires an adverb such as unanimously, not an adjective such as unanimous."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "fillers"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_140_fillers_contrast_and_cause",
+      "category": "cat_english",
+      "title": "Fillers: contrast and cause",
+      "type": "fillers",
+      "content": "Use surrounding logical markers to determine whether the blank needs a contrast, reason, result, addition or example.",
+      "highlights": [
+        "“Sales rose; nevertheless, profits fell” signals contrast between sales and profits."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "fillers"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_141_double_fillers",
+      "category": "cat_english",
+      "title": "Double fillers",
+      "type": "fillers",
+      "content": "For two blanks, solve the stronger grammatical or collocation clue first, then check whether the second word creates a coherent sentence.",
+      "highlights": [
+        "“The evidence was ___ and the conclusion therefore ___.” Pair words that fit both syntax and logic."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "fillers"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_142_word_usage_in_sentence",
+      "category": "cat_english",
+      "title": "Word usage in sentence",
+      "type": "word usage",
+      "content": "Check whether the word has the correct meaning, grammatical role, collocation and register in the sentence. A correctly spelled word can still be misused.",
+      "highlights": [
+        "“The medicine had an adverse effect” is correct; “an adverse affect” is not."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "word usage"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_143_sentence_connectors",
+      "category": "cat_english",
+      "title": "Sentence connectors",
+      "type": "connectors",
+      "content": "Choose a connector that matches the logical relation: addition, contrast, concession, cause, result, condition, sequence or example.",
+      "highlights": [
+        "“The data were incomplete; therefore, the team delayed publication.” Therefore introduces a result."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "connectors"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_144_critical_reasoning_assumption",
+      "category": "cat_english",
+      "title": "Critical reasoning: assumption",
+      "type": "critical reasoning",
+      "content": "An assumption is an unstated premise required for the argument. Use the negation test: if denying the option breaks the argument, it may be necessary.",
+      "highlights": [
+        "Claim: “Launch the app to reduce queues.” Assumption: users can access and use the app; without that, queues may not fall."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_145_critical_reasoning_strengthen",
+      "category": "cat_english",
+      "title": "Critical reasoning: strengthen",
+      "type": "critical reasoning",
+      "content": "A strengthening statement increases the likelihood of the conclusion by supporting a premise, adding relevant evidence or removing an alternative explanation.",
+      "highlights": [
+        "If a claim says training improves accuracy, a controlled comparison showing fewer errors after training strengthens it."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_146_critical_reasoning_weaken",
+      "category": "cat_english",
+      "title": "Critical reasoning: weaken",
+      "type": "critical reasoning",
+      "content": "A weakening statement reduces support for the conclusion by challenging a premise, showing an alternative cause, exposing a sample flaw or giving counterevidence.",
+      "highlights": [
+        "If sales rose after an advertisement, evidence that a seasonal festival caused the rise weakens the ad's claimed effect."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_147_critical_reasoning_conclusion",
+      "category": "cat_english",
+      "title": "Critical reasoning: conclusion",
+      "type": "critical reasoning",
+      "content": "A valid conclusion must follow from the stated premises. Do not add assumptions, confuse correlation with causation or treat a possibility as certainty.",
+      "highlights": [
+        "“All audited branches complied; Branch A was audited.” Therefore Branch A complied."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_148_critical_reasoning_paradox",
+      "category": "cat_english",
+      "title": "Critical reasoning: paradox",
+      "type": "critical reasoning",
+      "content": "A paradox question presents two apparently conflicting facts. Look for a factor that allows both to be true, such as different groups, periods, measures or conditions.",
+      "highlights": [
+        "Revenue can rise while profit falls if costs rise faster than revenue."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_149_critical_reasoning_course_of_action",
+      "category": "cat_english",
+      "title": "Critical reasoning: course of action",
+      "type": "critical reasoning",
+      "content": "Choose an action that is relevant, practical, timely and proportionate to the problem, and that follows from the information given.",
+      "highlights": [
+        "If a system outage is ongoing, restoring service and communicating status are relevant immediate actions; unrelated publicity is not."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_150_critical_reasoning_cause_and_effect",
+      "category": "cat_english",
+      "title": "Critical reasoning: cause and effect",
+      "type": "critical reasoning",
+      "content": "Check whether the proposed cause precedes the effect, whether a plausible mechanism exists and whether another factor could explain both. Correlation alone does not prove causation.",
+      "highlights": [
+        "Umbrella sales and traffic delays may rise together because of rain; umbrellas do not cause traffic delays."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "critical reasoning"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_151_word_usage_idiomatic_prepositions",
+      "category": "cat_english",
+      "title": "Word usage: idiomatic prepositions",
+      "type": "vocabulary",
+      "content": "Memorise common adjective/verb + preposition combinations: interested in, responsible for, comply with, insist on, capable of, depend on, different from.",
+      "highlights": [
+        "“The firm complied with the rules.” Comply takes with."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "collocations"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_152_word_usage_common_collocations",
+      "category": "cat_english",
+      "title": "Word usage: common collocations",
+      "type": "vocabulary",
+      "content": "Common combinations include pay attention, reach a conclusion, pose a threat, raise an issue, meet a deadline, gain access and draw a distinction.",
+      "highlights": [
+        "“The committee reached a conclusion” is idiomatic; “made a conclusion” is generally not."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "collocations"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_153_vocabulary_revision_method",
+      "category": "cat_english",
+      "title": "Vocabulary revision method",
+      "type": "strategy",
+      "content": "Record each new word with meaning, part of speech, one synonym, one antonym, a collocation and an original sentence. Revise with spaced repetition and active recall.",
+      "highlights": [
+        "For “mitigate”: verb; make less severe; synonym alleviate; collocation mitigate risk; sentence: “The measures mitigate the impact of floods.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "vocabulary",
+        "revision"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_154_rc_time_management",
+      "category": "cat_english",
+      "title": "RC time management",
+      "type": "strategy",
+      "content": "Set a time limit per passage based on passage length and question count. Read actively, locate evidence and avoid repeatedly rereading the entire passage.",
+      "highlights": [
+        "For a 5-question passage, note its thesis and paragraph roles, then return to the exact paragraph for detail questions."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "time management"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_155_english_mock_analysis",
+      "category": "cat_english",
+      "title": "English mock analysis",
+      "type": "strategy",
+      "content": "After each mock, classify every error as concept gap, vocabulary gap, misread evidence, careless reading or time pressure. Revise the cause, not only the answer.",
+      "highlights": [
+        "If three errors come from confusing despite and although, practise clause-versus-noun patterns and retest."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "mock analysis"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_156_proofreading_checklist",
+      "category": "cat_english",
+      "title": "Proofreading checklist",
+      "type": "strategy",
+      "content": "Before finalising a written sentence, check subject and verb, tense consistency, pronoun reference, article, preposition, parallelism, punctuation and spelling.",
+      "highlights": [
+        "In “The results of the survey is clear”, subject results is plural; change is to are."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "proofreading"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_157_punctuation_comma",
+      "category": "cat_english",
+      "title": "Punctuation: comma",
+      "type": "grammar",
+      "content": "Use commas to separate items, after many introductory clauses/phrases, around non-essential information and between independent clauses joined by a coordinating conjunction. Avoid comma splices.",
+      "highlights": [
+        "“After the meeting, we left.” / “The report was late, but it was accurate.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "punctuation"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_158_punctuation_semicolon_and_colon",
+      "category": "cat_english",
+      "title": "Punctuation: semicolon and colon",
+      "type": "grammar",
+      "content": "A semicolon can join closely related independent clauses; a colon introduces an explanation, list or elaboration after a complete clause.",
+      "highlights": [
+        "“The result was clear; the plan had failed.” / “Bring three items: a pen, a notebook and an ID.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "punctuation"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_159_punctuation_apostrophe",
+      "category": "cat_english",
+      "title": "Punctuation: apostrophe",
+      "type": "grammar",
+      "content": "Use apostrophes for contractions and possession, not ordinary plurals. Singular possession usually takes 's; plural nouns ending in s usually take an apostrophe.",
+      "highlights": [
+        "“The student's book”; “the students' books”; “it's” = it is, while “its” is possessive."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "punctuation"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_160_punctuation_sentence_fragments_and_r",
+      "category": "cat_english",
+      "title": "Punctuation: sentence fragments and run-ons",
+      "type": "grammar",
+      "content": "A complete sentence needs an independent clause. Avoid fragments and run-ons; join independent clauses with a conjunction, semicolon or full stop.",
+      "highlights": [
+        "Fragment: “Because the train was late.” Complete: “Because the train was late, we missed the meeting.”"
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "punctuation"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    },
+    {
+      "id": "eng_161_spoken_vs_formal_exam_english",
+      "category": "cat_english",
+      "title": "Spoken vs formal exam English",
+      "type": "strategy",
+      "content": "Prefer standard formal constructions in competitive exams. Avoid slang, informal contractions and nonstandard agreement unless a question tests register or quoted speech.",
+      "highlights": [
+        "Use “cannot” in formal prose rather than “can't” when formality is expected."
+      ],
+      "explanation": "Apply the rule to the exact sentence and check both grammatical structure and intended meaning.",
+      "tags": [
+        "exam strategy"
+      ],
+      "source": "Original competitive-exam revision notes; standard English grammar and usage."
+    }
+  ]
+}

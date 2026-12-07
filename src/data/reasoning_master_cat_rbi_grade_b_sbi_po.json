@@ -1,0 +1,1396 @@
+{
+  "categories": [
+    {
+      "id": "cat_reasoning",
+      "name": "Reasoning"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_reasoning_001_reasoning_approach_translate_conditions",
+      "category": "cat_reasoning",
+      "title": "Reasoning approach: translate conditions",
+      "type": "strategy",
+      "content": "Convert each sentence into a precise relation before solving. Use symbols, tables, slots, arrows or a grid. Separate fixed facts from conditional facts. Do not make an assumption that is not stated.",
+      "highlights": [
+        "Example: “A is immediately left of B” becomes the adjacent block A-B in a row; it does not mean A is somewhere to B’s left."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_002_reasoning_approach_case_analysis",
+      "category": "cat_reasoning",
+      "title": "Reasoning approach: case analysis",
+      "type": "strategy",
+      "content": "When a clue has alternatives, branch into clearly labelled cases. Eliminate a case only when it contradicts a definite clue. Avoid mixing deductions from different branches.",
+      "highlights": [
+        "Example: If either P or Q is at an end, create Case 1: P at an end; Case 2: Q at an end, then test both against remaining clues."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_003_linear_seating_facing_north",
+      "category": "cat_reasoning",
+      "title": "Linear seating: facing north",
+      "type": "rule",
+      "content": "For people facing north, their left is the page’s left and their right is the page’s right. Place fixed positions first, then immediate-neighbour clues, then relative-position clues.",
+      "highlights": [
+        "Example: In seats 1–6 from left to right, if C sits second to the left of D and D is at seat 5, C is at seat 3."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_004_linear_seating_facing_south",
+      "category": "cat_reasoning",
+      "title": "Linear seating: facing south",
+      "type": "rule",
+      "content": "For people facing south, their left and right are reversed relative to the page. Convert every left/right clue consistently before placing people. Do not switch orientation midway.",
+      "highlights": [
+        "Example: If A is second to the left of B and both face south, A is two positions to the page’s right of B."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_005_linear_seating_mixed_directions",
+      "category": "cat_reasoning",
+      "title": "Linear seating: mixed directions",
+      "type": "strategy",
+      "content": "Draw an arrow for each person’s facing direction. Interpret left/right from that person’s perspective, not from the page. Resolve fixed-direction people before using relative clues.",
+      "highlights": [
+        "Example: A faces north and B faces south. “A is to the left of B” means A is on the page’s right of B."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_006_circular_seating_facing_centre",
+      "category": "cat_reasoning",
+      "title": "Circular seating: facing centre",
+      "type": "rule",
+      "content": "For people facing the centre, a person’s left is clockwise and right is anticlockwise. Fix one person to remove rotational symmetry, then place neighbours and remaining relations.",
+      "highlights": [
+        "Example: In a circle, if A is immediately right of B and everyone faces centre, A is anticlockwise from B."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_007_circular_seating_facing_outside",
+      "category": "cat_reasoning",
+      "title": "Circular seating: facing outside",
+      "type": "rule",
+      "content": "For people facing outside, left/right reverse: left is anticlockwise and right is clockwise. Mark the direction of facing beside each person.",
+      "highlights": [
+        "Example: If A is immediately left of B and everyone faces outside, A is anticlockwise from B."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_008_circular_seating_mixed_directions",
+      "category": "cat_reasoning",
+      "title": "Circular seating: mixed directions",
+      "type": "strategy",
+      "content": "Mark each person’s inward/outward direction individually. Interpret each clue from the named person’s orientation. Fix one reference person only to remove rotation; do not assume a fixed top seat unless specified.",
+      "highlights": [
+        "Example: A faces centre, B faces outside. A’s right is anticlockwise, while B’s right is clockwise."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_009_parallel_rows",
+      "category": "cat_reasoning",
+      "title": "Parallel rows",
+      "type": "strategy",
+      "content": "Draw two separate rows and mark the facing direction of each row. If rows face one another, left/right are opposite from the page perspective. Align positions vertically before applying opposite-seat clues.",
+      "highlights": [
+        "Example: Row 1 faces south and Row 2 faces north; a person’s left in Row 1 is the page’s right, while in Row 2 it is the page’s left."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_010_floor_and_building_puzzles",
+      "category": "cat_reasoning",
+      "title": "Floor and building puzzles",
+      "type": "strategy",
+      "content": "Create one slot per floor and label the top/bottom explicitly. Translate “above/below”, “immediately above”, and “between” into position constraints. Place exact floors and adjacency clues first.",
+      "highlights": [
+        "Example: In a 7-floor building numbered 1 at bottom to 7 at top, two floors above floor 3 means floor 5."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_011_box_and_stack_puzzles",
+      "category": "cat_reasoning",
+      "title": "Box and stack puzzles",
+      "type": "strategy",
+      "content": "Represent the stack as ordered positions from top to bottom. “X above Y” gives an order relation; “immediately above” gives adjacency. Check all boxes are used once and distinguish top from bottom.",
+      "highlights": [
+        "Example: If A is third from top in a stack of 6, A is fourth from bottom."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_012_scheduling_and_day_based_puzzles",
+      "category": "cat_reasoning",
+      "title": "Scheduling and day-based puzzles",
+      "type": "strategy",
+      "content": "Create a day/time grid. Place fixed dates and prohibited days first; translate “before”, “after”, “not consecutive” and “exactly between” into constraints. Check week wrap-around only if the puzzle says the schedule is cyclic.",
+      "highlights": [
+        "Example: If A is two days before D and D is Friday, A is Wednesday."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_013_ranking_and_order_single_direction",
+      "category": "cat_reasoning",
+      "title": "Ranking and order: single direction",
+      "type": "formula",
+      "content": "If a person is r-th from the left and s-th from the right, total people = r+s−1. The person between two people can be found by comparing their positions from the same end.",
+      "highlights": [
+        "Example: 12th from left and 9th from right gives total=12+9−1=20."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_014_ranking_position_from_opposite_end",
+      "category": "cat_reasoning",
+      "title": "Ranking: position from opposite end",
+      "type": "formula",
+      "content": "If total N and position from one end is r, position from the other end=N−r+1.",
+      "highlights": [
+        "Example: In a row of 35, 8th from left is 35−8+1=28th from right."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_015_ranking_people_between",
+      "category": "cat_reasoning",
+      "title": "Ranking: people between",
+      "type": "formula",
+      "content": "If two people are r-th and s-th from the same end, number between them=|r−s|−1. If positions are from opposite ends, first convert them to the same end or use total N.",
+      "highlights": [
+        "Example: 7th and 18th from left have 10 people between."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_016_ranking_swapping_positions",
+      "category": "cat_reasoning",
+      "title": "Ranking: swapping positions",
+      "type": "formula",
+      "content": "If two people exchange places, their new positions reveal the positions of the other person. If A moves from position p to q after swapping with B, B’s original position was p.",
+      "highlights": [
+        "Example: A is 6th from left; after swapping with B, A becomes 15th. B was originally 6th and A’s new position is B’s old one."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_017_blood_relations_family_tree",
+      "category": "cat_reasoning",
+      "title": "Blood relations: family tree",
+      "type": "strategy",
+      "content": "Draw generations in rows. Use separate symbols or labels for male/female only when stated. Start from the named person and follow each relation one link at a time; avoid mentally reversing the chain.",
+      "highlights": [
+        "Example: “My mother’s brother” is the speaker’s maternal uncle."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_018_blood_relations_coded_relations",
+      "category": "cat_reasoning",
+      "title": "Blood relations: coded relations",
+      "type": "strategy",
+      "content": "Decode each symbol into its exact relation, then build a chain. Respect order: A+B may mean A is father of B, which is not interchangeable with B+A.",
+      "highlights": [
+        "Example: If P $ Q means P is mother of Q and Q # R means Q is brother of R, then P is mother of R."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_019_blood_relations_generation_shortcut",
+      "category": "cat_reasoning",
+      "title": "Blood relations: generation shortcut",
+      "type": "shortcut",
+      "content": "Same generation: siblings/cousins/spouse. One generation up: parents, uncle/aunt. Two generations up: grandparents. One generation down: children, nephew/niece. Confirm gender and lineage from the clues.",
+      "highlights": [
+        "Example: Father’s sister’s son is the speaker’s cousin, not nephew."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_020_direction_sense_cardinal_directions",
+      "category": "cat_reasoning",
+      "title": "Direction sense: cardinal directions",
+      "type": "rule",
+      "content": "Use a compass: North up, East right, South down, West left. Right turns are 90° clockwise; left turns are 90° anticlockwise. A U-turn is 180°.",
+      "highlights": [
+        "Example: Facing north, turn right, then left, then left → face west."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_021_direction_sense_displacement",
+      "category": "cat_reasoning",
+      "title": "Direction sense: displacement",
+      "type": "formula",
+      "content": "Track horizontal and vertical movement separately. Net east-west displacement=x; net north-south displacement=y. Shortest distance from start=√(x²+y²). Direction follows the signs of x and y.",
+      "highlights": [
+        "Example: Walk 6 km east and 8 km north; shortest distance=√(36+64)=10 km, northeast."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_022_direction_sense_shadow",
+      "category": "cat_reasoning",
+      "title": "Direction sense: shadow",
+      "type": "rule",
+      "content": "In the usual exam convention, morning sun is in the east and evening sun in the west. A shadow falls opposite the sun. Use the stated time/location convention if provided; do not assume it for unusual conditions.",
+      "highlights": [
+        "Example: In the morning, a person’s shadow generally points west."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_023_syllogism_basic_venn_method",
+      "category": "cat_reasoning",
+      "title": "Syllogism: basic Venn method",
+      "type": "rule",
+      "content": "Represent “All A are B” as A fully inside B; “No A is B” as disjoint sets; “Some A are B” as an overlap; “Some A are not B” as an A region outside B. A conclusion follows only if true in every valid diagram.",
+      "highlights": [
+        "Example: All cats are animals; all animals are living beings → all cats are living beings."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_024_syllogism_universal_and_particular",
+      "category": "cat_reasoning",
+      "title": "Syllogism: universal and particular",
+      "type": "concept",
+      "content": "Universal statements begin with all/no; particular statements begin with some. “All A are B” does not prove “All B are A”. “Some A are B” can be reversed as “Some B are A”.",
+      "highlights": [
+        "Example: All roses are flowers does not imply all flowers are roses."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_025_syllogism_possibility_conclusions",
+      "category": "cat_reasoning",
+      "title": "Syllogism: possibility conclusions",
+      "type": "strategy",
+      "content": "A possibility conclusion is valid if at least one arrangement satisfies the premises without contradiction. Do not treat a possible overlap as a definite “some” conclusion unless existence is given.",
+      "highlights": [
+        "Example: All A are B; some B are C. A and C may overlap, so “Some A may be C” is possible, but “Some A are C” is not definite."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_026_syllogism_either_or_conclusions",
+      "category": "cat_reasoning",
+      "title": "Syllogism: either-or conclusions",
+      "type": "rule",
+      "content": "Either-or is considered only when two conclusions are mutually exclusive and collectively exhaustive for the same terms, typically a pair such as “Some A are B” and “No A is B”, under the exam’s convention. Verify the exact option rules used by the test.",
+      "highlights": [
+        "Example: “Some A are B” and “No A is B” cannot both be true, and one must hold if the A–B relation is either overlapping or disjoint with A non-empty."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_027_syllogism_conversion_rules",
+      "category": "cat_reasoning",
+      "title": "Syllogism: conversion rules",
+      "type": "rule",
+      "content": "Valid immediate conversions: “No A is B” ⇔ “No B is A”; “Some A are B” ⇔ “Some B are A”. “All A are B” converts only to “Some B may be A” in possibility form, not “All B are A”.",
+      "highlights": [
+        "Example: No poets are robots implies no robots are poets."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_028_inequalities_transitive_chain",
+      "category": "cat_reasoning",
+      "title": "Inequalities: transitive chain",
+      "type": "rule",
+      "content": "If a>b and b>c, then a>c. If a≥b and b>c, then a>c. If a>b and b≥c, then a>c. Equalities and strict signs must be tracked carefully.",
+      "highlights": [
+        "Example: P≥Q>R=S implies P>R and Q> S is false because Q>R and R=S gives Q>S true."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_029_inequalities_coded_symbols",
+      "category": "cat_reasoning",
+      "title": "Inequalities: coded symbols",
+      "type": "strategy",
+      "content": "First replace each coded sign with its stated meaning, then form a normal inequality chain. Do not infer a relation if the chain breaks or directions conflict.",
+      "highlights": [
+        "Example: If @ means < and # means ≥, A@B#C becomes A<B and B≥C; A versus C cannot be fixed."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_030_inequalities_conclusions_with_unknown_relation",
+      "category": "cat_reasoning",
+      "title": "Inequalities: conclusions with unknown relation",
+      "type": "rule",
+      "content": "If two variables lie on separate branches with no connecting comparison, their relation is undetermined. Test possible numerical values to disprove a proposed definite relation.",
+      "highlights": [
+        "Example: A>B and C>B do not determine whether A>C; choose A=5,C=7 or A=7,C=5."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_031_coding_decoding_letter_positions",
+      "category": "cat_reasoning",
+      "title": "Coding-decoding: letter positions",
+      "type": "shortcut",
+      "content": "Use A=1,…,Z=26. Check constant shifts, reverse alphabet (A↔Z), alternating shifts, position values, and differences. For a word, compare each letter position separately.",
+      "highlights": [
+        "Example: CAT shifted +2 becomes ECV (C→E, A→C, T→V)."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_032_coding_decoding_opposite_alphabet",
+      "category": "cat_reasoning",
+      "title": "Coding-decoding: opposite alphabet",
+      "type": "shortcut",
+      "content": "Opposite-letter pairs sum to 27: A↔Z, B↔Y, C↔X, …, M↔N. Convert each letter by 27−its position.",
+      "highlights": [
+        "Example: DOG becomes WLT under opposite-letter coding: D↔W, O↔L, G↔T."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_033_coding_decoding_word_pattern",
+      "category": "cat_reasoning",
+      "title": "Coding-decoding: word pattern",
+      "type": "strategy",
+      "content": "Compare word length, letter positions, reverse order, vowel/consonant treatment, alphabet sums, and pairwise shifts. Test the proposed rule on every letter and at least one other example if available.",
+      "highlights": [
+        "Example: If each letter is advanced by one, MANGO→NBOHP."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_034_coding_decoding_conditional_coding",
+      "category": "cat_reasoning",
+      "title": "Coding-decoding: conditional coding",
+      "type": "strategy",
+      "content": "Build a symbol/letter mapping from the given coded sentences. Use words common to two sentences to identify common code tokens; do not assign a code based on only one occurrence.",
+      "highlights": [
+        "Example: If “red big ball”=ka tu mo and “big blue sky”=tu pa li, then tu means big."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_035_alphanumeric_series",
+      "category": "cat_reasoning",
+      "title": "Alphanumeric series",
+      "type": "strategy",
+      "content": "Track letters and numbers separately. Check letter jumps, number operations, alternating positions, and whether symbols move in a repeated cycle. Write position numbers above letters if useful.",
+      "highlights": [
+        "Example: A1, C3, E5, G7 follows +2 letters and +2 numbers; next is I9."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_036_letter_series",
+      "category": "cat_reasoning",
+      "title": "Letter series",
+      "type": "shortcut",
+      "content": "Convert letters to positions 1–26. Inspect first differences, second differences, alternating subsequences, reverse order and cyclic wrap from Z to A.",
+      "highlights": [
+        "Example: B,E,I,N,T has jumps +3,+4,+5,+6; next jump +7 gives A after wrap-around."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_037_number_series_in_reasoning",
+      "category": "cat_reasoning",
+      "title": "Number series in reasoning",
+      "type": "strategy",
+      "content": "Check constant differences, increasing differences, multiplication/division, squares/cubes, primes, alternating patterns and mixed operations. For wrong-number questions, identify the single term violating the otherwise consistent rule.",
+      "highlights": [
+        "Example: 3,6,11,18,27 has differences 3,5,7,9; next difference 11, next term 38."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_038_analogy",
+      "category": "cat_reasoning",
+      "title": "Analogy",
+      "type": "strategy",
+      "content": "Identify the precise relation in the first pair: function, part-whole, degree, cause-effect, worker-tool, place-product, synonym, antonym or sequence. Apply the same relation and direction to the second pair.",
+      "highlights": [
+        "Example: Bird:nest :: bee:hive (animal and its dwelling)."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_039_classification_and_odd_one_out",
+      "category": "cat_reasoning",
+      "title": "Classification and odd one out",
+      "type": "strategy",
+      "content": "Find a single consistent property shared by most options: category, spelling, letter positions, number property, shape, function or relationship. Check all options before choosing the odd one.",
+      "highlights": [
+        "Example: 2,3,5,9,11 — 9 is the only non-prime."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_040_word_formation",
+      "category": "cat_reasoning",
+      "title": "Word formation",
+      "type": "strategy",
+      "content": "Check whether the requested word can be formed from the given letters by counting letter frequencies. A letter cannot be used more times than it appears. Ignore order unless the question asks for sequence.",
+      "highlights": [
+        "Example: From REASONING, “SING” can be formed; “GIG” cannot if only one G is present."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_041_dictionary_order",
+      "category": "cat_reasoning",
+      "title": "Dictionary order",
+      "type": "strategy",
+      "content": "Compare words letter by letter from the beginning. At the first differing position, the word with the earlier alphabet letter comes first. If one word is a prefix of another, the shorter word comes first.",
+      "highlights": [
+        "Example: CARE, CAREFUL, CARGO → CARE, CAREFUL, CARGO."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_042_meaningful_order_and_ranking",
+      "category": "cat_reasoning",
+      "title": "Meaningful order and ranking",
+      "type": "strategy",
+      "content": "Identify the natural sequence (e.g., seed→plant→flower→fruit), process stages, size, age or hierarchy. Make sure the relation is consistently forward or backward.",
+      "highlights": [
+        "Example: Infant→child→adult→senior is chronological life-stage order."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_043_input_output_identify_machine_rule",
+      "category": "cat_reasoning",
+      "title": "Input-output: identify machine rule",
+      "type": "strategy",
+      "content": "Compare input and first output to infer whether the machine sorts words/numbers, selects extremes, orders by length/value, or applies a transformation. Track one step at a time and verify the rule on every stage.",
+      "highlights": [
+        "Example: Input 41 12 35 08; if the machine moves the smallest number to the left each step, first output begins 08."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_044_input_output_step_tracking",
+      "category": "cat_reasoning",
+      "title": "Input-output: step tracking",
+      "type": "shortcut",
+      "content": "Create a step table showing fixed positions and the item moved at each step. Identify whether the machine places one item per step or performs multiple swaps. For a requested step, stop once the rule is clear.",
+      "highlights": [
+        "Example: If each step places the next alphabetically earliest word at the right, track the sorted suffix rather than rewriting the whole line."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_045_data_sufficiency_reasoning",
+      "category": "cat_reasoning",
+      "title": "Data sufficiency: reasoning",
+      "type": "strategy",
+      "content": "Evaluate statement I alone, II alone, and both together. The question is whether the required answer is uniquely determined, not whether a possible answer can be found. Use the answer-choice convention supplied in the test.",
+      "highlights": [
+        "Example: “Is A older than B?” I: A is 25. II: B is 30. Together answer is no; neither alone is sufficient."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_046_puzzle_distribution_and_grouping",
+      "category": "cat_reasoning",
+      "title": "Puzzle: distribution and grouping",
+      "type": "strategy",
+      "content": "Create a person-item or person-category grid. Mark definite matches, exclusions and one-to-one restrictions. Use row/column elimination; when a clue gives a fixed group size, track remaining capacity.",
+      "highlights": [
+        "Example: Three people each choose one distinct fruit. If A is not apple and B has banana, eliminate banana from A and B from C."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_047_puzzle_selection_and_team_formation",
+      "category": "cat_reasoning",
+      "title": "Puzzle: selection and team formation",
+      "type": "strategy",
+      "content": "Represent selected/not-selected choices as binary variables. Translate “if A is selected, B is selected” as A→B; “A and B cannot both” as not(A and B); “exactly one” as exclusive choice. Propagate implications.",
+      "highlights": [
+        "Example: A→B and B is not selected implies A is not selected."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_048_puzzle_games_and_tournaments",
+      "category": "cat_reasoning",
+      "title": "Puzzle: games and tournaments",
+      "type": "strategy",
+      "content": "For a single round-robin tournament of n teams, matches=n(n−1)/2. Each team plays n−1 matches. Use win/loss/points tables and distinguish total matches from each team’s matches.",
+      "highlights": [
+        "Example: 6 teams each play every other team once: 6×5/2=15 matches."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_049_puzzle_league_points_and_rankings",
+      "category": "cat_reasoning",
+      "title": "Puzzle: league points and rankings",
+      "type": "strategy",
+      "content": "Write the scoring system explicitly (e.g., win=3, draw=1, loss=0) and use total games plus points to constrain outcomes. Do not assume a scoring convention unless stated.",
+      "highlights": [
+        "Example: Under 3-1-0 scoring, 2 wins and 1 draw give 7 points."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_050_puzzle_routes_and_networks",
+      "category": "cat_reasoning",
+      "title": "Puzzle: routes and networks",
+      "type": "strategy",
+      "content": "Represent locations as vertices and connections as edges. For shortest route, compare total edge weights; for connectivity, check whether a path exists. Do not confuse number of routes with route length.",
+      "highlights": [
+        "Example: A–B costs 4, B–D costs 3, A–C costs 2, C–D costs 8; shortest A-to-D route is A-B-D with cost 7."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_051_puzzle_truth_tellers_and_liars",
+      "category": "cat_reasoning",
+      "title": "Puzzle: truth-tellers and liars",
+      "type": "strategy",
+      "content": "Translate each statement into a truth condition. For exactly one truth-teller, test each person as the truthful one and check all statements consistently. Avoid assuming a person’s role from one sentence alone.",
+      "highlights": [
+        "Example: A says “B is lying”; B says “A and I are different types.” Test both assignments against the rule that each type’s statement must match its truth value."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_052_statement_and_conclusion",
+      "category": "cat_reasoning",
+      "title": "Statement and conclusion",
+      "type": "strategy",
+      "content": "A conclusion must follow from the statement alone. Do not use outside knowledge or assumptions. Distinguish what is explicitly stated from what is merely plausible.",
+      "highlights": [
+        "Example: Statement: “All registered users receive an ID.” Conclusion: “A registered user receives an ID” follows."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_053_statement_and_assumption",
+      "category": "cat_reasoning",
+      "title": "Statement and assumption",
+      "type": "strategy",
+      "content": "An assumption is an unstated premise required for the argument or proposal to make sense. Ask whether the statement relies on it; do not choose something merely related to the topic.",
+      "highlights": [
+        "Example: “Install streetlights to reduce night accidents” assumes poor night visibility contributes to some accidents."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_054_statement_and_argument",
+      "category": "cat_reasoning",
+      "title": "Statement and argument",
+      "type": "strategy",
+      "content": "A strong argument is relevant, logically connected, practical and addresses the issue. Emotional language, unrelated facts and extreme claims are usually weak. Assess each argument independently.",
+      "highlights": [
+        "Example: For “Should schools teach financial literacy?”, an argument about students managing money is relevant; a claim about school uniforms is not."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_055_course_of_action",
+      "category": "cat_reasoning",
+      "title": "Course of action",
+      "type": "strategy",
+      "content": "A valid course of action should address the problem, be practical, proportionate and within the authority of the responsible body. Avoid punitive or sweeping action unsupported by the facts.",
+      "highlights": [
+        "Example: If a city reports unsafe bridges, inspect and repair high-risk bridges before imposing unrelated restrictions."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_056_cause_and_effect",
+      "category": "cat_reasoning",
+      "title": "Cause and effect",
+      "type": "strategy",
+      "content": "Check whether the two events are causally connected, whether one could produce the other, and whether a third factor may explain both. A mere sequence does not prove causation.",
+      "highlights": [
+        "Example: Heavy rain followed by flooding may be causally related; two unrelated events on the same day are not."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_057_assertion_and_reason",
+      "category": "cat_reasoning",
+      "title": "Assertion and reason",
+      "type": "strategy",
+      "content": "Evaluate the truth of the assertion and reason separately, then check whether the reason correctly explains the assertion. Four possibilities exist: both true with explanation, both true without explanation, assertion true/reason false, assertion false/reason true.",
+      "highlights": [
+        "Example: Assertion: Plants need light for photosynthesis. Reason: Light supplies energy for photosynthesis. Both true and reason explains assertion."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_058_critical_reasoning_strengthen",
+      "category": "cat_reasoning",
+      "title": "Critical reasoning: strengthen",
+      "type": "strategy",
+      "content": "Find evidence that most directly supports the conclusion or closes the argument’s main gap. Prefer relevant causal, comparative or representative evidence over broad statements.",
+      "highlights": [
+        "Example: To strengthen “new bus lane reduces commute time”, evidence comparing travel times before and after on that route is strong."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_059_critical_reasoning_weaken",
+      "category": "cat_reasoning",
+      "title": "Critical reasoning: weaken",
+      "type": "strategy",
+      "content": "Look for alternative causes, flawed samples, reverse causation, exceptions, measurement problems or evidence contradicting a key assumption.",
+      "highlights": [
+        "Example: A report says a new diet caused weight loss; weakening evidence shows participants also began exercising more."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_060_critical_reasoning_inference",
+      "category": "cat_reasoning",
+      "title": "Critical reasoning: inference",
+      "type": "strategy",
+      "content": "Choose only what must be true or is strongly supported by the supplied passage, depending on the question wording. Avoid stronger claims than the evidence allows.",
+      "highlights": [
+        "Example: If a passage says some applicants passed, it does not imply most applicants passed."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_061_critical_reasoning_paradox",
+      "category": "cat_reasoning",
+      "title": "Critical reasoning: paradox",
+      "type": "strategy",
+      "content": "A paradox question presents two apparently conflicting facts. Find a third factor, subgroup difference, timing effect or measurement distinction that allows both facts to be true.",
+      "highlights": [
+        "Example: A shop’s revenue rose while units sold fell because the average selling price increased."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_062_venn_diagrams_and_set_logic",
+      "category": "cat_reasoning",
+      "title": "Venn diagrams and set logic",
+      "type": "formula",
+      "content": "For two sets, n(A∪B)=n(A)+n(B)−n(A∩B). For neither, subtract the union from the universal total. For three sets, use inclusion-exclusion: singles−pair intersections+triple intersection.",
+      "highlights": [
+        "Example: 40 study maths, 30 English, 10 both; total 80. At least one=60; neither=20."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_063_calendar_reasoning_odd_days",
+      "category": "cat_reasoning",
+      "title": "Calendar reasoning: odd days",
+      "type": "shortcut",
+      "content": "Odd days are the remainder after dividing total days by 7. Ordinary year contributes 1 odd day; leap year contributes 2. For weekday shifts, add odd days modulo 7. Account for whether February 29 lies in the interval.",
+      "highlights": [
+        "Example: 100 days later is 100 mod 7=2 weekdays ahead."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_064_clock_reasoning_angle",
+      "category": "cat_reasoning",
+      "title": "Clock reasoning: angle",
+      "type": "formula",
+      "content": "At H:M, minute-hand angle=6M degrees; hour-hand angle=30H+0.5M degrees. Smaller angle=min(|difference|,360−|difference|). Relative speed of hands=5.5° per minute.",
+      "highlights": [
+        "Example: At 3:20, minute hand=120°, hour hand=100°, angle=20°."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_065_clock_reasoning_coincidence",
+      "category": "cat_reasoning",
+      "title": "Clock reasoning: coincidence",
+      "type": "formula",
+      "content": "After an exact hour, the minute hand gains 5.5° per minute on the hour hand. Time between successive coincidences=360/5.5=65 5/11 minutes.",
+      "highlights": [
+        "Example: If the hands coincide at 12:00, next coincidence occurs after 65 5/11 minutes."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_066_non_verbal_reasoning_mirror_and_water_images",
+      "category": "cat_reasoning",
+      "title": "Non-verbal reasoning: mirror and water images",
+      "type": "rule",
+      "content": "A mirror image reverses left and right while keeping top and bottom; a water image reverses top and bottom while keeping left and right. For letters/numbers, check symmetry and orientation carefully.",
+      "highlights": [
+        "Example: A vertical mirror reverses the order of a horizontal sequence; a water reflection flips it vertically."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_067_non_verbal_reasoning_paper_folding_and_cutting",
+      "category": "cat_reasoning",
+      "title": "Non-verbal reasoning: paper folding and cutting",
+      "type": "strategy",
+      "content": "Track every fold as a reflection across the fold line. A cut or hole is replicated symmetrically on unfolding. Count copies based on the number and orientation of folds.",
+      "highlights": [
+        "Example: Two perpendicular folds can create four symmetric copies of a single cut, if the cut is away from fold lines."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_068_non_verbal_reasoning_embedded_figures",
+      "category": "cat_reasoning",
+      "title": "Non-verbal reasoning: embedded figures",
+      "type": "strategy",
+      "content": "Ignore changes in size or orientation only if the question allows rotation. Trace distinctive angles and line intersections; search for the target’s topology rather than the surrounding decoration.",
+      "highlights": [
+        "Example: Locate a triangle by matching its three connected sides even when extra lines pass through it."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_069_non_verbal_reasoning_figure_series",
+      "category": "cat_reasoning",
+      "title": "Non-verbal reasoning: figure series",
+      "type": "strategy",
+      "content": "Compare each frame for rotation, reflection, movement, addition/removal of elements, shading and count changes. Track one feature at a time and verify the same operation across the sequence.",
+      "highlights": [
+        "Example: If a dot moves clockwise by one corner each frame, predict the next corner."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_070_cat_lrdi_set_based_caselets",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: set-based caselets",
+      "type": "strategy",
+      "content": "Convert prose into sets, tables or Venn diagrams. Record totals, overlaps and exclusions. Apply inclusion-exclusion and verify that disjoint categories sum to the stated total.",
+      "highlights": [
+        "Example: In a survey of 100, 60 like A, 50 like B, 20 like both; at least one=90, neither=10."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_071_cat_lrdi_arrangements_and_distributions",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: arrangements and distributions",
+      "type": "strategy",
+      "content": "Create a structured table for entities versus attributes. Fill fixed placements first, then use one-to-one, capacity and exclusion constraints. Branch only when a clue genuinely allows alternatives.",
+      "highlights": [
+        "Example: Four people assigned four distinct cities: if A cannot be Delhi and B has Delhi, eliminate Delhi from the remaining rows."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_072_cat_lrdi_games_and_scheduling_sets",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: games and scheduling sets",
+      "type": "strategy",
+      "content": "Build a match matrix or round table. For n teams in a single round robin, total matches=nC2. Add constraints for wins, losses, draws, rounds and rest days; cross-check each team’s total.",
+      "highlights": [
+        "Example: 5 teams in a single round robin play 10 matches; each team plays 4."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_073_cat_lrdi_routes_networks_and_paths",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: routes, networks and paths",
+      "type": "strategy",
+      "content": "Draw nodes and weighted edges. For shortest path, compare candidate path sums; for minimum spanning connection, connect all nodes with minimum total edge weight without cycles. Use only the network information provided.",
+      "highlights": [
+        "Example: Edges AB=2, AC=5, BC=1, BD=4, CD=3. A-B-C-D has cost 6."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_074_cat_lrdi_selection_with_conditions",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: selection with conditions",
+      "type": "strategy",
+      "content": "Use binary variables (selected=1, not selected=0). Translate implications, exclusions, minimum/maximum counts and exact-one conditions. Propagate forced selections and test remaining cases systematically.",
+      "highlights": [
+        "Example: A→B, B→C, and C is excluded forces B and A to be excluded."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_075_cat_lrdi_maximise_minimise",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: maximise/minimise",
+      "type": "strategy",
+      "content": "To maximise or minimise a target, identify the variables that affect it, derive upper/lower bounds from constraints, and test whether the bound is attainable. Check all integer and uniqueness conditions.",
+      "highlights": [
+        "Example: If 4 distinct positive integers sum to 20, the maximum possible largest value is 14 (using 1,2,3,14)."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_076_cat_lrdi_binary_logic_and_truth_tables",
+      "category": "cat_reasoning",
+      "title": "CAT LRDI: binary logic and truth tables",
+      "type": "strategy",
+      "content": "Represent yes/no attributes as 1/0. Use AND (both), OR (at least one), NOT (complement), and XOR (exactly one). Build a small truth table for complicated conditional rules.",
+      "highlights": [
+        "Example: A or B but not both means (A=1,B=0) or (A=0,B=1)."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_reasoning_077_reasoning_exam_time_management",
+      "category": "cat_reasoning",
+      "title": "Reasoning exam time management",
+      "type": "strategy",
+      "content": "Scan the set/question first and estimate its difficulty. In puzzle-heavy sections, prefer sets with clear entry points and fewer unresolved branches. Set a time limit, move on when progress stalls, and return later. Follow the actual exam’s marking rules.",
+      "highlights": [
+        "Example: If a set has 5 questions but requires several unproductive branches, park it and solve a direct inequality or coding question first."
+      ],
+      "source": "Compiled reasoning revision notes; examples are illustrative",
+      "tags": [
+        "reasoning",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    }
+  ]
+}

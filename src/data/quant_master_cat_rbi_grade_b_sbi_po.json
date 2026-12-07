@@ -1,0 +1,1324 @@
+{
+  "categories": [
+    {
+      "id": "cat_quant",
+      "name": "Quant"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_quant_001_number_system_divisibility",
+      "category": "cat_quant",
+      "title": "Number system: divisibility",
+      "type": "rule",
+      "content": "2: even last digit; 3/9: digit sum divisible by 3/9; 4: last two digits; 5: last digit 0 or 5; 6: divisible by 2 and 3; 8: last three digits; 10: last digit 0; 11: alternating digit-sum difference is a multiple of 11; 12: divisible by 3 and 4; 25: last two digits 00,25,50,75.",
+      "highlights": [
+        "Example: 58311 is divisible by 11 because (5+3+1)−(8+1)=0."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_002_hcf_and_lcm",
+      "category": "cat_quant",
+      "title": "HCF and LCM",
+      "type": "formula",
+      "content": "For two positive integers a,b: a×b=HCF(a,b)×LCM(a,b). In prime factorisation, HCF uses minimum exponents and LCM uses maximum exponents.",
+      "highlights": [
+        "Example: 36=2²×3², 60=2²×3×5. HCF=12; LCM=180."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_003_remainders_and_modular_arithmetic",
+      "category": "cat_quant",
+      "title": "Remainders and modular arithmetic",
+      "type": "shortcut",
+      "content": "Write N=dq+r, 0≤r<d. Reduce each term modulo d before adding, multiplying or taking powers. For powers, find the repeating remainder cycle.",
+      "highlights": [
+        "Example: 7^100 mod 5 = 2^100 mod 5. Cycle of 2 is 2,4,3,1; 100 is divisible by 4, so remainder=1."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_004_unit_digit_cycles",
+      "category": "cat_quant",
+      "title": "Unit digit cycles",
+      "type": "shortcut",
+      "content": "Unit-digit cycles: 0,1,5,6 have length 1; 4,9 length 2; 2,3,7,8 length 4. Reduce exponent modulo cycle length; remainder 0 means the final cycle term.",
+      "highlights": [
+        "Example: 3^47 has cycle 3,9,7,1; 47 mod 4=3, so unit digit=7."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_005_trailing_zeroes_in_factorial",
+      "category": "cat_quant",
+      "title": "Trailing zeroes in factorial",
+      "type": "formula",
+      "content": "Trailing zeroes in n! = floor(n/5)+floor(n/25)+floor(n/125)+... until quotient is zero. Count factors of 5 because factors of 2 are more abundant.",
+      "highlights": [
+        "Example: 100! has 20+4=24 trailing zeroes."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_006_highest_power_of_prime_in_factorial",
+      "category": "cat_quant",
+      "title": "Highest power of prime in factorial",
+      "type": "formula",
+      "content": "Exponent of prime p in n! = floor(n/p)+floor(n/p²)+floor(n/p³)+... (Legendre's formula). For a composite divisor, calculate each required prime exponent and take the limiting quotient.",
+      "highlights": [
+        "Example: Exponent of 3 in 50! =16+5+1=22."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_007_number_and_sum_of_divisors",
+      "category": "cat_quant",
+      "title": "Number and sum of divisors",
+      "type": "formula",
+      "content": "If N=p^a q^b r^c, number of positive divisors=(a+1)(b+1)(c+1). Sum of divisors=[(p^(a+1)−1)/(p−1)]×[(q^(b+1)−1)/(q−1)]×... .",
+      "highlights": [
+        "Example: 360=2³×3²×5¹; divisor count=4×3×2=24."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_008_rational_numbers_and_recurring_decimals",
+      "category": "cat_quant",
+      "title": "Rational numbers and recurring decimals",
+      "type": "concept",
+      "content": "A reduced fraction has a terminating decimal iff its denominator has no prime factors other than 2 and 5. Otherwise the decimal repeats. A non-terminating, non-repeating decimal is irrational.",
+      "highlights": [
+        "Example: 7/40 terminates; 7/12 repeats because denominator contains 3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_009_bodmas_and_fraction_operations",
+      "category": "cat_quant",
+      "title": "BODMAS and fraction operations",
+      "type": "rule",
+      "content": "Brackets, orders, division/multiplication left-to-right, addition/subtraction left-to-right. Add/subtract fractions using a common denominator; multiply directly; divide by multiplying by the reciprocal.",
+      "highlights": [
+        "Example: 3/4 ÷ 9/16 =3/4×16/9=4/3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_010_approximation_and_estimation",
+      "category": "cat_quant",
+      "title": "Approximation and estimation",
+      "type": "shortcut",
+      "content": "Round to convenient values, estimate order of magnitude, then refine if options are close. For products, balance rounding errors by rounding one factor up and another down.",
+      "highlights": [
+        "Example: 49.8×20.2≈50×20=1000; exact value is 1005.96."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_011_algebraic_identities",
+      "category": "cat_quant",
+      "title": "Algebraic identities",
+      "type": "formula",
+      "content": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; a²−b²=(a−b)(a+b); a³+b³=(a+b)(a²−ab+b²); a³−b³=(a−b)(a²+ab+b²).",
+      "highlights": [
+        "Example: 103²=(100+3)²=10609."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_012_indices_and_surds",
+      "category": "cat_quant",
+      "title": "Indices and surds",
+      "type": "rule",
+      "content": "a^m a^n=a^(m+n); a^m/a^n=a^(m−n); (a^m)^n=a^(mn); a^0=1 (a≠0); a^(−n)=1/a^n; a^(m/n)=ⁿ√(a^m). Rationalise using conjugates.",
+      "highlights": [
+        "Example: 1/(√5−√2)=(√5+√2)/3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_013_percentage_fraction_conversions",
+      "category": "cat_quant",
+      "title": "Percentage-fraction conversions",
+      "type": "shortcut",
+      "content": "Memorise: 1/2=50%, 1/3=33⅓%, 1/4=25%, 1/5=20%, 1/6=16⅔%, 1/8=12.5%, 1/9=11.11…%, 1/10=10%, 1/12=8⅓%, 1/16=6.25%, 1/20=5%, 1/25=4%.",
+      "highlights": [
+        "Example: 37.5% of 640=(3/8)×640=240."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_014_percentage_increase_and_decrease",
+      "category": "cat_quant",
+      "title": "Percentage increase and decrease",
+      "type": "formula",
+      "content": "After x% increase: new=old×(1+x/100). After x% decrease: new=old×(1−x/100). Percentage change=(change/original)×100.",
+      "highlights": [
+        "Example: ₹800 increased by 15% becomes 800×1.15=₹920."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_015_successive_percentage_changes",
+      "category": "cat_quant",
+      "title": "Successive percentage changes",
+      "type": "formula",
+      "content": "Two successive changes a%,b% have net change a+b+ab/100 percent; use signed values for decreases. Multiplier=(1+a/100)(1+b/100).",
+      "highlights": [
+        "Example: +20% then −10% gives 20−10−2=8% net increase."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_016_reverse_percentage",
+      "category": "cat_quant",
+      "title": "Reverse percentage",
+      "type": "shortcut",
+      "content": "Original before x% increase=final×100/(100+x). Original before x% decrease=final×100/(100−x).",
+      "highlights": [
+        "Example: After 20% discount price is ₹800; original marked price=800×100/80=₹1,000."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_017_price_consumption_expenditure",
+      "category": "cat_quant",
+      "title": "Price-consumption-expenditure",
+      "type": "formula",
+      "content": "For constant expenditure, price×quantity is constant. If price rises x%, required consumption reduction=x/(100+x)×100%. If price falls x%, affordable consumption increase=x/(100−x)×100%.",
+      "highlights": [
+        "Example: Price rises 25%; consumption must fall 25/125×100=20%."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_018_population_growth_and_depreciation",
+      "category": "cat_quant",
+      "title": "Population growth and depreciation",
+      "type": "formula",
+      "content": "After n periods at rate r%, value=P(1+r/100)^n for growth and P(1−r/100)^n for decline. Reverse by dividing by the same multiplier.",
+      "highlights": [
+        "Example: 20,000 growing 10% for 2 years becomes 20,000×1.1²=24,200."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_019_ratio_and_proportion",
+      "category": "cat_quant",
+      "title": "Ratio and proportion",
+      "type": "concept",
+      "content": "If a:b=m:n and total=T, shares are mT/(m+n), nT/(m+n). If difference=D, one unit=D/|m−n|. Proportion a:b=c:d iff ad=bc.",
+      "highlights": [
+        "Example: Divide 840 in ratio 3:4: one unit=120; shares=360 and 480."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_020_combining_ratios",
+      "category": "cat_quant",
+      "title": "Combining ratios",
+      "type": "shortcut",
+      "content": "For A:B=m:n and B:C=p:q, equalise B using LCM(n,p), then combine. Never join ratios until the common term is equal.",
+      "highlights": [
+        "Example: A:B=2:3, B:C=4:5 → A:B=8:12 and B:C=12:15, so 8:12:15."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_021_direct_and_inverse_variation",
+      "category": "cat_quant",
+      "title": "Direct and inverse variation",
+      "type": "concept",
+      "content": "Direct variation: y/x constant, so y₁/y₂=x₁/x₂. Inverse variation: xy constant, so y₁/y₂=x₂/x₁.",
+      "highlights": [
+        "Example: 8 workers take 15 days; 12 equally efficient workers take 8×15/12=10 days."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_022_average_and_replacement",
+      "category": "cat_quant",
+      "title": "Average and replacement",
+      "type": "formula",
+      "content": "Average=sum/count; sum=average×count. Replacing x by y among n values changes average by (y−x)/n. Combined average=(n₁a₁+n₂a₂)/(n₁+n₂).",
+      "highlights": [
+        "Example: Average of 8 is 24; replace 18 with 30. New average=24+12/8=25.5."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_023_weighted_average_and_alligation",
+      "category": "cat_quant",
+      "title": "Weighted average and alligation",
+      "type": "formula",
+      "content": "Weighted average=Σ(weight×value)/Σweights. For cheaper C, dearer D and mean M, dearer:cheaper=(M−C):(D−M). Mean must lie between C and D.",
+      "highlights": [
+        "Example: Mix ₹40/kg and ₹60/kg for ₹48/kg: dearer:cheaper=8:12=2:3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_024_profit_loss_and_discount",
+      "category": "cat_quant",
+      "title": "Profit, loss and discount",
+      "type": "formula",
+      "content": "Profit=SP−CP; loss=CP−SP. Profit% or loss%=amount/CP×100. Discount=MP−SP; discount%=discount/MP×100. Profit/loss base is CP; discount base is MP.",
+      "highlights": [
+        "Example: CP ₹500, SP ₹575 → profit ₹75=15%."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_025_successive_discounts_and_markup",
+      "category": "cat_quant",
+      "title": "Successive discounts and markup",
+      "type": "formula",
+      "content": "Equivalent discounts a%,b%=a+b−ab/100. If markup m% and discount d%, SP=CP(1+m/100)(1−d/100).",
+      "highlights": [
+        "Example: CP ₹1,000, markup 30%, discount 10% → SP ₹1,170, profit 17%."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_026_false_weights",
+      "category": "cat_quant",
+      "title": "False weights",
+      "type": "concept",
+      "content": "If seller gives w grams but charges for 1,000 g, gain factor=1000/w. Gain%=(1000/w−1)×100 when price charged equals cost of 1 kg.",
+      "highlights": [
+        "Example: Gives 900 g for price of 1 kg: gain=(1000/900−1)×100=11.11…%."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_027_simple_interest",
+      "category": "cat_quant",
+      "title": "Simple interest",
+      "type": "formula",
+      "content": "SI=P×R×T/100; Amount=P+SI. P=principal, R=annual rate percent, T=time in years. Convert months to years.",
+      "highlights": [
+        "Example: ₹5,000 at 8% for 3 years: SI=₹1,200; amount=₹6,200."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_028_compound_interest",
+      "category": "cat_quant",
+      "title": "Compound interest",
+      "type": "formula",
+      "content": "Annual compounding: A=P(1+R/100)^T, CI=A−P. Half-yearly: periodic rate=R/2 and periods=2T; quarterly: R/4 and 4T.",
+      "highlights": [
+        "Example: ₹10,000 at 10% for 2 years: amount=10,000×1.1²=₹12,100; CI=₹2,100."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_029_ci_minus_si",
+      "category": "cat_quant",
+      "title": "CI minus SI",
+      "type": "shortcut",
+      "content": "For 2 years with annual compounding, CI−SI=P(R/100)². For 3 years, difference=P[3(R/100)²+(R/100)³].",
+      "highlights": [
+        "Example: ₹10,000 at 10% for 2 years: difference=₹100."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_030_partnership",
+      "category": "cat_quant",
+      "title": "Partnership",
+      "type": "formula",
+      "content": "Profit share is proportional to capital×time. If capital changes, split the duration and add capital×time for each period.",
+      "highlights": [
+        "Example: A invests ₹10,000 for 12 months; B ₹15,000 for 8 months. Both capital-time products=120,000, so profit split 1:1."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_031_mixture_replacement",
+      "category": "cat_quant",
+      "title": "Mixture replacement",
+      "type": "formula",
+      "content": "When x units are removed from a well-mixed vessel of V and replaced, original liquid remaining after n repetitions=V(1−x/V)^n.",
+      "highlights": [
+        "Example: Remove and replace 10 L from 50 L three times: original liquid left=50×(4/5)^3=25.6 L."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_032_time_and_work",
+      "category": "cat_quant",
+      "title": "Time and work",
+      "type": "formula",
+      "content": "If A finishes in x days, rate=1/x job per day. Combined rates add: 1/T=1/x+1/y. For efficiency ratio m:n, time ratio is n:m for same work.",
+      "highlights": [
+        "Example: A takes 12 days, B 18; combined rate=5/36, time=36/5=7.2 days."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_033_work_and_wages",
+      "category": "cat_quant",
+      "title": "Work and wages",
+      "type": "concept",
+      "content": "Work contribution=efficiency×time. Divide wages in proportion to actual work contributed, not merely days worked.",
+      "highlights": [
+        "Example: Efficiencies A:B=3:2; they work 4 and 5 days. Work ratio=12:10=6:5, so wages=6:5."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_034_pipes_and_cisterns",
+      "category": "cat_quant",
+      "title": "Pipes and cisterns",
+      "type": "formula",
+      "content": "Filling rates are positive; emptying rates negative. Net rate=sum(fill rates)−sum(empty rates); time=1/net rate if net rate>0.",
+      "highlights": [
+        "Example: A fills in 6 h, B empties in 9 h. Net rate=1/18 tank per hour; fill time=18 h."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_035_speed_distance_and_unit_conversion",
+      "category": "cat_quant",
+      "title": "Speed, distance and unit conversion",
+      "type": "formula",
+      "content": "Distance=speed×time. km/h to m/s: ×5/18; m/s to km/h: ×18/5. Average speed=total distance/total time.",
+      "highlights": [
+        "Example: 72 km/h=20 m/s."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_036_average_speed_equal_distances_and_equal_times",
+      "category": "cat_quant",
+      "title": "Average speed: equal distances and equal times",
+      "type": "formula",
+      "content": "For equal distances at speeds u,v: average speed=2uv/(u+v). For equal times: average speed=(u+v)/2.",
+      "highlights": [
+        "Example: Equal distances at 40 and 60 km/h → average=48 km/h, not 50."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_037_relative_speed",
+      "category": "cat_quant",
+      "title": "Relative speed",
+      "type": "concept",
+      "content": "Same direction: |u−v|. Opposite directions: u+v. Meeting/overtaking time=initial separation/relative speed.",
+      "highlights": [
+        "Example: Two objects 240 km apart approach at 50 and 70 km/h; meet in 240/120=2 h."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_038_trains",
+      "category": "cat_quant",
+      "title": "Trains",
+      "type": "formula",
+      "content": "Crossing a pole: time=train length/relative speed. Crossing platform: time=(train+platform lengths)/relative speed. Convert km/h to m/s for metres and seconds.",
+      "highlights": [
+        "Example: 180 m train at 54 km/h crosses a pole in 180/15=12 s."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_039_boats_and_streams",
+      "category": "cat_quant",
+      "title": "Boats and streams",
+      "type": "formula",
+      "content": "Downstream=u+v; upstream=u−v. Still-water speed u=(D+U)/2; stream speed v=(D−U)/2.",
+      "highlights": [
+        "Example: Downstream 15, upstream 9 km/h → boat 12 km/h, stream 3 km/h."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_040_races_and_circular_tracks",
+      "category": "cat_quant",
+      "title": "Races and circular tracks",
+      "type": "formula",
+      "content": "If A beats B by x metres in an L-metre race, speed ratio A:B=L:(L−x). On a circular track circumference C: same direction first catch-up=C/|u−v|; opposite direction first meeting=C/(u+v).",
+      "highlights": [
+        "Example: A beats B by 20 m in 100 m race → speed ratio 100:80=5:4."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_041_ages",
+      "category": "cat_quant",
+      "title": "Ages",
+      "type": "concept",
+      "content": "Age difference remains constant. If present age ratio is a:b and difference D, one unit=D/|a−b|. Add years for future ages and subtract for past ages.",
+      "highlights": [
+        "Example: Ratio 5:3, difference 12 → ages 30 and 18."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_042_linear_equations",
+      "category": "cat_quant",
+      "title": "Linear equations",
+      "type": "method",
+      "content": "For two linear equations, use elimination or substitution. A unique solution exists when determinant ae−bd≠0 for ax+by=c and dx+ey=f.",
+      "highlights": [
+        "Example: x+y=11, x−y=3 → x=7,y=4."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "method",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_043_quadratic_equations_and_vieta",
+      "category": "cat_quant",
+      "title": "Quadratic equations and Vieta",
+      "type": "formula",
+      "content": "For ax²+bx+c=0, roots=[−b±√(b²−4ac)]/(2a); sum=−b/a; product=c/a. Discriminant positive: two distinct real roots; zero: equal real roots; negative: no real roots.",
+      "highlights": [
+        "Example: x²−5x+6=0 gives roots 2,3; sum 5, product 6."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_044_root_transformations",
+      "category": "cat_quant",
+      "title": "Root transformations",
+      "type": "shortcut",
+      "content": "If roots α,β: α²+β²=(α+β)²−2αβ; 1/α+1/β=(α+β)/(αβ); α³+β³=(α+β)³−3αβ(α+β).",
+      "highlights": [
+        "Example: For x²−7x+10=0, α+β=7, αβ=10; α²+β²=29."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_045_inequalities_and_sign_reversal",
+      "category": "cat_quant",
+      "title": "Inequalities and sign reversal",
+      "type": "rule",
+      "content": "Adding/subtracting same quantity preserves direction. Multiplying/dividing by a negative reverses direction. For quadratic with positive leading coefficient and roots r₁<r₂, expression is negative between roots and positive outside.",
+      "highlights": [
+        "Example: (x−2)(x−5)≤0 gives 2≤x≤5."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_046_absolute_value",
+      "category": "cat_quant",
+      "title": "Absolute value",
+      "type": "concept",
+      "content": "|x| is distance from zero. |x−a| is distance from a. For k>0, |x|<k means −k<x<k; |x|>k means x<−k or x>k. Solve |f|=k as f=k or f=−k.",
+      "highlights": [
+        "Example: |2x−3|=5 gives x=4 or x=−1."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_047_ap_and_gp",
+      "category": "cat_quant",
+      "title": "AP and GP",
+      "type": "formula",
+      "content": "AP: nth term a+(n−1)d; sum=n/2[2a+(n−1)d]. GP: nth term ar^(n−1); finite sum=a(r^n−1)/(r−1), r≠1; infinite sum=a/(1−r) if |r|<1.",
+      "highlights": [
+        "Example: AP 3,7,11,... 10th term=39 and sum=210."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_048_common_series_sums",
+      "category": "cat_quant",
+      "title": "Common series sums",
+      "type": "formula",
+      "content": "Σk=n(n+1)/2; Σk²=n(n+1)(2n+1)/6; Σk³=[n(n+1)/2]²; first n odd numbers sum=n²; first n even numbers sum=n(n+1).",
+      "highlights": [
+        "Example: 1+3+...+19 has 10 odd terms; sum=100."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_049_logarithms",
+      "category": "cat_quant",
+      "title": "Logarithms",
+      "type": "rule",
+      "content": "log_a(xy)=log_a x+log_a y; log_a(x/y)=log_a x−log_a y; log_a(x^k)=klog_a x; log_a b=ln b/ln a. Require a>0,a≠1 and arguments positive.",
+      "highlights": [
+        "Example: log₂32=5."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "rule",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_050_functions_and_domain",
+      "category": "cat_quant",
+      "title": "Functions and domain",
+      "type": "concept",
+      "content": "Denominator cannot be zero; even-root radicand must be non-negative; logarithm argument must be positive. For composite functions, inner output must lie in outer domain.",
+      "highlights": [
+        "Example: f(x)=√(x−2)/(x−5) requires x≥2 and x≠5."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_051_set_theory_and_venn_diagrams",
+      "category": "cat_quant",
+      "title": "Set theory and Venn diagrams",
+      "type": "formula",
+      "content": "n(A∪B)=n(A)+n(B)−n(A∩B). For three sets: add singles, subtract pairwise intersections, add triple intersection. Complement n(A')=n(U)−n(A).",
+      "highlights": [
+        "Example: 40 like tea, 30 coffee, 10 both → at least one=60."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_052_permutation_and_combination",
+      "category": "cat_quant",
+      "title": "Permutation and combination",
+      "type": "formula",
+      "content": "nPr=n!/(n−r)! for ordered selections. nCr=n!/[r!(n−r)!] for unordered selections. nCr=nC(n−r). Repeated arrangements=n!/(p!q!...).",
+      "highlights": [
+        "Example: Choose 3 from 8=56; arrange 3 from 8=336."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_053_circular_permutations",
+      "category": "cat_quant",
+      "title": "Circular permutations",
+      "type": "formula",
+      "content": "Arrangements of n distinct objects around a circle=(n−1)!. For a necklace where clockwise and anticlockwise are identical, divide by 2 for n>2.",
+      "highlights": [
+        "Example: 6 people around a round table=5!=120."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_054_probability_basics",
+      "category": "cat_quant",
+      "title": "Probability basics",
+      "type": "formula",
+      "content": "P(A)=favourable/total equally likely outcomes; P(A')=1−P(A); P(A∪B)=P(A)+P(B)−P(A∩B). For independent events P(A∩B)=P(A)P(B).",
+      "highlights": [
+        "Example: At least one head in two fair tosses=1−1/4=3/4."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_055_conditional_probability_and_bayes",
+      "category": "cat_quant",
+      "title": "Conditional probability and Bayes",
+      "type": "formula",
+      "content": "P(A|B)=P(A∩B)/P(B). Bayes: P(Aᵢ|B)=P(B|Aᵢ)P(Aᵢ)/ΣP(B|Aⱼ)P(Aⱼ), for mutually exclusive exhaustive causes.",
+      "highlights": [
+        "Example: If P(A∩B)=0.2 and P(B)=0.5, P(A|B)=0.4."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_056_triangle_geometry",
+      "category": "cat_quant",
+      "title": "Triangle geometry",
+      "type": "formula",
+      "content": "Triangle angle sum=180°. Area=½×base×height. Heron's formula=√[s(s−a)(s−b)(s−c)], s=(a+b+c)/2. Right triangle: a²+b²=c².",
+      "highlights": [
+        "Example: 3-4-5 triangle area=6."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_057_special_triangles",
+      "category": "cat_quant",
+      "title": "Special triangles",
+      "type": "concept",
+      "content": "45°-45°-90° sides=1:1:√2. 30°-60°-90° sides opposite 30°,60°,90°=1:√3:2.",
+      "highlights": [
+        "Example: Hypotenuse 10 in a 30°-60°-90° triangle gives legs 5 and 5√3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "concept",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_058_quadrilaterals_and_polygons",
+      "category": "cat_quant",
+      "title": "Quadrilaterals and polygons",
+      "type": "formula",
+      "content": "Rectangle area=lb, diagonal=√(l²+b²); square area=a², diagonal=a√2; parallelogram area=base×height; rhombus area=½d₁d₂; trapezium area=½(sum parallel sides)×height. Polygon interior angle sum=(n−2)180°; regular exterior angle=360°/n.",
+      "highlights": [
+        "Example: Regular hexagon interior angle=120°, exterior=60°."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_059_circle_geometry",
+      "category": "cat_quant",
+      "title": "Circle geometry",
+      "type": "formula",
+      "content": "Circumference=2πr; area=πr²; arc length=(θ/360)2πr; sector area=(θ/360)πr²; chord=2r sin(θ/2). Cyclic quadrilateral opposite angles sum to 180°.",
+      "highlights": [
+        "Example: 90° sector with radius 14 has area=49π."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_060_mensuration_3d",
+      "category": "cat_quant",
+      "title": "Mensuration 3D",
+      "type": "formula",
+      "content": "Cube V=a³,TSA=6a². Cuboid V=lbh,TSA=2(lb+bh+hl). Cylinder V=πr²h, CSA=2πrh. Cone V=⅓πr²h, CSA=πrl, l=√(r²+h²). Sphere V=4/3πr³, area=4πr².",
+      "highlights": [
+        "Example: Cylinder r=3,h=7 has volume=63π."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_061_coordinate_geometry",
+      "category": "cat_quant",
+      "title": "Coordinate geometry",
+      "type": "formula",
+      "content": "Distance=√[(x₂−x₁)²+(y₂−y₁)²]; midpoint=((x₁+x₂)/2,(y₁+y₂)/2); slope=(y₂−y₁)/(x₂−x₁). Line y=mx+c; point-slope y−y₁=m(x−x₁).",
+      "highlights": [
+        "Example: Distance between (1,2) and (4,6)=5."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_062_trigonometry_standard_values",
+      "category": "cat_quant",
+      "title": "Trigonometry standard values",
+      "type": "formula",
+      "content": "sin 0,30,45,60,90° = 0,1/2,1/√2,√3/2,1. Cosine values reverse the list. tanθ=sinθ/cosθ; sin²θ+cos²θ=1; 1+tan²θ=sec²θ.",
+      "highlights": [
+        "Example: sin²30°+cos²30°=1/4+3/4=1."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "formula",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_063_data_interpretation_approach",
+      "category": "cat_quant",
+      "title": "Data interpretation approach",
+      "type": "strategy",
+      "content": "Read title, units, legend and period first. Translate each question into total, difference, ratio, percentage or average. Estimate before exact calculation; use exact arithmetic when options are close.",
+      "highlights": [
+        "Example: Sales rise from 120 to 150: percentage increase=30/120×100=25%."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_064_data_sufficiency_method",
+      "category": "cat_quant",
+      "title": "Data sufficiency method",
+      "type": "strategy",
+      "content": "Test statement I alone, II alone, then both together. Ask whether the requested value is uniquely determined, not merely whether an equation can be formed. Check negative, positive, integer and zero cases where relevant.",
+      "highlights": [
+        "Example: x²=4 alone gives ±2, insufficient; adding x>0 makes x=2, sufficient."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_065_number_series_method",
+      "category": "cat_quant",
+      "title": "Number series method",
+      "type": "strategy",
+      "content": "Check first differences, second differences, ratios, alternating positions, squares/cubes, primes, factorials and mixed operations. A proposed pattern must fit every term.",
+      "highlights": [
+        "Example: 2,5,10,17,26 has differences 3,5,7,9; next difference 11, next term 37."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_066_quadratic_comparison_for_banking_exams",
+      "category": "cat_quant",
+      "title": "Quadratic comparison for banking exams",
+      "type": "strategy",
+      "content": "Solve both quadratics and compare all possible roots. If every x-root exceeds every y-root, x>y; if every x-root is smaller, x<y; otherwise relationship may not be determined.",
+      "highlights": [
+        "Example: x roots 5,7 and y roots 1,2 imply x>y for all root pairs."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_067_cat_quant_am_gm_extrema",
+      "category": "cat_quant",
+      "title": "CAT quant: AM-GM extrema",
+      "type": "theorem",
+      "content": "For non-negative a,b, (a+b)/2≥√ab, equality iff a=b. Thus a+b≥2√ab. Use constraints to find minima/maxima, checking positivity and equality conditions.",
+      "highlights": [
+        "Example: For x>0, x+9/x≥2√9=6, attained at x=3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "theorem",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_068_cat_quant_completing_the_square",
+      "category": "cat_quant",
+      "title": "CAT quant: completing the square",
+      "type": "shortcut",
+      "content": "ax²+bx+c=a(x+b/(2a))²+c−b²/(4a). For a>0 the vertex is a minimum; for a<0 it is a maximum.",
+      "highlights": [
+        "Example: x²−6x+13=(x−3)²+4, minimum=4 at x=3."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_069_cat_quant_remainder_and_factor_theorem",
+      "category": "cat_quant",
+      "title": "CAT quant: remainder and factor theorem",
+      "type": "theorem",
+      "content": "Remainder when polynomial f(x) is divided by (x−a) is f(a). (x−a) is a factor iff f(a)=0. For divisor ax−b, evaluate at x=b/a.",
+      "highlights": [
+        "Example: Remainder of x³−2x+5 divided by x−2 is f(2)=9."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "theorem",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_070_cat_quant_similarity_and_circle_theorems",
+      "category": "cat_quant",
+      "title": "CAT quant: similarity and circle theorems",
+      "type": "theorem",
+      "content": "Similar triangles have proportional corresponding sides; perimeter ratio equals side ratio and area ratio is its square. In cyclic quadrilaterals opposite angles sum to 180°; angles subtended by the same chord are equal.",
+      "highlights": [
+        "Example: Side ratio 2:3 gives area ratio 4:9."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "theorem",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_071_banking_quant_approximation_workflow",
+      "category": "cat_quant",
+      "title": "Banking quant: approximation workflow",
+      "type": "strategy",
+      "content": "Round to nearby convenient values and choose the nearest option. Preserve enough precision to distinguish close choices; refine estimates when needed.",
+      "highlights": [
+        "Example: 398.7÷19.9≈400÷20=20."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_072_banking_quant_simplification_speed",
+      "category": "cat_quant",
+      "title": "Banking quant: simplification speed",
+      "type": "shortcut",
+      "content": "Cancel common factors before multiplying; convert mixed numbers to improper fractions; keep exact fractions until the final step; divide by a fraction by multiplying by its reciprocal.",
+      "highlights": [
+        "Example: (3/5×25/9)÷(5/6)=2."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "shortcut",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    },
+    {
+      "id": "card_quant_073_exam_time_management",
+      "category": "cat_quant",
+      "title": "Exam time management",
+      "type": "strategy",
+      "content": "Use a two-pass approach: solve clear, shorter questions first; mark lengthy or uncertain ones for a second pass. Set a time cap based on the actual section time and marking scheme. Accuracy is more valuable than blind attempts.",
+      "highlights": [
+        "Example: In a 40-minute, 20-question section, average budget is 2 minutes per question; defer a lengthy 4-minute problem if easier questions remain."
+      ],
+      "source": "Compiled study notes; examples are illustrative",
+      "tags": [
+        "quant",
+        "strategy",
+        "cat",
+        "rbi-grade-b",
+        "sbi-po"
+      ]
+    }
+  ]
+}
