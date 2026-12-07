@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import {
-  ArrowDown, ArrowRight, ArrowUp, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight,
+  ArrowDown, ArrowRight, ArrowUp, Bookmark, Check, ChevronDown, ChevronRight,
   CircleHelp, Copy, Download, FileDown, FileUp, Filter, Layers3, LayoutGrid, ListChecks, Moon,
-  MoreHorizontal, Pencil, Plus, Search, Shuffle, SlidersHorizontal, Sun, Trash2, X, Zap,
+  MoreHorizontal, Pause, Pencil, Play, Plus, RotateCcw, Search, Settings2, Shuffle, SkipForward,
+  Sun, Trash2, X, Zap,
 } from 'lucide-react';
 import type { AppData, CardType, Category, Difficulty, RevisionCard, RevisionDocument, RevisionStatus } from './types';
 import { defaultDocument, emptyStatus, makeAppData, mergeBundledLibrary, validateImport } from './data/loadData';
@@ -11,7 +12,9 @@ import { loadLibrary, saveLibrary } from './data/storage';
 const STORAGE_KEY = 'reels-revision-v1';
 type View = 'home' | 'categories' | 'common' | 'bookmarks' | 'manage';
 type FeedMode = 'all' | 'random' | 'unrevised' | 'difficult' | 'bookmarked' | 'recent' | 'due';
+type MotionMode = 'full' | 'low' | 'off';
 type Modal = { kind: 'card'; card?: RevisionCard; categoryId?: string } | { kind: 'category'; category?: Category } | { kind: 'delete-category'; category: Category } | { kind: 'import'; document: RevisionDocument & { progress?: Record<string, RevisionStatus> } } | null;
+const MOTION_STORAGE_KEY = 'reels-revision-motion-v1';
 
 const navigation: { id: View; label: string; icon: typeof Layers3 }[] = [
   { id: 'home', label: 'Home', icon: Layers3 },
@@ -26,6 +29,11 @@ const cardTypes: { value: CardType; label: string }[] = [
   { value: 'formula', label: 'Formula' }, { value: 'definition', label: 'Definition' }, { value: 'list', label: 'List' }, { value: 'note', label: 'Note' },
   { value: 'rule', label: 'Rule' }, { value: 'shortcut', label: 'Shortcut' }, { value: 'example', label: 'Example' }, { value: 'comparison', label: 'Comparison' },
   { value: 'exception', label: 'Exception' }, { value: 'process', label: 'Process' }, { value: 'theorem', label: 'Theorem' }, { value: 'trick', label: 'Trick' }, { value: 'table', label: 'Table' },
+  { value: 'strategy', label: 'Strategy' }, { value: 'grammar', label: 'Grammar' }, { value: 'vocabulary', label: 'Vocabulary' },
+  { value: 'reading comprehension', label: 'Reading comprehension' }, { value: 'critical reasoning', label: 'Critical reasoning' },
+  { value: 'para jumble', label: 'Para jumble' }, { value: 'fillers', label: 'Fillers' }, { value: 'para completion', label: 'Para completion' },
+  { value: 'error spotting', label: 'Error spotting' }, { value: 'cloze', label: 'Cloze' }, { value: 'sentence improvement', label: 'Sentence improvement' },
+  { value: 'method', label: 'Method' }, { value: 'connectors', label: 'Connectors' }, { value: 'word usage', label: 'Word usage' },
 ];
 
 function uid(prefix: string) {
@@ -47,6 +55,18 @@ function categoryCardCount(cards: RevisionCard[], categories: Category[], catego
   return cards.filter((card) => ids.has(card.category)).length;
 }
 
+function initialMotionMode(): MotionMode {
+  try {
+    const saved = localStorage.getItem(MOTION_STORAGE_KEY);
+    if (saved === 'full' || saved === 'low' || saved === 'off') return saved;
+  } catch { /* Use the device preference when storage is unavailable. */ }
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'low' : 'full';
+}
+
+function splitContent(content: string) {
+  return content.match(/[^.!?\n]+[.!?]+(?:\s+|$)|[^\n.!?]+|\n+/g) ?? [content];
+}
+
 function saveFile(data: unknown, name: string) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
   const link = document.createElement('a');
@@ -61,12 +81,13 @@ function IconButton({ label, onClick, children, className = '' }: { label: strin
 }
 
 function Feed({
-  cards, categories, data, onStatus, onEdit, onDelete, onClearFilters,
+  cards, categories, data, motion, paused, replayKey, skipKey, onStatus, onEdit, onDelete, onClearFilters, onOpenSettings,
 }: {
   cards: RevisionCard[]; categories: Category[]; data: AppData;
+  motion: MotionMode; paused: boolean; replayKey: number; skipKey: number;
   onStatus: (id: string, update: Partial<RevisionStatus>) => void;
   onEdit: (card: RevisionCard) => void; onDelete: (card: RevisionCard) => void;
-  onClearFilters: () => void;
+  onClearFilters: () => void; onOpenSettings: () => void;
 }) {
   const viewport = useRef<HTMLDivElement>(null);
   const [range, setRange] = useState<[number, number]>([0, Math.min(5, cards.length)]);
@@ -74,8 +95,38 @@ function Feed({
   const [viewportHeight, setViewportHeight] = useState(520);
   const [answerOpen, setAnswerOpen] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
+  const [reveal, setReveal] = useState({ titleChars: 0, bodyChunks: 0, highlightCount: 0, showExplanation: false, complete: false });
   const frame = useRef(0);
   const idsKey = cards.map((card) => card.id).join('\u0000');
+  const activeCard = cards[position];
+  const activeChunks = useMemo(() => activeCard ? splitContent(activeCard.content) : [], [activeCard?.id, activeCard?.content]);
+
+  useEffect(() => {
+    setAnswerOpen(false);
+    setReveal(motion === 'full'
+      ? { titleChars: 0, bodyChunks: 0, highlightCount: 0, showExplanation: false, complete: false }
+      : { titleChars: activeCard?.title?.length ?? 0, bodyChunks: activeChunks.length, highlightCount: activeCard?.highlights?.length ?? 0, showExplanation: true, complete: true });
+  }, [activeCard?.id, activeCard?.content, activeCard?.title, activeCard?.highlights?.length, replayKey, motion]);
+
+  useEffect(() => {
+    if (!skipKey || !activeCard) return;
+    setReveal({ titleChars: activeCard.title?.length ?? 0, bodyChunks: activeChunks.length, highlightCount: activeCard.highlights?.length ?? 0, showExplanation: true, complete: true });
+  }, [skipKey]);
+
+  useEffect(() => {
+    if (!activeCard || motion !== 'full' || paused || reveal.complete) return;
+    const titleLength = activeCard.title?.length ?? 0;
+    const highlightLength = activeCard.highlights?.length ?? 0;
+    const delay = reveal.titleChars < titleLength ? 24 : reveal.bodyChunks < activeChunks.length ? 65 : reveal.highlightCount < highlightLength ? 105 : 180;
+    const timer = window.setTimeout(() => setReveal((current) => {
+      if (current.titleChars < titleLength) return { ...current, titleChars: current.titleChars + 1 };
+      if (current.bodyChunks < activeChunks.length) return { ...current, bodyChunks: current.bodyChunks + 1 };
+      if (current.highlightCount < highlightLength) return { ...current, highlightCount: current.highlightCount + 1 };
+      if (activeCard.explanation && !current.showExplanation) return { ...current, showExplanation: true };
+      return { ...current, complete: true };
+    }), delay);
+    return () => window.clearTimeout(timer);
+  }, [activeCard?.id, activeCard?.title, activeCard?.explanation, activeCard?.highlights?.length, activeChunks.length, motion, paused, reveal]);
 
   useEffect(() => {
     const element = viewport.current;
@@ -122,7 +173,7 @@ function Feed({
     return () => window.removeEventListener('keydown', onKey);
   }, [position, cards.length]);
 
-  if (!cards.length) return <div className="empty-feed"><div className="empty-mark"><Layers3 size={22} /></div><h2>{data.cards.length ? 'No cards match this mix' : 'No cards in this library yet'}</h2><p>{data.cards.length ? 'Try another revision mode, search, or category selection.' : 'Add a card or import a JSON collection to get started.'}</p>{data.cards.length > 0 && <button className="primary-button" onClick={onClearFilters}>Show all cards</button>}</div>;
+  if (!cards.length) return <div className="empty-feed"><div className="empty-mark"><Layers3 size={22} /></div><h2>{data.cards.length ? 'No cards match this mix' : 'No cards in this library yet'}</h2><p>{data.cards.length ? 'Try another revision mode, search, or category selection.' : 'Add a card or import a JSON collection to get started.'}</p>{data.cards.length > 0 && <button className="primary-button" onClick={onClearFilters}>Show all cards</button>}<button className="empty-settings" onClick={onOpenSettings}><Settings2 size={15} />Open settings</button></div>;
 
   const height = viewportHeight;
   return <div className="feed-shell">
@@ -132,27 +183,31 @@ function Feed({
         {cards.slice(range[0], range[1]).map((card, localIndex) => {
           const index = range[0] + localIndex;
           const status = statusFor(data, card.id);
-          return <article key={card.id} className="feed-slide" style={{ height }}>
-            <div className={`knowledge-card card-tone-${(index % 4) + 1}`}>
-              <div className="card-top"><span className="type-mark"><span className="type-dot" />{card.type ? cardTypes.find((item) => item.value === card.type)?.label : 'Knowledge card'}</span><div className="card-actions-top"><IconButton label={status.bookmarked ? 'Remove bookmark' : 'Bookmark'} onClick={() => onStatus(card.id, { bookmarked: !status.bookmarked })}><Bookmark size={18} fill={status.bookmarked ? 'currentColor' : 'none'} /></IconButton><div className="menu-wrap"><IconButton label="Card options" onClick={() => setShowMenu(!showMenu)}><MoreHorizontal size={19} /></IconButton>{showMenu && <div className="card-menu"><button onClick={() => { onEdit(card); setShowMenu(false); }}>Edit card</button><button className="danger-text" onClick={() => { onDelete(card); setShowMenu(false); }}>Delete card</button></div>}</div></div></div>
+          const isActive = index === position;
+          const staged = isActive && motion === 'full';
+          const visibleTitle = staged ? card.title?.slice(0, reveal.titleChars) : card.title;
+          const visibleContent = staged ? activeChunks.slice(0, reveal.bodyChunks).join('') : card.content;
+          const visibleHighlights = staged ? (card.highlights ?? []).slice(0, reveal.highlightCount) : card.highlights;
+          const showExplanation = !staged || reveal.showExplanation;
+          return <article key={card.id} className={`feed-slide ${isActive ? 'is-active' : ''}`} style={{ height }}>
+            <div className={`knowledge-card card-tone-${(index % 4) + 1} ${card.type === 'formula' ? 'card-formula' : ''} ${card.type === 'example' ? 'card-example' : ''}`}>
+              <div className="card-top"><span className="type-mark"><span className="type-dot" />{categoryLabel(categories, card.category)}</span><div className="card-actions-top"><IconButton label={status.bookmarked ? 'Remove bookmark' : 'Bookmark'} onClick={() => onStatus(card.id, { bookmarked: !status.bookmarked })}><Bookmark size={18} fill={status.bookmarked ? 'currentColor' : 'none'} /></IconButton><IconButton label="Open settings" onClick={onOpenSettings}><Settings2 size={17} /></IconButton><div className="menu-wrap"><IconButton label="Card options" onClick={() => setShowMenu(!showMenu)}><MoreHorizontal size={19} /></IconButton>{showMenu && <div className="card-menu"><button onClick={() => { onEdit(card); setShowMenu(false); }}>Edit card</button><button className="danger-text" onClick={() => { onDelete(card); setShowMenu(false); }}>Delete card</button></div>}</div></div></div>
               <div className="card-reading"><div className="card-copy">
-                <div className="card-category">{categoryLabel(categories, card.category)}</div>
-                {card.title && <h2>{card.title}</h2>}
-                {card.question && <div className="question-line"><CircleHelp size={16} />{card.question}</div>}
-                <p className={`card-content ${card.type === 'table' || card.type === 'list' ? 'preserve-lines' : ''}`}>{card.content}</p>
-                {card.highlights?.length ? <ul className="highlight-list">{card.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul> : null}
+                {visibleTitle && <h2 className={staged ? 'typewriter-title' : ''}>{visibleTitle}</h2>}
+                {card.question && (!staged || reveal.titleChars >= (card.title?.length ?? 0)) && <div className="question-line"><CircleHelp size={16} />{card.question}</div>}
+                <p className={`card-content ${card.type === 'table' || card.type === 'list' ? 'preserve-lines' : ''} ${staged && card.type === 'formula' ? 'formula-reveal' : ''} ${staged && card.type === 'example' ? 'example-reveal' : ''}`}>{visibleContent}{staged && !reveal.complete && <span className="typing-caret" aria-hidden="true" />}</p>
+                {visibleHighlights?.length ? <ul className={`highlight-list ${staged ? 'staged-highlights' : ''}`}>{visibleHighlights.map((highlight, highlightIndex) => <li key={highlight} style={staged ? { animationDelay: `${highlightIndex * 105}ms` } : undefined}>{highlight}</li>)}</ul> : null}
                 {card.answer && <div className={`answer-box ${answerOpen ? 'is-open' : ''}`}><button onClick={() => setAnswerOpen(!answerOpen)}>{answerOpen ? 'Hide answer' : 'Reveal answer'}<ChevronDown size={15} /></button>{answerOpen && <p>{card.answer}</p>}</div>}
-                {card.explanation && <div className="explanation"><span>In context</span><p>{card.explanation}</p></div>}
+                {card.explanation && showExplanation && <div className="explanation explanation-reveal"><span>In context</span><p>{card.explanation}</p></div>}
               </div></div>
-              <div className="card-bottom"><div className="tag-list">{(card.tags ?? []).slice(0, 3).map((tag) => <span key={tag}>#{tag}</span>)}</div><div className="card-bottom-meta">{card.source && <span>{card.source}</span>}{status.difficult && <span className="difficulty-badge">Needs another look</span>}</div></div>
+              <div className="card-bottom"><div className="tag-list">{(card.tags ?? []).slice(0, 3).map((tag) => <span key={tag}>#{tag}</span>)}</div><div className="card-bottom-meta">{card.source && <span>{card.source}</span>}{status.difficult && <span className="difficulty-badge">Needs another look</span>}</div><div className="slide-actions"><button className={`quick-action ${status.revised ? 'is-done' : ''}`} onClick={() => onStatus(card.id, { revised: !status.revised, ...(status.revised ? {} : { revisionCount: status.revisionCount + 1, lastRevised: new Date().toISOString(), nextReviewAt: nextReviewDate(status.revisionCount) }) })}><Check size={16} />{status.revised ? 'Revised' : 'Mark revised'}</button><button className={`quick-action ${status.difficult ? 'is-difficult' : ''}`} onClick={() => onStatus(card.id, { difficult: !status.difficult, revised: status.difficult ? status.revised : false, ...(status.difficult ? {} : { nextReviewAt: nextReviewDate(status.revisionCount, true) }) })}><Zap size={16} />{status.difficult ? 'Difficult' : 'Mark difficult'}</button></div></div>
               <div className="card-orbit" aria-hidden="true" />
             </div>
-            <div className="slide-actions"><button className={`quick-action ${status.revised ? 'is-done' : ''}`} onClick={() => onStatus(card.id, { revised: !status.revised, ...(status.revised ? {} : { revisionCount: status.revisionCount + 1, lastRevised: new Date().toISOString(), nextReviewAt: nextReviewDate(status.revisionCount) }) })}><Check size={16} />{status.revised ? 'Revised' : 'Mark revised'}</button><button className={`quick-action ${status.difficult ? 'is-difficult' : ''}`} onClick={() => onStatus(card.id, { difficult: !status.difficult, revised: status.difficult ? status.revised : false, ...(status.difficult ? {} : { nextReviewAt: nextReviewDate(status.revisionCount, true) }) })}><Zap size={16} />{status.difficult ? 'Difficult' : 'Mark difficult'}</button></div>
           </article>;
         })}
       </div>
     </div>
-    <div className="feed-controls"><button className="round-nav" aria-label="Previous card" onClick={() => goTo(position - 1)} disabled={position === 0}><ChevronLeft size={18} /></button><span>{position === cards.length - 1 ? 'End of this mix' : 'Keep going at your pace'}</span><button className="round-nav next" aria-label="Next card" onClick={() => goTo(position + 1)} disabled={position === cards.length - 1}><ChevronRight size={18} /></button></div>
+    <div className="feed-controls"><button className="round-nav" aria-label="Previous card" onClick={() => goTo(position - 1)} disabled={position === 0}><ArrowUp size={18} /></button><span>{position === cards.length - 1 ? 'End of this mix' : 'Swipe or use ↑ ↓ to move'}</span><button className="round-nav next" aria-label="Next card" onClick={() => goTo(position + 1)} disabled={position === cards.length - 1}><ArrowDown size={18} /></button></div>
   </div>;
 }
 
@@ -165,6 +220,10 @@ function nextReviewDate(count: number, sooner = false) {
 
 function App() {
   const [data, setData] = useState<AppData>(() => makeAppData(defaultDocument));
+  const [motion, setMotion] = useState<MotionMode>(initialMotionMode);
+  const [animationPaused, setAnimationPaused] = useState(false);
+  const [animationReplayKey, setAnimationReplayKey] = useState(0);
+  const [animationSkipKey, setAnimationSkipKey] = useState(0);
   const [storageReady, setStorageReady] = useState(false);
   const [view, setView] = useState<View>('home');
   const [mode, setMode] = useState<FeedMode>('all');
@@ -181,6 +240,12 @@ function App() {
   const [importMode, setImportMode] = useState<'append' | 'replace'>('append');
   const [duplicateMode, setDuplicateMode] = useState<'skip' | 'update'>('skip');
   const importInput = useRef<HTMLInputElement>(null);
+
+  function changeMotion(value: MotionMode) {
+    setAnimationPaused(false);
+    setMotion(value);
+    try { localStorage.setItem(MOTION_STORAGE_KEY, value); } catch { /* Motion still changes for this session. */ }
+  }
 
   useEffect(() => {
     let active = true;
@@ -413,7 +478,7 @@ function App() {
 
   if (!storageReady) return <div className="boot-screen"><span className="brand-symbol"><Layers3 size={19} /></span><span>Opening your library…</span></div>;
 
-  return <div className={`app-frame ${isFeed ? 'mobile-feed-active' : ''}`} data-theme={data.theme}>
+  return <div className={`app-frame ${isFeed ? 'immersive-feed' : ''}`} data-theme={data.theme} data-motion={motion}>
     <aside className="sidebar">
       <button className="brand" onClick={() => showFeed('all')} aria-label="Go to home"><span className="brand-symbol"><Layers3 size={19} /></span><span className="brand-name">Reels<span>Revision</span></span></button>
       <div className="sidebar-section-label">Your space</div>
@@ -432,7 +497,7 @@ function App() {
         {isFeed && <>
           <div className="feed-heading"><div><h2>{view === 'bookmarks' ? 'Worth keeping close' : view === 'common' ? 'A little from everywhere' : selectedCategories.length ? categoryById.get(selectedCategories[0]) ?? 'Your cards' : 'One thought at a time'}</h2><p>{view === 'bookmarks' ? 'The ideas you saved for another pass.' : `${feedCards.length} ${feedCards.length === 1 ? 'card' : 'cards'} in this mix`}</p></div><div className="feed-heading-actions">{view !== 'bookmarks' && <button className={`filter-button ${selectedCategories.length ? 'selected' : ''}`} onClick={() => setCategorySheet(true)}><Filter size={15} />{selectedCategories.length ? `${selectedCategories.length} selected` : 'Choose categories'}<ChevronDown size={14} /></button>}<div className="shuffle-count"><Shuffle size={15} /><span>{stats.progress}% revised</span></div></div></div>
           {view === 'common' && <div className="mode-pills" role="group" aria-label="Revision mix">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Bookmarked' }, { id: 'recent', label: 'Recently added' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); setView(item.id === 'bookmarked' ? 'bookmarks' : 'common'); }}>{item.label}</button>)}</div>}
-          <Feed cards={feedCards} categories={data.categories} data={data} onStatus={updateStatus} onEdit={(card) => setModal({ kind: 'card', card })} onDelete={deleteCard} onClearFilters={showAllCards} />
+          <Feed cards={feedCards} categories={data.categories} data={data} motion={motion} paused={animationPaused} replayKey={animationReplayKey} skipKey={animationSkipKey} onStatus={updateStatus} onEdit={(card) => setModal({ kind: 'card', card })} onDelete={deleteCard} onClearFilters={showAllCards} onOpenSettings={() => setMobileControlsOpen(true)} />
         </>}
 
         {view === 'categories' && <section className="page-section"><div className="section-heading"><div><p>Make the structure your own</p><h2>Your categories</h2></div><button className="primary-button" onClick={() => setModal({ kind: 'category' })}><Plus size={16} />New category</button></div>
@@ -450,15 +515,16 @@ function App() {
     </div>
 
     {isFeed && <div className="mobile-controls-wrap">
-      <button className="mobile-controls-toggle" aria-label={mobileControlsOpen ? 'Close controls' : 'Open controls'} aria-expanded={mobileControlsOpen} onClick={() => setMobileControlsOpen((open) => !open)}><SlidersHorizontal size={20} /></button>
       {mobileControlsOpen && <>
         <button className="mobile-controls-scrim" aria-label="Close controls" onClick={() => setMobileControlsOpen(false)} />
         <section className="mobile-controls-panel" role="dialog" aria-modal="true" aria-labelledby="mobile-controls-title">
-          <div className="mobile-controls-heading"><div className="mobile-controls-brand"><span className="brand-symbol"><Layers3 size={18} /></span><div><strong id="mobile-controls-title">Reels Revision</strong><small>{stats.total} cards · {stats.progress}% revised</small></div></div><IconButton label="Close controls" onClick={() => setMobileControlsOpen(false)}><X size={18} /></IconButton></div>
+          <div className="mobile-controls-heading"><div className="mobile-controls-brand"><span className="brand-symbol"><Layers3 size={18} /></span><div><strong id="mobile-controls-title">Revision settings</strong><small>{stats.total} cards · {stats.progress}% revised</small></div></div><IconButton label="Close settings" onClick={() => setMobileControlsOpen(false)}><X size={18} /></IconButton></div>
+          <div className="mobile-panel-section"><strong>Motion</strong><div className="mobile-mode-grid motion-grid">{([{ id: 'full', label: 'Full' }, { id: 'low', label: 'Low' }, { id: 'off', label: 'Off' }] as const).map((item) => <button key={item.id} aria-pressed={motion === item.id} className={motion === item.id ? 'active' : ''} onClick={() => changeMotion(item.id)}>{item.label}</button>)}</div></div>
+          <div className="animation-controls"><strong>Card animation</strong><div><button onClick={() => { setAnimationPaused(false); setAnimationReplayKey((key) => key + 1); }} disabled={motion === 'off'}><RotateCcw size={14} />Replay</button><button onClick={() => setAnimationPaused((value) => !value)} disabled={motion !== 'full'}>{animationPaused ? <Play size={14} /> : <Pause size={14} />}{animationPaused ? 'Resume' : 'Pause'}</button><button onClick={() => { setAnimationPaused(false); setAnimationSkipKey((key) => key + 1); }} disabled={motion === 'off'}><SkipForward size={14} />Skip</button></div></div>
           <label className="mobile-panel-search"><Search size={16} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search cards" /></label>
           <div className="mobile-panel-section"><strong>Revision mode</strong><div className="mobile-mode-grid">{([{ id: 'all', label: 'All cards' }, { id: 'random', label: 'Shuffle' }, { id: 'unrevised', label: 'Unrevised' }, { id: 'difficult', label: 'Difficult' }, { id: 'bookmarked', label: 'Saved' }, { id: 'recent', label: 'Recent' }, { id: 'due', label: 'Due now' }] as const).map((item) => <button key={item.id} className={mode === item.id ? 'active' : ''} onClick={() => { setMode(item.id); setView(item.id === 'bookmarked' ? 'bookmarks' : 'common'); }}>{item.label}</button>)}</div></div>
           <div className="mobile-panel-section"><strong>Choose categories</strong><label className="mobile-panel-search compact"><Search size={15} /><input value={categorySearch} onChange={(event) => setCategorySearch(event.target.value)} placeholder="Search categories" /></label><div className="mobile-category-list">{pickerCategories.map((category) => <label className={category.parentId ? 'subcategory-option' : ''} key={category.id}><input type="checkbox" checked={selectedCategories.includes(category.id)} onChange={(event) => setSelectedCategories((current) => event.target.checked ? [...current, category.id] : current.filter((id) => id !== category.id))} /><span>{category.parentId ? `↳ ${category.name}` : category.name}</span><small>{categoryCardCount(data.cards, data.categories, category)}</small></label>)}{!pickerCategories.length && <p className="category-empty">No categories match.</p>}</div><button className="primary-button mobile-apply" onClick={() => { setView(selectedCategories.length ? 'common' : 'home'); setMode('all'); setMobileControlsOpen(false); }}>Show cards</button></div>
-          <div className="mobile-panel-links">{navigation.filter((item) => !['home','common'].includes(item.id)).map(({ id, label, icon: Icon }) => <button key={id} onClick={() => { navigate(id); setMobileControlsOpen(false); }}><Icon size={17} />{label}<ChevronRight size={15} /></button>)}<button onClick={() => setData((current) => ({ ...current, theme: current.theme === 'dark' ? 'light' : 'dark' }))}>{data.theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}{data.theme === 'dark' ? 'Light appearance' : 'Dark appearance'}<ChevronRight size={15} /></button></div>
+          <div className="mobile-panel-links">{navigation.map(({ id, label, icon: Icon }) => <button key={id} onClick={() => { navigate(id); setMobileControlsOpen(false); }}><Icon size={17} />{label}<ChevronRight size={15} /></button>)}<button onClick={() => setData((current) => ({ ...current, theme: current.theme === 'dark' ? 'light' : 'dark' }))}>{data.theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}{data.theme === 'dark' ? 'Light appearance' : 'Dark appearance'}<ChevronRight size={15} /></button></div>
         </section>
       </>}
     </div>}

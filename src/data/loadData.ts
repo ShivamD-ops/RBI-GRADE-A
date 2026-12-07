@@ -60,7 +60,7 @@ function validateDocument(value: unknown, source: string): RevisionDocument {
     if (item.difficulty !== undefined && !['easy', 'medium', 'hard'].includes(String(item.difficulty))) {
       throw new Error(`${source}: card "${item.id}" has an invalid difficulty.`);
     }
-    if (item.type !== undefined && !['fact', 'question', 'concept', 'formula', 'definition', 'list', 'note', 'rule', 'shortcut', 'example', 'comparison', 'exception', 'process', 'theorem', 'trick', 'table'].includes(String(item.type))) {
+    if (item.type !== undefined && !['fact', 'question', 'concept', 'formula', 'definition', 'list', 'note', 'rule', 'shortcut', 'example', 'comparison', 'exception', 'process', 'theorem', 'trick', 'table', 'strategy', 'grammar', 'vocabulary', 'reading comprehension', 'critical reasoning', 'para jumble', 'fillers', 'para completion', 'error spotting', 'cloze', 'sentence improvement', 'method', 'connectors', 'word usage'].includes(String(item.type))) {
       throw new Error(`${source}: card "${item.id}" has an invalid type.`);
     }
     const card: RevisionCard = { id: item.id, category: item.category, content: item.content };
