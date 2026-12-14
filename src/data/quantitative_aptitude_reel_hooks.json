@@ -1,0 +1,1078 @@
+{
+  "categories": [
+    {
+      "id": "quant_hooks_part_01",
+      "name": "Divisibility Rules"
+    },
+    {
+      "id": "quant_hooks_part_02",
+      "name": "Factors"
+    },
+    {
+      "id": "quant_hooks_part_03",
+      "name": "Powers and Factorials"
+    },
+    {
+      "id": "quant_hooks_part_04",
+      "name": "HCF and LCM"
+    },
+    {
+      "id": "quant_hooks_part_05",
+      "name": "Remainders"
+    },
+    {
+      "id": "quant_hooks_part_06",
+      "name": "Mathematical Shortcuts"
+    },
+    {
+      "id": "quant_hooks_part_07",
+      "name": "Number Series – Pattern Recognition"
+    },
+    {
+      "id": "quant_hooks_part_08",
+      "name": "Special Series to Memorise"
+    },
+    {
+      "id": "quant_hooks_part_09",
+      "name": "Wrong-Number Series"
+    },
+    {
+      "id": "quant_hooks_part_10",
+      "name": "Final Exam Strategy"
+    }
+  ],
+  "cards": [
+    {
+      "id": "quant_hook_001",
+      "category": "quant_hooks_part_01",
+      "title": "Three or nine divisibility? Add the digits!",
+      "type": "formula",
+      "content": "Example\n729 → 7 + 2 + 9 = 18 → divisible by 3 and 9.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_002",
+      "category": "quant_hooks_part_01",
+      "title": "Divisibility by 4? Check only the last 2 digits!",
+      "type": "formula",
+      "content": "Example\n1316 → 16 is divisible by 4.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_003",
+      "category": "quant_hooks_part_01",
+      "title": "Divisibility by 8? Check only the last 3 digits!",
+      "type": "formula",
+      "content": "Example\n1232 → 232 ÷ 8 = 29.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_004",
+      "category": "quant_hooks_part_01",
+      "title": "Divisibility by 11? Alternate digit-sum difference must be a multiple of 11!",
+      "type": "formula",
+      "content": "Example\n121 → (1 + 1) − 2 = 0.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_005",
+      "category": "quant_hooks_part_01",
+      "title": "Divisibility by 6? The number must pass both 2 and 3!",
+      "type": "formula",
+      "content": "Example\n132 is even and 1 + 3 + 2 = 6.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_006",
+      "category": "quant_hooks_part_01",
+      "title": "Divisibility by 12? Check both 3 and 4!",
+      "type": "formula",
+      "content": "Example\n144 → digit sum 9; last two digits 44.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_007",
+      "category": "quant_hooks_part_01",
+      "title": "Divisibility by 88? Check both 8 and 11!",
+      "type": "formula",
+      "content": "Example\n1936 → 936 divisible by 8; alternate sums differ by 11.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_008",
+      "category": "quant_hooks_part_01",
+      "title": "Three distinct primes with an even sum? One must be 2!",
+      "type": "formula",
+      "content": "Example\n2 + 3 + 7 = 12; three odd primes would give an odd sum.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-01"
+      ]
+    },
+    {
+      "id": "quant_hook_009",
+      "category": "quant_hooks_part_02",
+      "title": "Total factors = multiply (prime exponent + 1)!",
+      "type": "formula",
+      "content": "Example\n12 = 2² × 3¹ → 3 × 2 = 6 factors.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_010",
+      "category": "quant_hooks_part_02",
+      "title": "Odd number of factors? The number must be a perfect square!",
+      "type": "formula",
+      "content": "Example\n36 has 9 factors.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_011",
+      "category": "quant_hooks_part_02",
+      "title": "Exactly 2 factors? The number is prime!",
+      "type": "formula",
+      "content": "Example\n7 → factors 1, 7.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_012",
+      "category": "quant_hooks_part_02",
+      "title": "Exactly 3 factors? The number must be a prime square!",
+      "type": "formula",
+      "content": "Example\n25 → 1, 5, 25.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_013",
+      "category": "quant_hooks_part_02",
+      "title": "Exactly 4 factors? Think p³ or pq!",
+      "type": "formula",
+      "content": "Example\n8 = 2³, and 6 = 2 × 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_014",
+      "category": "quant_hooks_part_02",
+      "title": "Exactly 5 factors? Think p⁴!",
+      "type": "formula",
+      "content": "Example\n16 → 1, 2, 4, 8, 16.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_015",
+      "category": "quant_hooks_part_02",
+      "title": "Exactly 9 factors? Think p⁸ or p²q²!",
+      "type": "formula",
+      "content": "Example\n256 = 2⁸; 36 = 2² × 3².",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_016",
+      "category": "quant_hooks_part_02",
+      "title": "Sum of factors? Multiply geometric sums of prime powers!",
+      "type": "formula",
+      "content": "Example\n12 → (1 + 2 + 4)(1 + 3) = 28.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-02"
+      ]
+    },
+    {
+      "id": "quant_hook_017",
+      "category": "quant_hooks_part_03",
+      "title": "Unit digit of a power? Only the base's last digit matters!",
+      "type": "formula",
+      "content": "Example\n23¹⁰ has the same unit digit as 3¹⁰, which is 9.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_018",
+      "category": "quant_hooks_part_03",
+      "title": "Power cycle remainder zero? Pick the last digit in the cycle!",
+      "type": "formula",
+      "content": "Example\n2¹² → 12 mod 4 = 0 → unit digit 6.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_019",
+      "category": "quant_hooks_part_03",
+      "title": "Every factorial from 5! onwards ends in zero!",
+      "type": "formula",
+      "content": "Example\n5! = 120.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_020",
+      "category": "quant_hooks_part_03",
+      "title": "Trailing zeros in factorial? Count powers of 5!",
+      "type": "formula",
+      "content": "Example\n25! → 25/5 + 25/25 = 6 zeros.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_021",
+      "category": "quant_hooks_part_03",
+      "title": "Factorial divisible by a number? Check whether all required prime powers exist!",
+      "type": "formula",
+      "content": "Example\n5! is divisible by 12 because it contains 2² × 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_022",
+      "category": "quant_hooks_part_03",
+      "title": "Trailing zeros in multiplication? Add the trailing-zero counts!",
+      "type": "formula",
+      "content": "Example\n10 × 100 = 1000 → 1 + 2 = 3 zeros.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_023",
+      "category": "quant_hooks_part_03",
+      "title": "Prime exponent in factorial? Use Legendre's formula!",
+      "type": "formula",
+      "content": "Example\nv₂(8!) = 4 + 2 + 1 = 7.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-03"
+      ]
+    },
+    {
+      "id": "quant_hook_024",
+      "category": "quant_hooks_part_04",
+      "title": "HCF = H? Represent numbers as Ha and Hb!",
+      "type": "formula",
+      "content": "Example\nHCF 4 → numbers 4a and 4b.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_025",
+      "category": "quant_hooks_part_04",
+      "title": "Exact HCF? Make a and b coprime!",
+      "type": "formula",
+      "content": "Example\n12 and 20 → 4 × 3 and 4 × 5; HCF(3,5) = 1.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_026",
+      "category": "quant_hooks_part_04",
+      "title": "Product of two numbers = HCF × LCM!",
+      "type": "formula",
+      "content": "Example\n12 × 20 = 4 × 60 = 240.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_027",
+      "category": "quant_hooks_part_04",
+      "title": "HCF = H and LCM = L? Then ab = L/H!",
+      "type": "formula",
+      "content": "Example\nHCF 4, LCM 60 → ab = 15.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_028",
+      "category": "quant_hooks_part_04",
+      "title": "Sum of two numbers = H(a + b)!",
+      "type": "formula",
+      "content": "Example\n4 × (3 + 5) = 32.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_029",
+      "category": "quant_hooks_part_04",
+      "title": "Maximum or minimum sum? Check all valid coprime factor pairs!",
+      "type": "formula",
+      "content": "Example\n15 → (1,15) gives sum 16; (3,5) gives sum 8.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_030",
+      "category": "quant_hooks_part_04",
+      "title": "Smaller number at least X? Require b ≥ X/H!",
+      "type": "formula",
+      "content": "Example\nH = 4, X = 20 → b ≥ 5.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-04"
+      ]
+    },
+    {
+      "id": "quant_hook_031",
+      "category": "quant_hooks_part_05",
+      "title": "Same remainder across multiple divisors? Use LCM!",
+      "type": "formula",
+      "content": "Example\nRemainder 2 on division by 3 and 4 → N = 12k + 2.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_032",
+      "category": "quant_hooks_part_05",
+      "title": "Greatest divisor giving equal remainders? Take HCF of differences!",
+      "type": "formula",
+      "content": "Example\n20, 32, 44 → HCF(12,12) = 12.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_033",
+      "category": "quant_hooks_part_05",
+      "title": "Smallest number divisible by multiple numbers? Take LCM!",
+      "type": "formula",
+      "content": "Example\nLCM(4,6,8) = 24.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_034",
+      "category": "quant_hooks_part_05",
+      "title": "Greatest number dividing multiple numbers exactly? Take HCF!",
+      "type": "formula",
+      "content": "Example\nHCF(24,36,60) = 12.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_035",
+      "category": "quant_hooks_part_05",
+      "title": "Negative one modulo m? Replace it with m − 1!",
+      "type": "formula",
+      "content": "Example\n− 1 mod 7 = 6.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_036",
+      "category": "quant_hooks_part_05",
+      "title": "Even power of − 1 is + 1; odd power is − 1!",
+      "type": "formula",
+      "content": "Example\n(-1)⁸ = 1, (-1)⁷ = -1.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_037",
+      "category": "quant_hooks_part_05",
+      "title": "Given N mod m? Replace N with its remainder inside polynomials!",
+      "type": "formula",
+      "content": "Example\nN ≡ 2 mod 5 → N² ≡ 4 mod 5.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_038",
+      "category": "quant_hooks_part_05",
+      "title": "Successive division? Expand quotient-remainder equations backwards!",
+      "type": "formula",
+      "content": "Example\nDivide successively by 2, 3, 4 with remainders 1, 2, 3 → N = 24k + 23.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-05"
+      ]
+    },
+    {
+      "id": "quant_hook_039",
+      "category": "quant_hooks_part_06",
+      "title": "Every odd integer squared minus 1 is divisible by 8!",
+      "type": "formula",
+      "content": "Example\n7²-1 = 48.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_040",
+      "category": "quant_hooks_part_06",
+      "title": "Every prime greater than 3 is of the form 6k ± 1!",
+      "type": "formula",
+      "content": "Example\n13 = 6 × 2 + 1.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_041",
+      "category": "quant_hooks_part_06",
+      "title": "Every prime greater than 3 has p²-1 divisible by 24!",
+      "type": "formula",
+      "content": "Example\n7²-1 = 48.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_042",
+      "category": "quant_hooks_part_06",
+      "title": "Product of four consecutive integers is always divisible by 24!",
+      "type": "formula",
+      "content": "Example\n5 × 6 × 7 × 8 = 1680.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_043",
+      "category": "quant_hooks_part_06",
+      "title": "Terminating decimal? Reduced denominator must contain only 2s and 5s!",
+      "type": "formula",
+      "content": "Example\n3/40 = 0.075; 1/6 is non-terminating.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_044",
+      "category": "quant_hooks_part_06",
+      "title": "Prime checking? Test prime divisors only up to √N!",
+      "type": "formula",
+      "content": "Example\nFor 97, test 2, 3, 5 and 7 only.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_045",
+      "category": "quant_hooks_part_06",
+      "title": "Remember: a(a + 2) + 1 = (a + 1)²!",
+      "type": "formula",
+      "content": "Example\n5 × 7 + 1 = 36.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_046",
+      "category": "quant_hooks_part_06",
+      "title": "Two-digit number + its reverse is always divisible by 11!",
+      "type": "formula",
+      "content": "Example\n23 + 32 = 55.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_047",
+      "category": "quant_hooks_part_06",
+      "title": "Three-digit number − reverse = 99 × (first digit − last digit)!",
+      "type": "formula",
+      "content": "Example\n532 − 235 = 99 × 3 = 297.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_048",
+      "category": "quant_hooks_part_06",
+      "title": "Know xy and x² + y²? Use (x + y)² = x² + y² + 2xy!",
+      "type": "formula",
+      "content": "Example\nxy = 12 and x² + y² = 25, so (x + y)² = 25 + 24 = 49 and x + y = 7.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_049",
+      "category": "quant_hooks_part_06",
+      "title": "For ax + by = c, divide everything by HCF(a,b) first!",
+      "type": "formula",
+      "content": "Example\n6x + 9y = 15 → 2x + 3y = 5.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_050",
+      "category": "quant_hooks_part_06",
+      "title": "Positive integer solutions? Zero is never allowed!",
+      "type": "formula",
+      "content": "Example\nx + y = 5 has positive pairs (1,4) and (2,3), plus their reverses; (0,5) is excluded.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-06"
+      ]
+    },
+    {
+      "id": "quant_hook_051",
+      "category": "quant_hooks_part_07",
+      "title": "Constant first differences? Linear series!",
+      "type": "formula",
+      "content": "Example\n2, 5, 8, 11, 14 → difference + 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_052",
+      "category": "quant_hooks_part_07",
+      "title": "Constant second differences? Quadratic series!",
+      "type": "formula",
+      "content": "Example\n1, 4, 9, 16, 25 → second difference + 2.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_053",
+      "category": "quant_hooks_part_07",
+      "title": "Constant third differences? Cubic series!",
+      "type": "formula",
+      "content": "Example\n1, 8, 27, 64, 125 → third differences constant.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_054",
+      "category": "quant_hooks_part_07",
+      "title": "Constant fourth differences? Quartic series!",
+      "type": "formula",
+      "content": "Example\n1, 16, 81, 256, 625 → fourth differences constant.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_055",
+      "category": "quant_hooks_part_07",
+      "title": "Alternating high-low terms? Split odd and even positions!",
+      "type": "formula",
+      "content": "Example\n2, 10, 4, 20, 6, 30 → odd: 2,4,6; even: 10,20,30.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_056",
+      "category": "quant_hooks_part_07",
+      "title": "Irregular differences? Check multiplication and division!",
+      "type": "formula",
+      "content": "Example\n2, 4, 12, 48, 240 → × 2, × 3, × 4, × 5.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_057",
+      "category": "quant_hooks_part_07",
+      "title": "Rapid growth? Try multiplication followed by addition!",
+      "type": "formula",
+      "content": "Example\n2, 5, 12, 27 → × 2 + 1, × 2 + 2, × 2 + 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_058",
+      "category": "quant_hooks_part_07",
+      "title": "Rapid decrease? Reverse the series mentally!",
+      "type": "formula",
+      "content": "Example\n100, 48, 22, 9 → reverse to 9, 22, 48, 100 and inspect differences.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_059",
+      "category": "quant_hooks_part_07",
+      "title": "Square-like differences? Check their square roots!",
+      "type": "formula",
+      "content": "Example\n2, 3, 7, 16, 32 → differences 1, 4, 9, 16.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_060",
+      "category": "quant_hooks_part_07",
+      "title": "Cube-like differences? Check consecutive cubes!",
+      "type": "formula",
+      "content": "Example\n1, 9, 36, 100 → differences 8, 27, 64.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_061",
+      "category": "quant_hooks_part_07",
+      "title": "Factorial-like differences? Check 1!, 2!, 3!, 4!",
+      "type": "formula",
+      "content": "Example\n2, 3, 5, 11, 35 → differences 1!, 2!, 3!, 4! = 1, 2, 6, 24.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_062",
+      "category": "quant_hooks_part_07",
+      "title": "Alternating positive and negative differences? Check alternating squares and cubes!",
+      "type": "formula",
+      "content": "Example\n10, 18, 9, 73, 48 → + 2³, − 3², + 4³, − 5².",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_063",
+      "category": "quant_hooks_part_07",
+      "title": "Multipliers increasing by 0.5? Check fractional multiplication!",
+      "type": "formula",
+      "content": "Example\n2, 3, 6, 15, 45 → × 1.5, × 2, × 2.5, × 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_064",
+      "category": "quant_hooks_part_07",
+      "title": "Terms approximately double or halve? Look for an adjustment!",
+      "type": "formula",
+      "content": "Example\n2, 5, 12, 27 → × 2 + 1, × 2 + 2, × 2 + 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_065",
+      "category": "quant_hooks_part_07",
+      "title": "Difference ratio constant? Check geometric progression!",
+      "type": "formula",
+      "content": "Example\n1, 3, 9, 27, 81 → differences 2, 6, 18, 54.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-07"
+      ]
+    },
+    {
+      "id": "quant_hook_066",
+      "category": "quant_hooks_part_08",
+      "title": "Natural squares: Memorise 1, 4, 9, 16, 25, 36!",
+      "type": "formula",
+      "content": "Example\n6² = 36.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_067",
+      "category": "quant_hooks_part_08",
+      "title": "Odd squares: Memorise 1, 9, 25, 49, 81!",
+      "type": "formula",
+      "content": "Example\n7² = 49.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_068",
+      "category": "quant_hooks_part_08",
+      "title": "Cubes: Memorise 1, 8, 27, 64, 125!",
+      "type": "formula",
+      "content": "Example\n5³ = 125.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_069",
+      "category": "quant_hooks_part_08",
+      "title": "Prime numbers: Memorise 2, 3, 5, 7, 11, 13!",
+      "type": "formula",
+      "content": "Example\nNext prime after 13 is 17.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_070",
+      "category": "quant_hooks_part_08",
+      "title": "Fibonacci: Add the previous two terms!",
+      "type": "formula",
+      "content": "Example\n1, 1, 2, 3, 5, 8, 13.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_071",
+      "category": "quant_hooks_part_08",
+      "title": "Pattern + 2³, − 3², + 4³, − 5²? Alternate cubes and squares!",
+      "type": "formula",
+      "content": "Example\n10 → 18 → 9 → 73 → 48.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_072",
+      "category": "quant_hooks_part_08",
+      "title": "Geometric differences? Each difference is multiplied by the same ratio!",
+      "type": "formula",
+      "content": "Example\nDifferences 2, 6, 18, 54 → common ratio 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_073",
+      "category": "quant_hooks_part_08",
+      "title": "Two parallel series with the same multiplier and addition? Their difference follows the multiplier!",
+      "type": "formula",
+      "content": "Example\nA: 2,5,11,23; B: 1,3,7,15 → differences 1,2,4,8.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-08"
+      ]
+    },
+    {
+      "id": "quant_hook_074",
+      "category": "quant_hooks_part_09",
+      "title": "Wrong number? Calculate first differences before guessing!",
+      "type": "formula",
+      "content": "Example\n2, 4, 8, 15, 32 → differences 2, 4, 7, 17 expose the irregularity.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_075",
+      "category": "quant_hooks_part_09",
+      "title": "One wrong internal term usually disrupts two adjacent differences!",
+      "type": "formula",
+      "content": "Example\n2, 4, 9, 8, 16 → check the transitions around 9.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_076",
+      "category": "quant_hooks_part_09",
+      "title": "Alternating series? Check both subsequences independently!",
+      "type": "formula",
+      "content": "Example\n2, 10, 4, 20, 6, 30 → two separate arithmetic series.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_077",
+      "category": "quant_hooks_part_09",
+      "title": "Never force a pattern using only the first three terms!",
+      "type": "formula",
+      "content": "Example\n2, 4, 8, 15, 32 → verify all transitions before choosing × 2.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_078",
+      "category": "quant_hooks_part_09",
+      "title": "Verify every transition, including the final known term!",
+      "type": "formula",
+      "content": "Example\n2, 4, 8, 16, 31 → the final term breaks the × 2 pattern.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_079",
+      "category": "quant_hooks_part_09",
+      "title": "Correct the wrong term before solving the next series!",
+      "type": "formula",
+      "content": "Example\n2, 4, 9, 8, 16 → correct the suspected term before continuing.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_080",
+      "category": "quant_hooks_part_09",
+      "title": "Two-series question? Calculate both wrong numbers independently!",
+      "type": "formula",
+      "content": "Example\nSeries I wrong number = 51; Series II wrong number = 64.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_081",
+      "category": "quant_hooks_part_09",
+      "title": "Asked for replacement instead of wrong term? Read the question twice!",
+      "type": "formula",
+      "content": "Example\nWrong term 124, correct replacement 120.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_082",
+      "category": "quant_hooks_part_09",
+      "title": "Variable-based series? Verify every occurrence of the variable!",
+      "type": "formula",
+      "content": "Example\nIf aₙ₊₁ = aₙ × n + 2, test every transition using its correct n.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_083",
+      "category": "quant_hooks_part_09",
+      "title": "Missing number? Check the transition immediately after the blank!",
+      "type": "formula",
+      "content": "Example\n2, 4, ?, 16, 32 → missing number 8.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_084",
+      "category": "quant_hooks_part_09",
+      "title": "Irregular differences? Try second differences before abandoning the method!",
+      "type": "formula",
+      "content": "Example\n1, 4, 9, 16, 25 → first differences 3,5,7,9.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-09"
+      ]
+    },
+    {
+      "id": "quant_hook_085",
+      "category": "quant_hooks_part_10",
+      "title": "Number System: Factorise → Apply divisibility → Eliminate candidates!",
+      "type": "formula",
+      "content": "Example\nFor 360 = 2³ × 3² × 5, the number of factors is (3 + 1)(2 + 1)(1 + 1) = 24.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-10"
+      ]
+    },
+    {
+      "id": "quant_hook_086",
+      "category": "quant_hooks_part_10",
+      "title": "Number Series: Differences → Ratios → Alternation → Powers → Mixed operations!",
+      "type": "formula",
+      "content": "Example\n2, 5, 12, 27 → × 2 + 1, × 2 + 2, × 2 + 3.",
+      "source": "86 Quantitative Aptitude Reel Hooks",
+      "tags": [
+        "quantitative-aptitude",
+        "part-10"
+      ]
+    }
+  ]
+}

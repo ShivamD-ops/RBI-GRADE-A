@@ -359,9 +359,15 @@ button:disabled { cursor: default; opacity: .38; }
 .immersive-feed .feed-slide::before { position: absolute; z-index: 0; width: min(880px, calc(100vw - 34px)); height: min(76dvh, 760px); border-radius: 30px; background: conic-gradient(from 30deg, #8b5cf64d, #3b82f64c, #22d3ee48, #d946ef48, #ec489944, #8b5cf64d); content: ''; filter: blur(34px); opacity: .27; transform: scale(.98); animation: aura-breathe 6.8s ease-in-out infinite; transition: opacity .35s ease, filter .35s ease; }
 .immersive-feed .feed-slide.is-active::before { opacity: .49; }
 .immersive-feed .feed-slide.is-active .knowledge-card { animation: card-enter .38s cubic-bezier(.2,.75,.25,1) both; }
+.immersive-feed .knowledge-card { transition: opacity .32s ease, transform .32s ease; }
+.immersive-feed .feed-slide:not(.is-active) .knowledge-card { opacity: .66; transform: scale(.985); }
 .immersive-feed .feed-slide:nth-child(4n + 2)::before { filter: blur(37px) hue-rotate(22deg); }
 .immersive-feed .feed-slide:nth-child(4n + 3)::before { filter: blur(38px) hue-rotate(58deg); }
 .immersive-feed .knowledge-card { position: relative; z-index: 1; width: min(850px, 100%); height: min(79dvh, 760px); min-height: min(500px, calc(100dvh - 130px)); flex: 0 1 auto; overflow: visible; padding: clamp(23px, 3.6vw, 46px) clamp(22px, 5vw, 64px) 24px; border: 1px solid #a9a8ff2b; border-radius: 26px; background: linear-gradient(145deg, #101526f5, #090d18f5 72%); box-shadow: 0 24px 90px #0008, 0 0 34px #6941ba12; }
+.immersive-feed .knowledge-card.card-tone-1 { background: linear-gradient(145deg, #101526f5, #090d18f5 72%); }
+.immersive-feed .knowledge-card.card-tone-2 { background: linear-gradient(145deg, #0f1725f5, #090d18f5 72%); }
+.immersive-feed .knowledge-card.card-tone-3 { background: linear-gradient(145deg, #171224f5, #090d18f5 72%); }
+.immersive-feed .knowledge-card.card-tone-4 { background: linear-gradient(145deg, #101a22f5, #090d18f5 72%); }
 .immersive-feed .knowledge-card::before { position: absolute; z-index: 5; inset: -1px; padding: 1px; border-radius: inherit; background: conic-gradient(from var(--border-angle, 0deg), #8b5cf6, #3b82f6, #22d3ee, #d946ef, #ec4899, #8b5cf6); content: ''; pointer-events: none; -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: border-rotate 18s linear infinite; }
 .immersive-feed .card-top { position: relative; z-index: 2; flex: 0 0 auto; min-height: 36px; }
 .immersive-feed .type-mark { max-width: 54%; overflow: hidden; color: #aeb6cc; text-overflow: ellipsis; white-space: nowrap; }
@@ -374,6 +380,7 @@ button:disabled { cursor: default; opacity: .38; }
 .immersive-feed .card-category { color: #a78bfa; }
 .immersive-feed .card-copy h2 { max-width: 720px; margin: 0 0 18px; color: #fafaff; font-size: clamp(28px, 4vw, 46px); line-height: 1.08; letter-spacing: -1.55px; text-wrap: balance; }
 .immersive-feed .card-content { max-width: 760px; color: #e4e8f4; font-size: clamp(16px, 1.7vw, 19px); line-height: 1.7; }
+.immersive-feed .card-formula .card-content { padding: 16px 19px; border-left: 2px solid #22d3ee; border-radius: 0 14px 14px 0; background: linear-gradient(110deg, rgb(34 211 238 / 8%), rgb(139 92 246 / 5%) 72%, transparent); color: #f1f2ff; font-family: "Cambria Math", "STIX Two Math", "Cambria", serif; font-size: clamp(18px, 1.85vw, 21px); font-variant-numeric: lining-nums; letter-spacing: 0; line-height: 1.8; text-shadow: 0 0 18px rgb(34 211 238 / 10%); }
 .immersive-feed .question-line { color: #7dd3fc; }
 .immersive-feed .highlight-list li { color: #c3cbe0; }
 .immersive-feed .highlight-list li::before { background: #22d3ee; box-shadow: 0 0 9px #22d3ee9c; }
@@ -440,6 +447,8 @@ button:disabled { cursor: default; opacity: .38; }
 .immersive-feed[data-motion="low"] .feed-slide::before, .immersive-feed[data-motion="low"] .knowledge-card::before { animation: none; }
 .immersive-feed[data-motion="off"] .feed-slide::before, .immersive-feed[data-motion="off"] .knowledge-card::before, .immersive-feed[data-motion="off"] .typing-caret { animation: none; }
 .immersive-feed[data-motion="low"] .feed-slide.is-active .knowledge-card { animation-duration: .16s; }
+.immersive-feed[data-motion="low"] .knowledge-card { transition-duration: .16s; }
+.immersive-feed[data-motion="off"] .knowledge-card { transition: none; }
 .immersive-feed[data-motion="off"] .feed-slide.is-active .knowledge-card { animation: none; }
 @property --border-angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 @keyframes border-rotate { to { --border-angle: 360deg; } }
@@ -465,6 +474,7 @@ button:disabled { cursor: default; opacity: .38; }
   .immersive-feed .card-copy { width: 100%; max-width: 760px; padding: 20px 0; }
   .immersive-feed .card-copy h2 { font-size: clamp(27px, 8vw, 38px); }
   .immersive-feed .card-content { font-size: clamp(16px, 4.5vw, 19px); line-height: 1.62; }
+  .immersive-feed .card-formula .card-content { padding: 13px 14px; font-size: clamp(17px, 4.7vw, 19px); line-height: 1.72; }
   .immersive-feed .card-content.preserve-lines { font-size: clamp(14px, 3.8vw, 17px); }
   .immersive-feed .card-bottom { padding-top: 10px; }
   .immersive-feed .slide-actions { height: 35px; flex-basis: 35px; }
