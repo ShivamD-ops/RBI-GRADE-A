@@ -1,0 +1,4360 @@
+{
+  "categories": [
+    {
+      "id": "qe_sec_01_standard_form",
+      "name": "1. Standard Form & Basic Properties"
+    },
+    {
+      "id": "qe_sec_02_quadratic_formula",
+      "name": "2. Quadratic Formula & Discriminant"
+    },
+    {
+      "id": "qe_sec_03_vietas_formulas",
+      "name": "3. Vieta's Formulas"
+    },
+    {
+      "id": "qe_sec_04_root_sign_rules",
+      "name": "4. Root Sign Rules"
+    },
+    {
+      "id": "qe_sec_05_root_comparison",
+      "name": "5. Root Comparison Shortcuts"
+    },
+    {
+      "id": "qe_sec_06_factorisation",
+      "name": "6. Factorisation Rules"
+    },
+    {
+      "id": "qe_sec_07_special_identities",
+      "name": "7. Special Root Identities"
+    },
+    {
+      "id": "qe_sec_08_transformations",
+      "name": "8. Transformation of Roots"
+    },
+    {
+      "id": "qe_sec_09_common_root",
+      "name": "9. Common Root & Two-Equation Problems"
+    },
+    {
+      "id": "qe_sec_10_prime_integer_roots",
+      "name": "10. Prime & Integer Roots"
+    },
+    {
+      "id": "qe_sec_11_am_gm_hm",
+      "name": "11. AM, GM & HM of Roots"
+    },
+    {
+      "id": "qe_sec_12_max_min",
+      "name": "12. Maximum & Minimum of Quadratics"
+    },
+    {
+      "id": "qe_sec_13_radical_power",
+      "name": "13. Radical & Power Equations"
+    },
+    {
+      "id": "qe_sec_14_fraction_decimal",
+      "name": "14. Fraction & Decimal Equations"
+    },
+    {
+      "id": "qe_sec_15_formula_sheet",
+      "name": "15. Ultimate Formula Revision Sheet"
+    },
+    {
+      "id": "qe_sec_16_exam_traps",
+      "name": "16. Important Exam Traps & Strategy"
+    }
+  ],
+  "cards": [
+    {
+      "id": "qe_s01_formula_standard_form",
+      "category": "qe_sec_01_standard_form",
+      "title": "Standard quadratic equation",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "ax² + bx + c = 0, where a ≠ 0",
+      "sourceCardId": "qe_s01_formula_standard_form",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s01_rule_01_degree_two",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 1: Degree of quadratic",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "Highest power of the variable in a quadratic equation must be 2.",
+      "sourceCardId": "qe_s01_rule_01_degree_two",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s01_rule_02_coefficients",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 2: Coefficients a, b, c",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "In ax² + bx + c = 0, a = coefficient of x², b = coefficient of x, and c = constant.",
+      "sourceCardId": "qe_s01_rule_02_coefficients",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s01_rule_03_nonzero_a",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 3: Non-zero leading term",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "If a = 0, the equation ax² + bx + c = 0 is not quadratic.",
+      "sourceCardId": "qe_s01_rule_03_nonzero_a",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s01_rule_04_nonzero_scaling",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 4: Scaling invariance",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "Multiplying or dividing the entire equation by a non-zero constant does not change its roots.",
+      "sourceCardId": "qe_s01_rule_04_nonzero_scaling",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s01_rule_05_roots_definition",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 5: Definition of roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "Roots are the values of x satisfying the equation ax² + bx + c = 0.",
+      "sourceCardId": "qe_s01_rule_05_roots_definition",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_formula_quadratic",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Quadratic formula",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0 (a ≠ 0), x = (−b ± √(b² − 4ac)) / (2a)",
+      "sourceCardId": "qe_s02_formula_quadratic",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_formula_discriminant",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant formula",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D = b² − 4ac for ax² + bx + c = 0",
+      "sourceCardId": "qe_s02_formula_discriminant",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_table_d_gt_zero",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D > 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D > 0 ⇒ Two distinct real roots",
+      "sourceCardId": "qe_s02_table_d_gt_zero",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_table_d_eq_zero",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D = 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D = 0 ⇒ Two equal real roots",
+      "sourceCardId": "qe_s02_table_d_eq_zero",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_table_d_lt_zero",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D < 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D < 0 ⇒ No real roots",
+      "sourceCardId": "qe_s02_table_d_lt_zero",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_table_d_perfect_square",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D > 0 and perfect square",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "D > 0 and perfect square (integer coefficients) ⇒ Rational roots",
+      "sourceCardId": "qe_s02_table_d_perfect_square",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_table_d_not_perfect_square",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D > 0 and non-square",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "D > 0 and not a perfect square (rational coefficients) ⇒ Irrational roots",
+      "sourceCardId": "qe_s02_table_d_not_perfect_square",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_rule_06_discriminant_role",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 6: Role of discriminant",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "Discriminant D = b² − 4ac determines the nature of roots.",
+      "sourceCardId": "qe_s02_rule_06_discriminant_role",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_rule_07_equal_roots",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 7: Equal roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "Equal roots occur when b² = 4ac (D = 0).",
+      "sourceCardId": "qe_s02_rule_07_equal_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_rule_08_distinct_real",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 8: Distinct real roots trap",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "For distinct real roots, always use D > 0, not D ≥ 0.",
+      "sourceCardId": "qe_s02_rule_08_distinct_real",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_rule_09_rational_roots",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 9: Rational roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "For rational coefficients, a rational square discriminant gives rational roots.",
+      "sourceCardId": "qe_s02_rule_09_rational_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s02_rule_10_complex_conjugates",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 10: Negative discriminant roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "A negative discriminant means complex conjugate roots when coefficients are real.",
+      "sourceCardId": "qe_s02_rule_10_complex_conjugates",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_formula_vieta",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta's formulas (sum and product)",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0 with roots α, β: α + β = −b/a = S and αβ = c/a = P",
+      "sourceCardId": "qe_s03_formula_vieta",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_sum",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Sum of roots (α + β) = S = −b/a",
+      "sourceCardId": "qe_s03_table_sum",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_product",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Product of roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Product of roots (αβ) = P = c/a",
+      "sourceCardId": "qe_s03_table_product",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_sum_squares",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of squares",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Sum of squares: α² + β² = S² − 2P",
+      "sourceCardId": "qe_s03_table_sum_squares",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_diff_squared",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Difference squared",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Difference squared: (α − β)² = S² − 4P",
+      "sourceCardId": "qe_s03_table_diff_squared",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_sum_cubes",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of cubes",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Sum of cubes: α³ + β³ = S³ − 3PS",
+      "sourceCardId": "qe_s03_table_sum_cubes",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_diff_cubes",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Difference of cubes",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Difference of cubes: α³ − β³ = (α − β)(S² − P)",
+      "sourceCardId": "qe_s03_table_diff_cubes",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_recip_sum",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Reciprocal sum",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Reciprocal sum: 1/α + 1/β = S/P",
+      "sourceCardId": "qe_s03_table_recip_sum",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_recip_product",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Reciprocal product",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Reciprocal product: 1/(αβ) = 1/P",
+      "sourceCardId": "qe_s03_table_recip_product",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_sum_fourth_powers",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of fourth powers",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "hard",
+      "content": "Sum of fourth powers: α⁴ + β⁴ = S⁴ − 4S²P + 2P²",
+      "sourceCardId": "qe_s03_table_sum_fourth_powers",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_table_mixed_cubic",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: α²β + αβ²",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Mixed symmetric sum: α²β + αβ² = PS",
+      "sourceCardId": "qe_s03_table_mixed_cubic",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_rule_11_divide_leading",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 11: Divide by leading coefficient",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Always divide by the leading coefficient a before applying Vieta's formulas.",
+      "sourceCardId": "qe_s03_rule_11_divide_leading",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_rule_12_symmetric_sp",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 12: Symmetric expressions in S and P",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Symmetric expressions in α and β can generally be expressed using S and P.",
+      "sourceCardId": "qe_s03_rule_12_symmetric_sp",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_rule_13_sum_square_identity",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 13: Square of root sum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "(α + β)² = α² + β² + 2αβ.",
+      "sourceCardId": "qe_s03_rule_13_sum_square_identity",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_rule_14_diff_square_identity",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 14: Square of root difference",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "(α − β)² = α² + β² − 2αβ.",
+      "sourceCardId": "qe_s03_rule_14_diff_square_identity",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s03_rule_15_sum_cubes_identity",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 15: Sum of cubes identity",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "α³ + β³ = S³ − 3PS.",
+      "sourceCardId": "qe_s03_rule_15_sum_cubes_identity",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_table_opp_signs",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Negative product",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P < 0 and any Sum S ⇒ One positive root, one negative root",
+      "sourceCardId": "qe_s04_table_opp_signs",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_table_both_pos",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Positive product, positive sum",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P > 0 and Sum S > 0 ⇒ Both roots positive",
+      "sourceCardId": "qe_s04_table_both_pos",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_table_both_neg",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Positive product, negative sum",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P > 0 and Sum S < 0 ⇒ Both roots negative",
+      "sourceCardId": "qe_s04_table_both_neg",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_table_zero_prod",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Zero product",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P = 0 and any Sum S ⇒ At least one root is zero",
+      "sourceCardId": "qe_s04_table_zero_prod",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_rule_16_neg_product",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 16: Negative product sign rule",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Negative product always indicates opposite-sign roots.",
+      "sourceCardId": "qe_s04_rule_16_neg_product",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_rule_17_pos_product",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 17: Positive product sign rule",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Positive product means both real roots have the same sign.",
+      "sourceCardId": "qe_s04_rule_17_pos_product",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_rule_18_sum_determines_sign",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 18: Sum determines same-sign direction",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Sum determines whether same-sign real roots are both positive or both negative.",
+      "sourceCardId": "qe_s04_rule_18_sum_determines_sign",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_rule_19_zero_product",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 19: Zero product sign rule",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Zero product means at least one root is zero.",
+      "sourceCardId": "qe_s04_rule_19_zero_product",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s04_rule_20_check_real_first",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 20: Verify real roots first",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "medium",
+      "content": "Always establish real-root existence (D ≥ 0) before applying sign rules.",
+      "sourceCardId": "qe_s04_rule_20_check_real_first",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_21_square_pos",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 21: Squaring positive inequalities",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "easy",
+      "content": "For positive numbers, squaring both sides preserves inequality: a > b > 0 ⇒ a² > b².",
+      "sourceCardId": "qe_s05_rule_21_square_pos",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_22_positive_surds",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 22: Comparing positive surds",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "For positive surds: a√m > b√n ⇔ a²m > b²n.",
+      "sourceCardId": "qe_s05_rule_22_positive_surds",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_23_cross_multiply",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 23: Fraction cross-multiplication",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "For fractions, cross-multiply only after checking denominator signs.",
+      "sourceCardId": "qe_s05_rule_23_cross_multiply",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_24_non_monic_divide",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 24: Non-monic factor roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "For non-monic equations, divide factor roots by the leading coefficient a.",
+      "sourceCardId": "qe_s05_rule_24_non_monic_divide",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_25_compare_all_pairs",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 25: Pairwise root comparison",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "easy",
+      "content": "To compare roots of two equations, compare all possible root combinations.",
+      "sourceCardId": "qe_s05_rule_25_compare_all_pairs",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_26_overlapping_sets",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 26: Overlapping root sets",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "If one equation has roots {2, 8} and another has {3, 7}, no unique ordering exists because the sets overlap in ordering.",
+      "sourceCardId": "qe_s05_rule_26_overlapping_sets",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s05_rule_27_check_equality",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 27: Boundary equality check",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "easy",
+      "content": "Equality between roots must be considered when selecting ≥ or ≤.",
+      "sourceCardId": "qe_s05_rule_27_check_equality",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_method_monic_factor",
+      "category": "qe_sec_06_factorisation",
+      "title": "Factoring monic quadratic x² + bx + c = 0",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "For x² + bx + c = 0, find two numbers m and n with m + n = b and mn = c, then (x + m)(x + n) = 0",
+      "sourceCardId": "qe_s06_method_monic_factor",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_rule_28_pos_prod_pos_sum",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 28: Factor signs for P > 0, S > 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "Positive product and positive sum ⇒ both factors are positive.",
+      "sourceCardId": "qe_s06_rule_28_pos_prod_pos_sum",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_rule_29_pos_prod_neg_sum",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 29: Factor signs for P > 0, S < 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "Positive product and negative sum ⇒ both factors are negative.",
+      "sourceCardId": "qe_s06_rule_29_pos_prod_neg_sum",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_rule_30_neg_prod",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 30: Factor signs for P < 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "Negative product ⇒ factors have opposite signs.",
+      "sourceCardId": "qe_s06_rule_30_neg_prod",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_rule_31_split_middle_term",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 31: Splitting the middle term",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0, split the middle term using two numbers whose product is ac and sum is b.",
+      "sourceCardId": "qe_s06_rule_31_split_middle_term",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_rule_32_perfect_square_d",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 32: Integer factorisation test",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "medium",
+      "content": "If discriminant is a perfect square, integer factorisation may be possible for integer coefficients.",
+      "sourceCardId": "qe_s06_rule_32_perfect_square_d",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s06_rule_33_powers_of_two",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 33: Large even product, odd sum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "hard",
+      "content": "For large even products and odd sums, group all powers of 2 into one factor.",
+      "sourceCardId": "qe_s06_rule_33_powers_of_two",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_34_equal_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 34: Equal roots value",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are equal: α = β = −b/(2a).",
+      "sourceCardId": "qe_s07_rule_34_equal_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_35_opposite_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 35: Opposite roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are opposites: α + β = 0 ⇒ b = 0.",
+      "sourceCardId": "qe_s07_rule_35_opposite_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_36_one_root_zero",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 36: One root equals zero",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If one root is zero: c = 0.",
+      "sourceCardId": "qe_s07_rule_36_one_root_zero",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_37_one_root_one",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 37: One root equals 1",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If one root is 1: a + b + c = 0.",
+      "sourceCardId": "qe_s07_rule_37_one_root_one",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_38_one_root_minus_one",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 38: One root equals −1",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If one root is −1: a − b + c = 0.",
+      "sourceCardId": "qe_s07_rule_38_one_root_minus_one",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_39_reciprocal_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 39: Reciprocal roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are reciprocals: αβ = 1 ⇒ a = c.",
+      "sourceCardId": "qe_s07_rule_39_reciprocal_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_40_ratio_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 40: Roots in ratio m:n",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "medium",
+      "content": "If roots are in ratio m:n: b² = ((m + n)² / (mn)) ac.",
+      "sourceCardId": "qe_s07_rule_40_ratio_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s07_rule_41_equal_mag_opp_sign",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 41: Equal magnitude, opposite sign",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are equal in magnitude but opposite in sign, sum is zero (b = 0) and product is negative (c/a < 0).",
+      "sourceCardId": "qe_s07_rule_41_equal_mag_opp_sign",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_table_shift_plus_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: α + k, β + k",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots α + k, β + k → New sum = S + 2k, New product = P + kS + k²",
+      "sourceCardId": "qe_s08_table_shift_plus_k",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_table_shift_minus_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: α − k, β − k",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots α − k, β − k → New sum = S − 2k, New product = P − kS + k²",
+      "sourceCardId": "qe_s08_table_shift_minus_k",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_table_scale_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: kα, kβ",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "easy",
+      "content": "New roots kα, kβ → New sum = kS, New product = k²P",
+      "sourceCardId": "qe_s08_table_scale_k",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_table_divide_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: α/k, β/k",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots α/k, β/k → New sum = S/k, New product = P/k²",
+      "sourceCardId": "qe_s08_table_divide_k",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_table_negate",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: −α, −β",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "easy",
+      "content": "New roots −α, −β → New sum = −S, New product = P",
+      "sourceCardId": "qe_s08_table_negate",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_table_reciprocal",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: 1/α, 1/β",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots 1/α, 1/β → New sum = S/P, New product = 1/P",
+      "sourceCardId": "qe_s08_table_reciprocal",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_rule_42_form_new_equation",
+      "category": "qe_sec_08_transformations",
+      "title": "Rule 42: Equation from new sum and product",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "easy",
+      "content": "To form an equation with new roots, use x² − (new sum)x + (new product) = 0.",
+      "sourceCardId": "qe_s08_rule_42_form_new_equation",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s08_rule_43_linear_transform",
+      "category": "qe_sec_08_transformations",
+      "title": "Rule 43: Linear root transformation substitution",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "hard",
+      "content": "If new roots are kα − m and kβ − m, substitute x = (t + m)/k into the original equation.",
+      "sourceCardId": "qe_s08_rule_43_linear_transform",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r044_subtract_monic",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 44: Eliminate x² between monic quadratics",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 44: Subtract two monic quadratic equations (x² + b_{1}x + c_1 = 0 and x² + b_{2}x + c_2 = 0) to eliminate x²",
+      "sourceCardId": "qe_r044_subtract_monic",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r045_linear_common_root",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 45: Find common root from linear difference",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 45: After eliminating x², the resulting linear equation (b_1 − b_2)x + (c_1 − c_2) = 0 can reveal the common root x = −(c_1 − c_2)/(b_1 − b_2) when b_1 ≠ b_2",
+      "sourceCardId": "qe_r045_linear_common_root",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r046_identical_both_roots",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 46: Identical equations share both roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 46: If both quadratic equations become identical (a_1/a_2 = b_1/b_2 = c_1/c_2), they share both roots",
+      "sourceCardId": "qe_r046_identical_both_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r047_check_leading_coeff",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 47: Check leading coefficient for zero",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 47: Always check whether a parameter makes the leading coefficient a = 0 (turning the equation linear instead of quadratic)",
+      "sourceCardId": "qe_r047_check_leading_coeff",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r048_verify_common_root_count",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 48: Verify whether one or two roots are shared",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 48: Do not assume two equations have only one common root without verifying whether both equations are proportional or substituting the candidate root back",
+      "sourceCardId": "qe_r048_verify_common_root_count",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r049_integer_roots_discriminant",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 49: Discriminant for integer roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 49: For integer roots (with integer coefficients), the discriminant D = b² − 4ac must be a non-negative perfect square (D ≥ 0 and D = k²)",
+      "sourceCardId": "qe_r049_integer_roots_discriminant",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r050_distinct_integer_roots_d",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 50: Discriminant for distinct integer roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 50: For distinct integer roots, the discriminant D = b² − 4ac must be a strictly positive perfect square (D > 0 and D = k²)",
+      "sourceCardId": "qe_r050_distinct_integer_roots_d",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r051_product_odd_primes",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 51: Product of two distinct odd primes",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 51: The product of two distinct odd primes is always odd (so an even product of primes implies one prime is 2)",
+      "sourceCardId": "qe_r051_product_odd_primes",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r052_sum_odd_primes",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 52: Sum of two distinct odd primes",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 52: The sum of two distinct odd primes is always even (so an odd sum of two primes implies one prime is 2)",
+      "sourceCardId": "qe_r052_sum_odd_primes",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r053_one_not_prime",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 53: 1 is not a prime number",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 53: The number 1 is not prime (2 is the smallest prime and the only even prime)",
+      "sourceCardId": "qe_r053_one_not_prime",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r054_unique_prime_factorisation",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 54: Unique prime factorisation",
+      "type": "concept",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 54: Prime factorisation of any integer greater than 1 is unique apart from ordering",
+      "sourceCardId": "qe_r054_unique_prime_factorisation",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r055_number_of_divisors",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 55: Number of positive divisors",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 55: Number of positive divisors of N = p^a q^b r^c (distinct primes p, q, r) is (a + 1)(b + 1)(c + 1)",
+      "sourceCardId": "qe_r055_number_of_divisors",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r056_opposite_sign_integer_roots",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 56: Integer roots of x² − mx − N = 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 56: For x² − mx − N = 0 (N > 0), integer roots have opposite signs and their absolute values multiply to N",
+      "sourceCardId": "qe_r056_opposite_sign_integer_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s11_am_formula",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Arithmetic Mean (AM) of positive roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "For positive roots α and β, the Arithmetic Mean is A = (α + β)/2",
+      "sourceCardId": "qe_s11_am_formula",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s11_gm_formula",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Geometric Mean (GM) of positive roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "For positive roots α and β, the Geometric Mean is G = √(αβ)",
+      "sourceCardId": "qe_s11_gm_formula",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s11_hm_formula",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Harmonic Mean (HM) of positive roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "For positive roots α and β, the Harmonic Mean is H = 2αβ/(α + β)",
+      "sourceCardId": "qe_s11_hm_formula",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r057_gm_squared_ah",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 57: Relation between AM, GM, and HM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 57: For positive roots, the three means satisfy G² = AH",
+      "sourceCardId": "qe_r057_gm_squared_ah",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r058_am_gm_hm_inequality",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 58: AM ≥ GM ≥ HM inequality",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 58: For positive roots α and β, A ≥ G ≥ H always holds (with equality if and only if α = β)",
+      "sourceCardId": "qe_r058_am_gm_hm_inequality",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r059_sum_roots_2a",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 59: Sum of roots in terms of AM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 59: Sum of roots α + β = 2A, where A is the arithmetic mean of the roots",
+      "sourceCardId": "qe_r059_sum_roots_2a",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r060_product_roots_g2",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 60: Product of roots in terms of GM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 60: Product of positive roots αβ = G², where G is the geometric mean of the roots",
+      "sourceCardId": "qe_r060_product_roots_g2",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r061_reconstruct_from_am_gm",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 61: Reconstruct quadratic from AM and GM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 61: Given the AM (A) and GM (G) of positive roots, the quadratic can be reconstructed directly as x² − 2Ax + G² = 0",
+      "sourceCardId": "qe_r061_reconstruct_from_am_gm",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s12_vertex_x",
+      "category": "qe_sec_12_max_min",
+      "title": "Vertex x-coordinate of a quadratic",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "For f(x) = ax² + bx + c (a ≠ 0), the vertex lies at x = −b/(2a)",
+      "sourceCardId": "qe_s12_vertex_x",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s12_extreme_value",
+      "category": "qe_sec_12_max_min",
+      "title": "Extreme value of a quadratic",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "medium",
+      "content": "For f(x) = ax² + bx + c (a ≠ 0), the extreme value at the vertex is f_{extreme} = c − b²/(4a) = −D/(4a)",
+      "sourceCardId": "qe_s12_extreme_value",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r062_a_pos_minimum",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 62: Upward parabola has a minimum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 62: For f(x) = ax² + bx + c, a > 0 ⇒ the quadratic attains a minimum value c − b²/(4a) at x = −b/(2a)",
+      "sourceCardId": "qe_r062_a_pos_minimum",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r063_a_neg_maximum",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 63: Downward parabola has a maximum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 63: For f(x) = ax² + bx + c, a < 0 ⇒ the quadratic attains a maximum value c − b²/(4a) at x = −b/(2a)",
+      "sourceCardId": "qe_r063_a_neg_maximum",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r064_vertex_midway_roots",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 64: Vertex lies midway between real roots",
+      "type": "concept",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 64: The vertex of f(x) = ax² + bx + c lies exactly midway between the two roots when the roots are real",
+      "sourceCardId": "qe_r064_vertex_midway_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r065_vertex_midpoint_formula",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 65: Vertex from sum of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 65: If the roots of ax² + bx + c = 0 are r_1 and r_2, the vertex x-coordinate is x = (r_1 + r_2)/2",
+      "sourceCardId": "qe_r065_vertex_midpoint_formula",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r066_maximize_profit_not_revenue",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 66: Maximize profit, not revenue",
+      "type": "strategy",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 66: In profit optimization problems, maximize total profit rather than revenue",
+      "sourceCardId": "qe_r066_maximize_profit_not_revenue",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r067_profit_formula",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 67: Profit formula in quadratic problems",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 67: Profit = (Selling price − Cost price) × Quantity",
+      "sourceCardId": "qe_r067_profit_formula",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r068_square_equation_roots",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 68: Solving x² = a for a > 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 68: The equation x² = a gives two real roots x = ±√a for a > 0",
+      "sourceCardId": "qe_r068_square_equation_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r069_principal_square_root",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 69: Principal square root √a is non-negative",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 69: For a ≥ 0, √a denotes only the principal non-negative square root (√a ≥ 0)",
+      "sourceCardId": "qe_r069_principal_square_root",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r070_cube_equation_one_real_root",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 70: Real root of x³ = a",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 70: For any real number a, x³ = a has exactly one real root (x = a^{1/3})",
+      "sourceCardId": "qe_r070_cube_equation_one_real_root",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r071_even_powers_opposite_roots",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 71: Even powers yield two opposite real roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 71: Even powers (x^{2n} = a with a > 0) produce two opposite real roots ±a^{1/(2n)}",
+      "sourceCardId": "qe_r071_even_powers_opposite_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r072_odd_powers_preserve_sign",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 72: Odd powers preserve sign",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 72: Odd powers (x^{2n+1} = a) preserve the sign of a (positive if a > 0, negative if a < 0)",
+      "sourceCardId": "qe_r072_odd_powers_preserve_sign",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r073_no_divide_by_variable",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 73: Do not divide by a variable blindly",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 73: Never divide an equation by a variable without first checking whether zero is a root",
+      "sourceCardId": "qe_r073_no_divide_by_variable",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r074_multiply_lcm_denominators",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 74: Clear fractions with LCM of denominators",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 74: Clear fractions by multiplying the entire equation on both sides by the LCM of all denominators",
+      "sourceCardId": "qe_r074_multiply_lcm_denominators",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r075_clear_decimals_power_10",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 75: Clear decimals with a power of 10",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 75: Clear decimals by multiplying the entire equation by the smallest suitable power of 10 (10, 100, 1000)",
+      "sourceCardId": "qe_r075_clear_decimals_power_10",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r076_nonzero_scaling_preserves_roots",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 76: Non-zero scaling preserves roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 76: Multiplying the whole equation by any non-zero number (k ≠ 0) does not alter its roots",
+      "sourceCardId": "qe_r076_nonzero_scaling_preserves_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r077_multiply_all_terms",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 77: Never scale only selected terms",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 77: Never multiply only selected terms by a clearing factor — every term on both sides must be multiplied",
+      "sourceCardId": "qe_r077_multiply_all_terms",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_r078_check_excluded_values",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 78: Check excluded values before clearing denominators",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 78: Check whether the original equation has excluded values (denominators = 0) before clearing denominators and discard any root matching them",
+      "sourceCardId": "qe_r078_check_excluded_values",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_01_sum_product",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 1: Sum and product of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0 (a ≠ 0), sum of roots S = −b/a and product of roots P = c/a",
+      "sourceCardId": "qe_s15_01_sum_product",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_02_discriminant",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 2: Discriminant",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Discriminant of ax² + bx + c = 0: D = b² − 4ac",
+      "sourceCardId": "qe_s15_02_discriminant",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_03_sum_squares",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 3: Sum of squares of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "α² + β² = S² − 2P",
+      "sourceCardId": "qe_s15_03_sum_squares",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_04_sum_cubes",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 4: Sum of cubes of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "medium",
+      "content": "α³ + β³ = S³ − 3PS",
+      "sourceCardId": "qe_s15_04_sum_cubes",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_05_diff_squares",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 5: Squared difference of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "(α − β)² = S² − 4P = D/a²",
+      "sourceCardId": "qe_s15_05_diff_squares",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_06_sum_reciprocals",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 6: Sum of reciprocals of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "1/α + 1/β = S/P = −b/c (for α, β ≠ 0)",
+      "sourceCardId": "qe_s15_06_sum_reciprocals",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_07_root_reconstruction",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 7: Reconstruct quadratic from roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Root reconstruction from sum S and product P: x² − Sx + P = 0",
+      "sourceCardId": "qe_s15_07_root_reconstruction",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_08_equal_roots",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 8: Condition for equal roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Equal roots (D = 0): b² = 4ac",
+      "sourceCardId": "qe_s15_08_equal_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_09_ratio_of_roots",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 9: Condition for roots in ratio m : n",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "medium",
+      "content": "Ratio of roots m : n ⇒ b² = \\frac{(m + n)²}{mn} ac",
+      "sourceCardId": "qe_s15_09_ratio_of_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_10_vertex",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 10: Vertex of quadratic",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Vertex of f(x) = ax² + bx + c: x = −b/(2a) with extreme value c − b²/(4a)",
+      "sourceCardId": "qe_s15_10_vertex",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s15_11_three_means",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 11: Three means identity",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Three means of positive roots: G² = AH (with A ≥ G ≥ H)",
+      "sourceCardId": "qe_s15_11_three_means",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_01_signs_without_d",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 1: Applying signs without checking D",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Applying signs without checking D → Correct: Check real roots first (D ≥ 0)",
+      "sourceCardId": "qe_s16_trap_01_signs_without_d",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_02_divide_by_a",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 2: Forgetting to divide by a",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Forgetting to divide by a → Correct: Use Vieta with a (α + β = −b/a, αβ = c/a)",
+      "sourceCardId": "qe_s16_trap_02_divide_by_a",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_03_sqrt_principal",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 3: Treating √a as ±",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Treating √a as ± → Correct: Principal root √a is non-negative (only x² = a gives ±√a)",
+      "sourceCardId": "qe_s16_trap_03_sqrt_principal",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_04_divide_by_variable",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 4: Dividing by a variable",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Dividing by variable → Correct: Check zero-root possibility before dividing",
+      "sourceCardId": "qe_s16_trap_04_divide_by_variable",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_05_distinct_roots_d",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 5: Using D ≥ 0 for distinct roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Using D ≥ 0 for distinct roots → Correct: Use strict inequality D > 0",
+      "sourceCardId": "qe_s16_trap_05_distinct_roots_d",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_06_ignore_a_zero",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 6: Ignoring a = 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Ignoring a = 0 → Correct: Verify quadratic validity (a ≠ 0) and handle a = 0 separately",
+      "sourceCardId": "qe_s16_trap_06_ignore_a_zero",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_07_compare_one_root",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 7: Comparing only one root",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Comparing only one root → Correct: Compare every possible pairing (x_i vs y_j)",
+      "sourceCardId": "qe_s16_trap_07_compare_one_root",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_08_revenue_vs_profit",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 8: Maximising revenue instead of profit",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Maximising revenue instead of profit → Correct: Maximise actual profit = (Selling price − Cost price) × Quantity",
+      "sourceCardId": "qe_s16_trap_08_revenue_vs_profit",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_trap_09_ignore_negative_roots",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 9: Ignoring negative roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Ignoring negative roots → Correct: Retain all valid real roots unless positive values are required",
+      "sourceCardId": "qe_s16_trap_09_ignore_negative_roots",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "qe_s16_golden_strategy",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Golden Strategy: Root property before full solving",
+      "type": "strategy",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Golden strategy: Identify the root property first (sum, product, discriminant, ratio, transformation, or comparison) and use the shortest relevant identity instead of solving the entire equation",
+      "sourceCardId": "qe_s16_golden_strategy",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    }
+  ],
+  "sourceCards": [
+    {
+      "id": "qe_s01_formula_standard_form",
+      "category": "qe_sec_01_standard_form",
+      "title": "Standard quadratic equation",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "ax² + bx + c = 0, where a ≠ 0"
+    },
+    {
+      "id": "qe_s01_rule_01_degree_two",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 1: Degree of quadratic",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "Highest power of the variable in a quadratic equation must be 2."
+    },
+    {
+      "id": "qe_s01_rule_02_coefficients",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 2: Coefficients a, b, c",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "In ax² + bx + c = 0, a = coefficient of x², b = coefficient of x, and c = constant."
+    },
+    {
+      "id": "qe_s01_rule_03_nonzero_a",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 3: Non-zero leading term",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "If a = 0, the equation ax² + bx + c = 0 is not quadratic."
+    },
+    {
+      "id": "qe_s01_rule_04_nonzero_scaling",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 4: Scaling invariance",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "Multiplying or dividing the entire equation by a non-zero constant does not change its roots."
+    },
+    {
+      "id": "qe_s01_rule_05_roots_definition",
+      "category": "qe_sec_01_standard_form",
+      "title": "Rule 5: Definition of roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "standard-form"
+      ],
+      "difficulty": "easy",
+      "content": "Roots are the values of x satisfying the equation ax² + bx + c = 0."
+    },
+    {
+      "id": "qe_s02_formula_quadratic",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Quadratic formula",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0 (a ≠ 0), x = (−b ± √(b² − 4ac)) / (2a)"
+    },
+    {
+      "id": "qe_s02_formula_discriminant",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant formula",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D = b² − 4ac for ax² + bx + c = 0"
+    },
+    {
+      "id": "qe_s02_table_d_gt_zero",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D > 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D > 0 ⇒ Two distinct real roots"
+    },
+    {
+      "id": "qe_s02_table_d_eq_zero",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D = 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D = 0 ⇒ Two equal real roots"
+    },
+    {
+      "id": "qe_s02_table_d_lt_zero",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D < 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "D < 0 ⇒ No real roots"
+    },
+    {
+      "id": "qe_s02_table_d_perfect_square",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D > 0 and perfect square",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "D > 0 and perfect square (integer coefficients) ⇒ Rational roots"
+    },
+    {
+      "id": "qe_s02_table_d_not_perfect_square",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Discriminant: D > 0 and non-square",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "D > 0 and not a perfect square (rational coefficients) ⇒ Irrational roots"
+    },
+    {
+      "id": "qe_s02_rule_06_discriminant_role",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 6: Role of discriminant",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "Discriminant D = b² − 4ac determines the nature of roots."
+    },
+    {
+      "id": "qe_s02_rule_07_equal_roots",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 7: Equal roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "easy",
+      "content": "Equal roots occur when b² = 4ac (D = 0)."
+    },
+    {
+      "id": "qe_s02_rule_08_distinct_real",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 8: Distinct real roots trap",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "For distinct real roots, always use D > 0, not D ≥ 0."
+    },
+    {
+      "id": "qe_s02_rule_09_rational_roots",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 9: Rational roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "For rational coefficients, a rational square discriminant gives rational roots."
+    },
+    {
+      "id": "qe_s02_rule_10_complex_conjugates",
+      "category": "qe_sec_02_quadratic_formula",
+      "title": "Rule 10: Negative discriminant roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "quadratic-formula"
+      ],
+      "difficulty": "medium",
+      "content": "A negative discriminant means complex conjugate roots when coefficients are real."
+    },
+    {
+      "id": "qe_s03_formula_vieta",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta's formulas (sum and product)",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0 with roots α, β: α + β = −b/a = S and αβ = c/a = P"
+    },
+    {
+      "id": "qe_s03_table_sum",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Sum of roots (α + β) = S = −b/a"
+    },
+    {
+      "id": "qe_s03_table_product",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Product of roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Product of roots (αβ) = P = c/a"
+    },
+    {
+      "id": "qe_s03_table_sum_squares",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of squares",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Sum of squares: α² + β² = S² − 2P"
+    },
+    {
+      "id": "qe_s03_table_diff_squared",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Difference squared",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Difference squared: (α − β)² = S² − 4P"
+    },
+    {
+      "id": "qe_s03_table_sum_cubes",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of cubes",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Sum of cubes: α³ + β³ = S³ − 3PS"
+    },
+    {
+      "id": "qe_s03_table_diff_cubes",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Difference of cubes",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Difference of cubes: α³ − β³ = (α − β)(S² − P)"
+    },
+    {
+      "id": "qe_s03_table_recip_sum",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Reciprocal sum",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Reciprocal sum: 1/α + 1/β = S/P"
+    },
+    {
+      "id": "qe_s03_table_recip_product",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Reciprocal product",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Reciprocal product: 1/(αβ) = 1/P"
+    },
+    {
+      "id": "qe_s03_table_sum_fourth_powers",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: Sum of fourth powers",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "hard",
+      "content": "Sum of fourth powers: α⁴ + β⁴ = S⁴ − 4S²P + 2P²"
+    },
+    {
+      "id": "qe_s03_table_mixed_cubic",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Vieta expression: α²β + αβ²",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Mixed symmetric sum: α²β + αβ² = PS"
+    },
+    {
+      "id": "qe_s03_rule_11_divide_leading",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 11: Divide by leading coefficient",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "Always divide by the leading coefficient a before applying Vieta's formulas."
+    },
+    {
+      "id": "qe_s03_rule_12_symmetric_sp",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 12: Symmetric expressions in S and P",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "Symmetric expressions in α and β can generally be expressed using S and P."
+    },
+    {
+      "id": "qe_s03_rule_13_sum_square_identity",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 13: Square of root sum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "(α + β)² = α² + β² + 2αβ."
+    },
+    {
+      "id": "qe_s03_rule_14_diff_square_identity",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 14: Square of root difference",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "easy",
+      "content": "(α − β)² = α² + β² − 2αβ."
+    },
+    {
+      "id": "qe_s03_rule_15_sum_cubes_identity",
+      "category": "qe_sec_03_vietas_formulas",
+      "title": "Rule 15: Sum of cubes identity",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "vietas-formulas"
+      ],
+      "difficulty": "medium",
+      "content": "α³ + β³ = S³ − 3PS."
+    },
+    {
+      "id": "qe_s04_table_opp_signs",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Negative product",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P < 0 and any Sum S ⇒ One positive root, one negative root"
+    },
+    {
+      "id": "qe_s04_table_both_pos",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Positive product, positive sum",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P > 0 and Sum S > 0 ⇒ Both roots positive"
+    },
+    {
+      "id": "qe_s04_table_both_neg",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Positive product, negative sum",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P > 0 and Sum S < 0 ⇒ Both roots negative"
+    },
+    {
+      "id": "qe_s04_table_zero_prod",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Root signs: Zero product",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "For real roots: Product P = 0 and any Sum S ⇒ At least one root is zero"
+    },
+    {
+      "id": "qe_s04_rule_16_neg_product",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 16: Negative product sign rule",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Negative product always indicates opposite-sign roots."
+    },
+    {
+      "id": "qe_s04_rule_17_pos_product",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 17: Positive product sign rule",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Positive product means both real roots have the same sign."
+    },
+    {
+      "id": "qe_s04_rule_18_sum_determines_sign",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 18: Sum determines same-sign direction",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Sum determines whether same-sign real roots are both positive or both negative."
+    },
+    {
+      "id": "qe_s04_rule_19_zero_product",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 19: Zero product sign rule",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "easy",
+      "content": "Zero product means at least one root is zero."
+    },
+    {
+      "id": "qe_s04_rule_20_check_real_first",
+      "category": "qe_sec_04_root_sign_rules",
+      "title": "Rule 20: Verify real roots first",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-sign-rules"
+      ],
+      "difficulty": "medium",
+      "content": "Always establish real-root existence (D ≥ 0) before applying sign rules."
+    },
+    {
+      "id": "qe_s05_rule_21_square_pos",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 21: Squaring positive inequalities",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "easy",
+      "content": "For positive numbers, squaring both sides preserves inequality: a > b > 0 ⇒ a² > b²."
+    },
+    {
+      "id": "qe_s05_rule_22_positive_surds",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 22: Comparing positive surds",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "For positive surds: a√m > b√n ⇔ a²m > b²n."
+    },
+    {
+      "id": "qe_s05_rule_23_cross_multiply",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 23: Fraction cross-multiplication",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "For fractions, cross-multiply only after checking denominator signs."
+    },
+    {
+      "id": "qe_s05_rule_24_non_monic_divide",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 24: Non-monic factor roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "For non-monic equations, divide factor roots by the leading coefficient a."
+    },
+    {
+      "id": "qe_s05_rule_25_compare_all_pairs",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 25: Pairwise root comparison",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "easy",
+      "content": "To compare roots of two equations, compare all possible root combinations."
+    },
+    {
+      "id": "qe_s05_rule_26_overlapping_sets",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 26: Overlapping root sets",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "medium",
+      "content": "If one equation has roots {2, 8} and another has {3, 7}, no unique ordering exists because the sets overlap in ordering."
+    },
+    {
+      "id": "qe_s05_rule_27_check_equality",
+      "category": "qe_sec_05_root_comparison",
+      "title": "Rule 27: Boundary equality check",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "root-comparison"
+      ],
+      "difficulty": "easy",
+      "content": "Equality between roots must be considered when selecting ≥ or ≤."
+    },
+    {
+      "id": "qe_s06_method_monic_factor",
+      "category": "qe_sec_06_factorisation",
+      "title": "Factoring monic quadratic x² + bx + c = 0",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "For x² + bx + c = 0, find two numbers m and n with m + n = b and mn = c, then (x + m)(x + n) = 0"
+    },
+    {
+      "id": "qe_s06_rule_28_pos_prod_pos_sum",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 28: Factor signs for P > 0, S > 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "Positive product and positive sum ⇒ both factors are positive."
+    },
+    {
+      "id": "qe_s06_rule_29_pos_prod_neg_sum",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 29: Factor signs for P > 0, S < 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "Positive product and negative sum ⇒ both factors are negative."
+    },
+    {
+      "id": "qe_s06_rule_30_neg_prod",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 30: Factor signs for P < 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "Negative product ⇒ factors have opposite signs."
+    },
+    {
+      "id": "qe_s06_rule_31_split_middle_term",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 31: Splitting the middle term",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0, split the middle term using two numbers whose product is ac and sum is b."
+    },
+    {
+      "id": "qe_s06_rule_32_perfect_square_d",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 32: Integer factorisation test",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "medium",
+      "content": "If discriminant is a perfect square, integer factorisation may be possible for integer coefficients."
+    },
+    {
+      "id": "qe_s06_rule_33_powers_of_two",
+      "category": "qe_sec_06_factorisation",
+      "title": "Rule 33: Large even product, odd sum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "factorisation"
+      ],
+      "difficulty": "hard",
+      "content": "For large even products and odd sums, group all powers of 2 into one factor."
+    },
+    {
+      "id": "qe_s07_rule_34_equal_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 34: Equal roots value",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are equal: α = β = −b/(2a)."
+    },
+    {
+      "id": "qe_s07_rule_35_opposite_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 35: Opposite roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are opposites: α + β = 0 ⇒ b = 0."
+    },
+    {
+      "id": "qe_s07_rule_36_one_root_zero",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 36: One root equals zero",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If one root is zero: c = 0."
+    },
+    {
+      "id": "qe_s07_rule_37_one_root_one",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 37: One root equals 1",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If one root is 1: a + b + c = 0."
+    },
+    {
+      "id": "qe_s07_rule_38_one_root_minus_one",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 38: One root equals −1",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If one root is −1: a − b + c = 0."
+    },
+    {
+      "id": "qe_s07_rule_39_reciprocal_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 39: Reciprocal roots condition",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are reciprocals: αβ = 1 ⇒ a = c."
+    },
+    {
+      "id": "qe_s07_rule_40_ratio_roots",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 40: Roots in ratio m:n",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "medium",
+      "content": "If roots are in ratio m:n: b² = ((m + n)² / (mn)) ac."
+    },
+    {
+      "id": "qe_s07_rule_41_equal_mag_opp_sign",
+      "category": "qe_sec_07_special_identities",
+      "title": "Rule 41: Equal magnitude, opposite sign",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "special-identities"
+      ],
+      "difficulty": "easy",
+      "content": "If roots are equal in magnitude but opposite in sign, sum is zero (b = 0) and product is negative (c/a < 0)."
+    },
+    {
+      "id": "qe_s08_table_shift_plus_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: α + k, β + k",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots α + k, β + k → New sum = S + 2k, New product = P + kS + k²"
+    },
+    {
+      "id": "qe_s08_table_shift_minus_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: α − k, β − k",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots α − k, β − k → New sum = S − 2k, New product = P − kS + k²"
+    },
+    {
+      "id": "qe_s08_table_scale_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: kα, kβ",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "easy",
+      "content": "New roots kα, kβ → New sum = kS, New product = k²P"
+    },
+    {
+      "id": "qe_s08_table_divide_k",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: α/k, β/k",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots α/k, β/k → New sum = S/k, New product = P/k²"
+    },
+    {
+      "id": "qe_s08_table_negate",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: −α, −β",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "easy",
+      "content": "New roots −α, −β → New sum = −S, New product = P"
+    },
+    {
+      "id": "qe_s08_table_reciprocal",
+      "category": "qe_sec_08_transformations",
+      "title": "Root transformation: 1/α, 1/β",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "medium",
+      "content": "New roots 1/α, 1/β → New sum = S/P, New product = 1/P"
+    },
+    {
+      "id": "qe_s08_rule_42_form_new_equation",
+      "category": "qe_sec_08_transformations",
+      "title": "Rule 42: Equation from new sum and product",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "easy",
+      "content": "To form an equation with new roots, use x² − (new sum)x + (new product) = 0."
+    },
+    {
+      "id": "qe_s08_rule_43_linear_transform",
+      "category": "qe_sec_08_transformations",
+      "title": "Rule 43: Linear root transformation substitution",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "transformations"
+      ],
+      "difficulty": "hard",
+      "content": "If new roots are kα − m and kβ − m, substitute x = (t + m)/k into the original equation."
+    },
+    {
+      "id": "qe_r044_subtract_monic",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 44: Eliminate x² between monic quadratics",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 44: Subtract two monic quadratic equations (x² + b_{1}x + c_1 = 0 and x² + b_{2}x + c_2 = 0) to eliminate x²"
+    },
+    {
+      "id": "qe_r045_linear_common_root",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 45: Find common root from linear difference",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 45: After eliminating x², the resulting linear equation (b_1 − b_2)x + (c_1 − c_2) = 0 can reveal the common root x = −(c_1 − c_2)/(b_1 − b_2) when b_1 ≠ b_2"
+    },
+    {
+      "id": "qe_r046_identical_both_roots",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 46: Identical equations share both roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 46: If both quadratic equations become identical (a_1/a_2 = b_1/b_2 = c_1/c_2), they share both roots"
+    },
+    {
+      "id": "qe_r047_check_leading_coeff",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 47: Check leading coefficient for zero",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 47: Always check whether a parameter makes the leading coefficient a = 0 (turning the equation linear instead of quadratic)"
+    },
+    {
+      "id": "qe_r048_verify_common_root_count",
+      "category": "qe_sec_09_common_root",
+      "title": "Rule 48: Verify whether one or two roots are shared",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "common-root"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 48: Do not assume two equations have only one common root without verifying whether both equations are proportional or substituting the candidate root back"
+    },
+    {
+      "id": "qe_r049_integer_roots_discriminant",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 49: Discriminant for integer roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 49: For integer roots (with integer coefficients), the discriminant D = b² − 4ac must be a non-negative perfect square (D ≥ 0 and D = k²)"
+    },
+    {
+      "id": "qe_r050_distinct_integer_roots_d",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 50: Discriminant for distinct integer roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 50: For distinct integer roots, the discriminant D = b² − 4ac must be a strictly positive perfect square (D > 0 and D = k²)"
+    },
+    {
+      "id": "qe_r051_product_odd_primes",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 51: Product of two distinct odd primes",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 51: The product of two distinct odd primes is always odd (so an even product of primes implies one prime is 2)"
+    },
+    {
+      "id": "qe_r052_sum_odd_primes",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 52: Sum of two distinct odd primes",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 52: The sum of two distinct odd primes is always even (so an odd sum of two primes implies one prime is 2)"
+    },
+    {
+      "id": "qe_r053_one_not_prime",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 53: 1 is not a prime number",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 53: The number 1 is not prime (2 is the smallest prime and the only even prime)"
+    },
+    {
+      "id": "qe_r054_unique_prime_factorisation",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 54: Unique prime factorisation",
+      "type": "concept",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 54: Prime factorisation of any integer greater than 1 is unique apart from ordering"
+    },
+    {
+      "id": "qe_r055_number_of_divisors",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 55: Number of positive divisors",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 55: Number of positive divisors of N = p^a q^b r^c (distinct primes p, q, r) is (a + 1)(b + 1)(c + 1)"
+    },
+    {
+      "id": "qe_r056_opposite_sign_integer_roots",
+      "category": "qe_sec_10_prime_integer_roots",
+      "title": "Rule 56: Integer roots of x² − mx − N = 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "prime-integer-roots"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 56: For x² − mx − N = 0 (N > 0), integer roots have opposite signs and their absolute values multiply to N"
+    },
+    {
+      "id": "qe_s11_am_formula",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Arithmetic Mean (AM) of positive roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "For positive roots α and β, the Arithmetic Mean is A = (α + β)/2"
+    },
+    {
+      "id": "qe_s11_gm_formula",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Geometric Mean (GM) of positive roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "For positive roots α and β, the Geometric Mean is G = √(αβ)"
+    },
+    {
+      "id": "qe_s11_hm_formula",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Harmonic Mean (HM) of positive roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "For positive roots α and β, the Harmonic Mean is H = 2αβ/(α + β)"
+    },
+    {
+      "id": "qe_r057_gm_squared_ah",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 57: Relation between AM, GM, and HM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 57: For positive roots, the three means satisfy G² = AH"
+    },
+    {
+      "id": "qe_r058_am_gm_hm_inequality",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 58: AM ≥ GM ≥ HM inequality",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 58: For positive roots α and β, A ≥ G ≥ H always holds (with equality if and only if α = β)"
+    },
+    {
+      "id": "qe_r059_sum_roots_2a",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 59: Sum of roots in terms of AM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 59: Sum of roots α + β = 2A, where A is the arithmetic mean of the roots"
+    },
+    {
+      "id": "qe_r060_product_roots_g2",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 60: Product of roots in terms of GM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 60: Product of positive roots αβ = G², where G is the geometric mean of the roots"
+    },
+    {
+      "id": "qe_r061_reconstruct_from_am_gm",
+      "category": "qe_sec_11_am_gm_hm",
+      "title": "Rule 61: Reconstruct quadratic from AM and GM",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "am-gm-hm"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 61: Given the AM (A) and GM (G) of positive roots, the quadratic can be reconstructed directly as x² − 2Ax + G² = 0"
+    },
+    {
+      "id": "qe_s12_vertex_x",
+      "category": "qe_sec_12_max_min",
+      "title": "Vertex x-coordinate of a quadratic",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "For f(x) = ax² + bx + c (a ≠ 0), the vertex lies at x = −b/(2a)"
+    },
+    {
+      "id": "qe_s12_extreme_value",
+      "category": "qe_sec_12_max_min",
+      "title": "Extreme value of a quadratic",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "medium",
+      "content": "For f(x) = ax² + bx + c (a ≠ 0), the extreme value at the vertex is f_{extreme} = c − b²/(4a) = −D/(4a)"
+    },
+    {
+      "id": "qe_r062_a_pos_minimum",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 62: Upward parabola has a minimum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 62: For f(x) = ax² + bx + c, a > 0 ⇒ the quadratic attains a minimum value c − b²/(4a) at x = −b/(2a)"
+    },
+    {
+      "id": "qe_r063_a_neg_maximum",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 63: Downward parabola has a maximum",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 63: For f(x) = ax² + bx + c, a < 0 ⇒ the quadratic attains a maximum value c − b²/(4a) at x = −b/(2a)"
+    },
+    {
+      "id": "qe_r064_vertex_midway_roots",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 64: Vertex lies midway between real roots",
+      "type": "concept",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 64: The vertex of f(x) = ax² + bx + c lies exactly midway between the two roots when the roots are real"
+    },
+    {
+      "id": "qe_r065_vertex_midpoint_formula",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 65: Vertex from sum of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 65: If the roots of ax² + bx + c = 0 are r_1 and r_2, the vertex x-coordinate is x = (r_1 + r_2)/2"
+    },
+    {
+      "id": "qe_r066_maximize_profit_not_revenue",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 66: Maximize profit, not revenue",
+      "type": "strategy",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 66: In profit optimization problems, maximize total profit rather than revenue"
+    },
+    {
+      "id": "qe_r067_profit_formula",
+      "category": "qe_sec_12_max_min",
+      "title": "Rule 67: Profit formula in quadratic problems",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "max-min"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 67: Profit = (Selling price − Cost price) × Quantity"
+    },
+    {
+      "id": "qe_r068_square_equation_roots",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 68: Solving x² = a for a > 0",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 68: The equation x² = a gives two real roots x = ±√a for a > 0"
+    },
+    {
+      "id": "qe_r069_principal_square_root",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 69: Principal square root √a is non-negative",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 69: For a ≥ 0, √a denotes only the principal non-negative square root (√a ≥ 0)"
+    },
+    {
+      "id": "qe_r070_cube_equation_one_real_root",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 70: Real root of x³ = a",
+      "type": "fact",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 70: For any real number a, x³ = a has exactly one real root (x = a^{1/3})"
+    },
+    {
+      "id": "qe_r071_even_powers_opposite_roots",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 71: Even powers yield two opposite real roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 71: Even powers (x^{2n} = a with a > 0) produce two opposite real roots ±a^{1/(2n)}"
+    },
+    {
+      "id": "qe_r072_odd_powers_preserve_sign",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 72: Odd powers preserve sign",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 72: Odd powers (x^{2n+1} = a) preserve the sign of a (positive if a > 0, negative if a < 0)"
+    },
+    {
+      "id": "qe_r073_no_divide_by_variable",
+      "category": "qe_sec_13_radical_power",
+      "title": "Rule 73: Do not divide by a variable blindly",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "radical-power"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 73: Never divide an equation by a variable without first checking whether zero is a root"
+    },
+    {
+      "id": "qe_r074_multiply_lcm_denominators",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 74: Clear fractions with LCM of denominators",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 74: Clear fractions by multiplying the entire equation on both sides by the LCM of all denominators"
+    },
+    {
+      "id": "qe_r075_clear_decimals_power_10",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 75: Clear decimals with a power of 10",
+      "type": "method",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 75: Clear decimals by multiplying the entire equation by the smallest suitable power of 10 (10, 100, 1000)"
+    },
+    {
+      "id": "qe_r076_nonzero_scaling_preserves_roots",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 76: Non-zero scaling preserves roots",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 76: Multiplying the whole equation by any non-zero number (k ≠ 0) does not alter its roots"
+    },
+    {
+      "id": "qe_r077_multiply_all_terms",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 77: Never scale only selected terms",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "easy",
+      "content": "Rule 77: Never multiply only selected terms by a clearing factor — every term on both sides must be multiplied"
+    },
+    {
+      "id": "qe_r078_check_excluded_values",
+      "category": "qe_sec_14_fraction_decimal",
+      "title": "Rule 78: Check excluded values before clearing denominators",
+      "type": "rule",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "fraction-decimal"
+      ],
+      "difficulty": "medium",
+      "content": "Rule 78: Check whether the original equation has excluded values (denominators = 0) before clearing denominators and discard any root matching them"
+    },
+    {
+      "id": "qe_s15_01_sum_product",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 1: Sum and product of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "For ax² + bx + c = 0 (a ≠ 0), sum of roots S = −b/a and product of roots P = c/a"
+    },
+    {
+      "id": "qe_s15_02_discriminant",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 2: Discriminant",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Discriminant of ax² + bx + c = 0: D = b² − 4ac"
+    },
+    {
+      "id": "qe_s15_03_sum_squares",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 3: Sum of squares of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "α² + β² = S² − 2P"
+    },
+    {
+      "id": "qe_s15_04_sum_cubes",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 4: Sum of cubes of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "medium",
+      "content": "α³ + β³ = S³ − 3PS"
+    },
+    {
+      "id": "qe_s15_05_diff_squares",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 5: Squared difference of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "(α − β)² = S² − 4P = D/a²"
+    },
+    {
+      "id": "qe_s15_06_sum_reciprocals",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 6: Sum of reciprocals of roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "1/α + 1/β = S/P = −b/c (for α, β ≠ 0)"
+    },
+    {
+      "id": "qe_s15_07_root_reconstruction",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 7: Reconstruct quadratic from roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Root reconstruction from sum S and product P: x² − Sx + P = 0"
+    },
+    {
+      "id": "qe_s15_08_equal_roots",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 8: Condition for equal roots",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Equal roots (D = 0): b² = 4ac"
+    },
+    {
+      "id": "qe_s15_09_ratio_of_roots",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 9: Condition for roots in ratio m : n",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "medium",
+      "content": "Ratio of roots m : n ⇒ b² = \\frac{(m + n)²}{mn} ac"
+    },
+    {
+      "id": "qe_s15_10_vertex",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 10: Vertex of quadratic",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Vertex of f(x) = ax² + bx + c: x = −b/(2a) with extreme value c − b²/(4a)"
+    },
+    {
+      "id": "qe_s15_11_three_means",
+      "category": "qe_sec_15_formula_sheet",
+      "title": "Formula 11: Three means identity",
+      "type": "formula",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "formula-sheet"
+      ],
+      "difficulty": "easy",
+      "content": "Three means of positive roots: G² = AH (with A ≥ G ≥ H)"
+    },
+    {
+      "id": "qe_s16_trap_01_signs_without_d",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 1: Applying signs without checking D",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Applying signs without checking D → Correct: Check real roots first (D ≥ 0)"
+    },
+    {
+      "id": "qe_s16_trap_02_divide_by_a",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 2: Forgetting to divide by a",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Forgetting to divide by a → Correct: Use Vieta with a (α + β = −b/a, αβ = c/a)"
+    },
+    {
+      "id": "qe_s16_trap_03_sqrt_principal",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 3: Treating √a as ±",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Treating √a as ± → Correct: Principal root √a is non-negative (only x² = a gives ±√a)"
+    },
+    {
+      "id": "qe_s16_trap_04_divide_by_variable",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 4: Dividing by a variable",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Dividing by variable → Correct: Check zero-root possibility before dividing"
+    },
+    {
+      "id": "qe_s16_trap_05_distinct_roots_d",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 5: Using D ≥ 0 for distinct roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Using D ≥ 0 for distinct roots → Correct: Use strict inequality D > 0"
+    },
+    {
+      "id": "qe_s16_trap_06_ignore_a_zero",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 6: Ignoring a = 0",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Ignoring a = 0 → Correct: Verify quadratic validity (a ≠ 0) and handle a = 0 separately"
+    },
+    {
+      "id": "qe_s16_trap_07_compare_one_root",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 7: Comparing only one root",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Comparing only one root → Correct: Compare every possible pairing (x_i vs y_j)"
+    },
+    {
+      "id": "qe_s16_trap_08_revenue_vs_profit",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 8: Maximising revenue instead of profit",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "medium",
+      "content": "Incorrect: Maximising revenue instead of profit → Correct: Maximise actual profit = (Selling price − Cost price) × Quantity"
+    },
+    {
+      "id": "qe_s16_trap_09_ignore_negative_roots",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Exam Trap 9: Ignoring negative roots",
+      "type": "table",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Incorrect: Ignoring negative roots → Correct: Retain all valid real roots unless positive values are required"
+    },
+    {
+      "id": "qe_s16_golden_strategy",
+      "category": "qe_sec_16_exam_traps",
+      "title": "Golden Strategy: Root property before full solving",
+      "type": "strategy",
+      "source": "Quadratic Equations – Complete Atomic Notes",
+      "tags": [
+        "quant",
+        "quadratic-equations",
+        "exam-traps"
+      ],
+      "difficulty": "easy",
+      "content": "Golden strategy: Identify the root property first (sum, product, discriminant, ratio, transformation, or comparison) and use the shortest relevant identity instead of solving the entire equation"
+    }
+  ]
+}
