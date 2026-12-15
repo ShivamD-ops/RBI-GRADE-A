@@ -23,6 +23,1715 @@
       "category": "cat_international_awards",
       "title": "Nobel Prize categories",
       "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "Alfred Nobel's 1895 will funded the prizes;",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_nobel_prize_categories__atom_002",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "first awarded in 1901.",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_nobel_prize_categories__atom_003",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "Physics and Chemistry are awarded by the Royal Swedish Academy of Sciences;",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_nobel_prize_categories__atom_004",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "Physiology or Medicine by the Karolinska Institute;",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_nobel_prize_categories__atom_005",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "Literature by the Swedish Academy;",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_nobel_prize_categories__atom_006",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "Peace by the Norwegian Nobel Committee.",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_nobel_prize_categories__atom_007",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
+      "tags": [
+        "Nobel Prize",
+        "categories"
+      ],
+      "content": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel was established in 1968 and first awarded in 1969 by the Royal Swedish Academy of Sciences.",
+      "sourceCardId": "card_awards_sports_nobel_prize_categories",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 7
+    },
+    {
+      "id": "card_awards_sports_pulitzer_prize",
+      "category": "cat_international_awards",
+      "title": "Pulitzer Prize",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Pulitzer",
+        "journalism",
+        "literature"
+      ],
+      "content": "Established through Joseph Pulitzer's 1904 will and awarded since 1917.",
+      "sourceCardId": "card_awards_sports_pulitzer_prize",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_pulitzer_prize__atom_002",
+      "category": "cat_international_awards",
+      "title": "Pulitzer Prize",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Pulitzer",
+        "journalism",
+        "literature"
+      ],
+      "content": "Columbia University administers the prizes, which recognize journalism, literature and music.",
+      "sourceCardId": "card_awards_sports_pulitzer_prize",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_academy_awards_oscars",
+      "category": "cat_international_awards",
+      "title": "Academy Awards (Oscars)",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Oscars",
+        "film"
+      ],
+      "content": "The Academy of Motion Picture Arts and Sciences presents the Oscars annually for cinematic achievement.",
+      "sourceCardId": "card_awards_sports_academy_awards_oscars",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_academy_awards_oscars__atom_002",
+      "category": "cat_international_awards",
+      "title": "Academy Awards (Oscars)",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Oscars",
+        "film"
+      ],
+      "content": "The source identifies Dolby Theatre in Los Angeles as the fixed venue since 2002.",
+      "sourceCardId": "card_awards_sports_academy_awards_oscars",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_academy_awards_oscars__atom_003",
+      "category": "cat_international_awards",
+      "title": "Academy Awards (Oscars)",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Oscars",
+        "film"
+      ],
+      "content": "Its “big five” categories are Best Picture, Best Director, Best Actor in a Leading Role, Best Actress in a Leading Role, and Best Screenplay (Original and Adapted).",
+      "sourceCardId": "card_awards_sports_academy_awards_oscars",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_academy_awards_oscars__atom_004",
+      "category": "cat_international_awards",
+      "title": "Academy Awards (Oscars)",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 2",
+      "tags": [
+        "Oscars",
+        "film"
+      ],
+      "content": "The Best International Feature Film category recognizes full-length non-English films.",
+      "sourceCardId": "card_awards_sports_academy_awards_oscars",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "The source lists: Bhanu Athaiya, Best Costume Design for Gandhi (1983);",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_002",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "Satyajit Ray, Honorary Academy Award (1992);",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_003",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "A.",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_004",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "R.",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_005",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "Rahman, Best Original Score for Slumdog Millionaire (2009), and with Gulzar, Best Original Song for “Jai Ho”;",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_006",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "Resul Pookutty, Best Sound Mixing for Slumdog Millionaire (2009);",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_007",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "M.",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_008",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "M.",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_009",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "Keeravaani and Chandrabose, Best Original Song for “Naatu Naatu” (RRR, 2023);",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_010",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "Kartiki Gonsalves and Guneet Monga, Documentary Short Film for The Elephant Whisperers (2023);",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_indian_oscar_winners_listed_in_the_source__atom_011",
+      "category": "cat_international_awards",
+      "title": "Indian Oscar winners listed in the source",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 2-3",
+      "tags": [
+        "Oscars",
+        "Indian winners"
+      ],
+      "content": "Alexandre Singh, Best Live Action Short Film for Two People Exchanging Saliva (2026).",
+      "sourceCardId": "card_awards_sports_indian_oscar_winners_listed_in_the_source",
+      "atomField": "content",
+      "atomIndex": 11,
+      "atomCount": 11
+    },
+    {
+      "id": "card_awards_sports_kalinga_prize_for_science_communication",
+      "category": "cat_international_awards",
+      "title": "Kalinga Prize for science communication",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Kalinga Prize",
+        "science communication"
+      ],
+      "content": "Created by UNESCO following an initiative and donation from Biju Patnaik, founder-president of the Kalinga Foundation Trust.",
+      "sourceCardId": "card_awards_sports_kalinga_prize_for_science_communication",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_kalinga_prize_for_science_communication__atom_002",
+      "category": "cat_international_awards",
+      "title": "Kalinga Prize for science communication",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Kalinga Prize",
+        "science communication"
+      ],
+      "content": "Established in 1951 and presented biennially, it rewards people who make science understandable to the public.",
+      "sourceCardId": "card_awards_sports_kalinga_prize_for_science_communication",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_kalinga_prize_for_science_communication__atom_003",
+      "category": "cat_international_awards",
+      "title": "Kalinga Prize for science communication",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Kalinga Prize",
+        "science communication"
+      ],
+      "content": "The source lists science communication and popularization roles such as writers, educators, journalists and broadcasters rather than laboratory research.",
+      "sourceCardId": "card_awards_sports_kalinga_prize_for_science_communication",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_booker_prize",
+      "category": "cat_international_awards",
+      "title": "Booker Prize",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Booker Prize",
+        "fiction"
+      ],
+      "content": "Founded in the UK in 1969 by the Booker Prize Foundation.",
+      "sourceCardId": "card_awards_sports_booker_prize",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_booker_prize__atom_002",
+      "category": "cat_international_awards",
+      "title": "Booker Prize",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 3",
+      "tags": [
+        "Booker Prize",
+        "fiction"
+      ],
+      "content": "It is awarded annually to a single work of fiction originally written in English and published in the UK or Ireland.",
+      "sourceCardId": "card_awards_sports_booker_prize",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_international_booker_prize",
+      "category": "cat_international_awards",
+      "title": "International Booker Prize",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "International Booker",
+        "translated fiction"
+      ],
+      "content": "Established in 2005 and changed to its current annual format in 2016.",
+      "sourceCardId": "card_awards_sports_international_booker_prize",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_international_booker_prize__atom_002",
+      "category": "cat_international_awards",
+      "title": "International Booker Prize",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "International Booker",
+        "translated fiction"
+      ],
+      "content": "It rewards fiction translated into English and published in the UK and/or Ireland;",
+      "sourceCardId": "card_awards_sports_international_booker_prize",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_international_booker_prize__atom_003",
+      "category": "cat_international_awards",
+      "title": "International Booker Prize",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "International Booker",
+        "translated fiction"
+      ],
+      "content": "the prize money is split equally between author and translator.",
+      "sourceCardId": "card_awards_sports_international_booker_prize",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_international_booker_prize__atom_004",
+      "category": "cat_international_awards",
+      "title": "International Booker Prize",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "International Booker",
+        "translated fiction"
+      ],
+      "content": "The regular Booker Prize recognizes fiction originally written in English.",
+      "sourceCardId": "card_awards_sports_international_booker_prize",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_grammy_award",
+      "category": "cat_international_awards",
+      "title": "Grammy Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Grammy",
+        "music"
+      ],
+      "content": "The Recording Academy (originally the National Academy of Recording Arts and Sciences) established the Grammys in 1958.",
+      "sourceCardId": "card_awards_sports_grammy_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_grammy_award__atom_002",
+      "category": "cat_international_awards",
+      "title": "Grammy Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Grammy",
+        "music"
+      ],
+      "content": "They are awarded annually for achievement in music and recording, including singers, songwriters, musicians, producers and audio engineers.",
+      "sourceCardId": "card_awards_sports_grammy_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_ramon_magsaysay_award",
+      "category": "cat_international_awards",
+      "title": "Ramon Magsaysay Award",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Ramon Magsaysay",
+        "Asia"
+      ],
+      "content": "Established in 1957 by the Rockefeller Brothers Fund and the Philippine government;",
+      "sourceCardId": "card_awards_sports_ramon_magsaysay_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_ramon_magsaysay_award__atom_002",
+      "category": "cat_international_awards",
+      "title": "Ramon Magsaysay Award",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Ramon Magsaysay",
+        "Asia"
+      ],
+      "content": "first presented in 1958.",
+      "sourceCardId": "card_awards_sports_ramon_magsaysay_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_ramon_magsaysay_award__atom_003",
+      "category": "cat_international_awards",
+      "title": "Ramon Magsaysay Award",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Ramon Magsaysay",
+        "Asia"
+      ],
+      "content": "It recognizes selfless service to society in Asia and is often called the “Nobel Prize of Asia.” The source lists the original fields as government service, public service, community leadership, journalism, literature and creative communication arts, peace and international understanding, and emergent leadership;",
+      "sourceCardId": "card_awards_sports_ramon_magsaysay_award",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_ramon_magsaysay_award__atom_004",
+      "category": "cat_international_awards",
+      "title": "Ramon Magsaysay Award",
+      "type": "concept",
+      "source": "Awards_lyst1780574540660.pdf, Page 4",
+      "tags": [
+        "Ramon Magsaysay",
+        "Asia"
+      ],
+      "content": "since 2009 there are no fixed categories except Emergent Leadership for changemakers aged 40 or under.",
+      "sourceCardId": "card_awards_sports_ramon_magsaysay_award",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_bharat_ratna",
+      "category": "cat_indian_awards",
+      "title": "Bharat Ratna",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Bharat Ratna",
+        "India"
+      ],
+      "content": "Instituted by the Government of India in 1954 and announced annually on Republic Day.",
+      "sourceCardId": "card_awards_sports_bharat_ratna",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_bharat_ratna__atom_002",
+      "category": "cat_indian_awards",
+      "title": "Bharat Ratna",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Bharat Ratna",
+        "India"
+      ],
+      "content": "It recognizes exceptional service or performance of the highest order in any field.",
+      "sourceCardId": "card_awards_sports_bharat_ratna",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_bharat_ratna__atom_003",
+      "category": "cat_indian_awards",
+      "title": "Bharat Ratna",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Bharat Ratna",
+        "India"
+      ],
+      "content": "The Prime Minister recommends recipients to the President;",
+      "sourceCardId": "card_awards_sports_bharat_ratna",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_bharat_ratna__atom_004",
+      "category": "cat_indian_awards",
+      "title": "Bharat Ratna",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Bharat Ratna",
+        "India"
+      ],
+      "content": "no formal recommendation is required, and at most three awards may be given in a year.",
+      "sourceCardId": "card_awards_sports_bharat_ratna",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 4
+    },
+    {
+      "id": "card_awards_sports_padma_awards",
+      "category": "cat_indian_awards",
+      "title": "Padma Awards",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Padma Awards",
+        "India"
+      ],
+      "content": "The three Padma Awards were instituted in 1954 and are announced on Republic Day for service across fields: Padma Vibhushan for exceptional and distinguished service;",
+      "sourceCardId": "card_awards_sports_padma_awards",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_padma_awards__atom_002",
+      "category": "cat_indian_awards",
+      "title": "Padma Awards",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Padma Awards",
+        "India"
+      ],
+      "content": "Padma Bhushan for distinguished service of a high order;",
+      "sourceCardId": "card_awards_sports_padma_awards",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_padma_awards__atom_003",
+      "category": "cat_indian_awards",
+      "title": "Padma Awards",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Padma Awards",
+        "India"
+      ],
+      "content": "Padma Shri for distinguished service.",
+      "sourceCardId": "card_awards_sports_padma_awards",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_padma_awards__atom_004",
+      "category": "cat_indian_awards",
+      "title": "Padma Awards",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Padma Awards",
+        "India"
+      ],
+      "content": "The Padma Awards Committee is headed by the Cabinet Secretary and includes the Home Secretary, Secretary to the President and four to six eminent persons;",
+      "sourceCardId": "card_awards_sports_padma_awards",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_padma_awards__atom_005",
+      "category": "cat_indian_awards",
+      "title": "Padma Awards",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 5",
+      "tags": [
+        "Padma Awards",
+        "India"
+      ],
+      "content": "its recommendations go to the Prime Minister and President for approval.",
+      "sourceCardId": "card_awards_sports_padma_awards",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_dadasaheb_phalke_award",
+      "category": "cat_indian_awards",
+      "title": "Dadasaheb Phalke Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Pages 5-6",
+      "tags": [
+        "Dadasaheb Phalke",
+        "cinema"
+      ],
+      "content": "Established in 1969 by the Government of India and presented annually by the Directorate of Film Festivals under the Ministry of Information and Broadcasting.",
+      "sourceCardId": "card_awards_sports_dadasaheb_phalke_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_dadasaheb_phalke_award__atom_002",
+      "category": "cat_indian_awards",
+      "title": "Dadasaheb Phalke Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Pages 5-6",
+      "tags": [
+        "Dadasaheb Phalke",
+        "cinema"
+      ],
+      "content": "It is India's highest cinema award and recognizes lifetime contribution to Indian cinema.",
+      "sourceCardId": "card_awards_sports_dadasaheb_phalke_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_dadasaheb_phalke_award__atom_003",
+      "category": "cat_indian_awards",
+      "title": "Dadasaheb Phalke Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Pages 5-6",
+      "tags": [
+        "Dadasaheb Phalke",
+        "cinema"
+      ],
+      "content": "It commemorates Dadasaheb Phalke, director of India's first full-length feature film, Raja Harishchandra (1913).",
+      "sourceCardId": "card_awards_sports_dadasaheb_phalke_award",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_jnanpith_award",
+      "category": "cat_indian_awards",
+      "title": "Jnanpith Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Jnanpith",
+        "literature"
+      ],
+      "content": "Instituted in 1961 by Bharatiya Jnanpith to honor Indian authors' lifetime contributions to literature.",
+      "sourceCardId": "card_awards_sports_jnanpith_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_jnanpith_award__atom_002",
+      "category": "cat_indian_awards",
+      "title": "Jnanpith Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Jnanpith",
+        "literature"
+      ],
+      "content": "The source says it is limited to Indian citizens writing in English or one of the 22 languages in the Constitution's Eighth Schedule.",
+      "sourceCardId": "card_awards_sports_jnanpith_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "category": "cat_indian_awards",
+      "title": "Saraswati Samman and Vyasa Samman",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Saraswati Samman",
+        "Vyasa Samman"
+      ],
+      "content": "Both were established in 1991 by the K.",
+      "sourceCardId": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_saraswati_samman_and_vyasa_samman__atom_002",
+      "category": "cat_indian_awards",
+      "title": "Saraswati Samman and Vyasa Samman",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Saraswati Samman",
+        "Vyasa Samman"
+      ],
+      "content": "K.",
+      "sourceCardId": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_saraswati_samman_and_vyasa_samman__atom_003",
+      "category": "cat_indian_awards",
+      "title": "Saraswati Samman and Vyasa Samman",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Saraswati Samman",
+        "Vyasa Samman"
+      ],
+      "content": "Birla Foundation.",
+      "sourceCardId": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_saraswati_samman_and_vyasa_samman__atom_004",
+      "category": "cat_indian_awards",
+      "title": "Saraswati Samman and Vyasa Samman",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Saraswati Samman",
+        "Vyasa Samman"
+      ],
+      "content": "Saraswati Samman is awarded annually for outstanding prose or poetry by Indian citizens in any of the 22 Eighth Schedule languages, with the work published in the previous 10 years.",
+      "sourceCardId": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_saraswati_samman_and_vyasa_samman__atom_005",
+      "category": "cat_indian_awards",
+      "title": "Saraswati Samman and Vyasa Samman",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 6",
+      "tags": [
+        "Saraswati Samman",
+        "Vyasa Samman"
+      ],
+      "content": "Vyasa Samman recognizes outstanding Hindi literary works by Indian citizens published in the previous 10 years.",
+      "sourceCardId": "card_awards_sports_saraswati_samman_and_vyasa_samman",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_national_sports_awards_overview",
+      "category": "cat_national_sports_awards",
+      "title": "National Sports Awards: overview",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 6-7",
+      "tags": [
+        "National Sports Awards",
+        "India"
+      ],
+      "content": "The PDF says the Ministry of Youth Affairs and Sports confers six major National Sports Awards annually: Dronacharya Award, Arjuna Award, Maulana Abul Kalam Azad (MAKA) Trophy, Major Dhyan Chand Khel Ratna Award, Dhyan Chand Award for Lifetime Achievement, and Rashtriya Khel Protsahan Puruskar.",
+      "sourceCardId": "card_awards_sports_national_sports_awards_overview",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "card_awards_sports_dronacharya_award",
+      "category": "cat_national_sports_awards",
+      "title": "Dronacharya Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Dronacharya",
+        "coaching"
+      ],
+      "content": "Established in 1985 by the Government of India to honor outstanding sports coaches.",
+      "sourceCardId": "card_awards_sports_dronacharya_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_dronacharya_award__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "Dronacharya Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Dronacharya",
+        "coaching"
+      ],
+      "content": "The regular category recognizes performance over the last four years;",
+      "sourceCardId": "card_awards_sports_dronacharya_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_dronacharya_award__atom_003",
+      "category": "cat_national_sports_awards",
+      "title": "Dronacharya Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Dronacharya",
+        "coaching"
+      ],
+      "content": "the lifetime category recognizes dedication spanning 20 years or more.",
+      "sourceCardId": "card_awards_sports_dronacharya_award",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_major_dhyan_chand_khel_ratna_award",
+      "category": "cat_national_sports_awards",
+      "title": "Major Dhyan Chand Khel Ratna Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Khel Ratna",
+        "sports"
+      ],
+      "content": "Established in 1991 as the Rajiv Gandhi Khel Ratna Award and renamed in 2021.",
+      "sourceCardId": "card_awards_sports_major_dhyan_chand_khel_ratna_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_major_dhyan_chand_khel_ratna_award__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "Major Dhyan Chand Khel Ratna Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 7",
+      "tags": [
+        "Khel Ratna",
+        "sports"
+      ],
+      "content": "It recognizes a sportsperson's most spectacular performance over four years and is India's highest sporting honor, covering individual or team achievement at international levels.",
+      "sourceCardId": "card_awards_sports_major_dhyan_chand_khel_ratna_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_arjuna_award",
+      "category": "cat_national_sports_awards",
+      "title": "Arjuna Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Pages 7-8",
+      "tags": [
+        "Arjuna Award",
+        "sports"
+      ],
+      "content": "Established in 1961 to recognize athletes' performance, leadership, sportsmanship and discipline over four years.",
+      "sourceCardId": "card_awards_sports_arjuna_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_arjuna_award__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "Arjuna Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Pages 7-8",
+      "tags": [
+        "Arjuna Award",
+        "sports"
+      ],
+      "content": "The PDF describes it as India's second-highest sporting honor and lists Olympic, non-Olympic, indigenous and para-sports disciplines.",
+      "sourceCardId": "card_awards_sports_arjuna_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_maulana_abul_kalam_azad_trophy",
+      "category": "cat_national_sports_awards",
+      "title": "Maulana Abul Kalam Azad Trophy",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 8",
+      "tags": [
+        "MAKA Trophy",
+        "university sports"
+      ],
+      "content": "Established in 1956 as a rolling trophy for the university with the best overall performance in sports tournaments, promoting competitive sport among young people.",
+      "sourceCardId": "card_awards_sports_maulana_abul_kalam_azad_trophy",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "card_awards_sports_dhyan_chand_award_for_lifetime_achievement",
+      "category": "cat_national_sports_awards",
+      "title": "Dhyan Chand Award for Lifetime Achievement",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 8",
+      "tags": [
+        "Dhyan Chand Award",
+        "lifetime achievement"
+      ],
+      "content": "Established in 2002 to honor lifetime contributions to sports development, including continued promotion of sport after retirement.",
+      "sourceCardId": "card_awards_sports_dhyan_chand_award_for_lifetime_achievement",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_dhyan_chand_award_for_lifetime_achievement__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "Dhyan Chand Award for Lifetime Achievement",
+      "type": "comparison",
+      "source": "Awards_lyst1780574540660.pdf, Page 8",
+      "tags": [
+        "Dhyan Chand Award",
+        "lifetime achievement"
+      ],
+      "content": "The source distinguishes its whole-career and post-retirement focus from the Khel Ratna's four-year performance window.",
+      "sourceCardId": "card_awards_sports_dhyan_chand_award_for_lifetime_achievement",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "category": "cat_national_sports_awards",
+      "title": "Rashtriya Khel Protsahan Puruskar",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 8-9",
+      "tags": [
+        "sports promotion",
+        "India"
+      ],
+      "content": "Established in 2009 to recognize companies, sports boards and individuals promoting sport.",
+      "sourceCardId": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_rashtriya_khel_protsahan_puruskar__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "Rashtriya Khel Protsahan Puruskar",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 8-9",
+      "tags": [
+        "sports promotion",
+        "India"
+      ],
+      "content": "The four categories in the source are: identification and nurturing of young talent;",
+      "sourceCardId": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_rashtriya_khel_protsahan_puruskar__atom_003",
+      "category": "cat_national_sports_awards",
+      "title": "Rashtriya Khel Protsahan Puruskar",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 8-9",
+      "tags": [
+        "sports promotion",
+        "India"
+      ],
+      "content": "sports encouragement through CSR;",
+      "sourceCardId": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_rashtriya_khel_protsahan_puruskar__atom_004",
+      "category": "cat_national_sports_awards",
+      "title": "Rashtriya Khel Protsahan Puruskar",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 8-9",
+      "tags": [
+        "sports promotion",
+        "India"
+      ],
+      "content": "employment of sportspersons;",
+      "sourceCardId": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_rashtriya_khel_protsahan_puruskar__atom_005",
+      "category": "cat_national_sports_awards",
+      "title": "Rashtriya Khel Protsahan Puruskar",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Pages 8-9",
+      "tags": [
+        "sports promotion",
+        "India"
+      ],
+      "content": "and sports for development.",
+      "sourceCardId": "card_awards_sports_rashtriya_khel_protsahan_puruskar",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 5
+    },
+    {
+      "id": "card_awards_sports_tenzing_norgay_national_adventure_award",
+      "category": "cat_national_sports_awards",
+      "title": "Tenzing Norgay National Adventure Award",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "adventure sports",
+        "Tenzing Norgay"
+      ],
+      "content": "Established in 1994 to recognize Indian youth's achievements and spirit of adventure.",
+      "sourceCardId": "card_awards_sports_tenzing_norgay_national_adventure_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_tenzing_norgay_national_adventure_award__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "Tenzing Norgay National Adventure Award",
+      "type": "list",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "adventure sports",
+        "Tenzing Norgay"
+      ],
+      "content": "The four categories are land adventure, water adventure, air adventure and lifetime achievement.",
+      "sourceCardId": "card_awards_sports_tenzing_norgay_national_adventure_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 2
+    },
+    {
+      "id": "card_awards_sports_sastra_ramanujan_award",
+      "category": "cat_national_sports_awards",
+      "title": "SASTRA Ramanujan Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "SASTRA Ramanujan",
+        "mathematics"
+      ],
+      "content": "Established in 2005 by SASTRA University in Tamil Nadu.",
+      "sourceCardId": "card_awards_sports_sastra_ramanujan_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_sastra_ramanujan_award__atom_002",
+      "category": "cat_national_sports_awards",
+      "title": "SASTRA Ramanujan Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "SASTRA Ramanujan",
+        "mathematics"
+      ],
+      "content": "It recognizes young mathematicians worldwide for work in areas influenced by Srinivasa Ramanujan;",
+      "sourceCardId": "card_awards_sports_sastra_ramanujan_award",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_sastra_ramanujan_award__atom_003",
+      "category": "cat_national_sports_awards",
+      "title": "SASTRA Ramanujan Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "SASTRA Ramanujan",
+        "mathematics"
+      ],
+      "content": "recipients must be under age 32.",
+      "sourceCardId": "card_awards_sports_sastra_ramanujan_award",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 3
+    },
+    {
+      "id": "card_awards_sports_dhanwantri_award",
+      "category": "cat_national_sports_awards",
+      "title": "Dhanwantri Award",
+      "type": "fact",
+      "source": "Awards_lyst1780574540660.pdf, Page 9",
+      "tags": [
+        "Dhanwantri",
+        "medicine"
+      ],
+      "content": "Established in 1972 by the Ministry of AYUSH to honor eminent medical professionals and contributions to medicine, including Allopathy, Ayurveda and medical research.",
+      "sourceCardId": "card_awards_sports_dhanwantri_award",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 1
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Sports Agencies",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_002",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Headquarters",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_003",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Agency Headquarters",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_004",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Olympic Committee Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_005",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Hockey Federation FIH Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_006",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Boxing Association AIBA Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_007",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Swimming Federation FINA Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_008",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "World Archery Federation FITA Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_009",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Gymnastics Federation FIG Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_010",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Table Tennis Federation ITTF Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_011",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Fédération internationale des échecs FIDE) or World Chess",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 11,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_012",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 12,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_013",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Federation",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 13,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_014",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Basketball Federation FIBA Mies, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 14,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_015",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Judo Federation Budapest, Hungary",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 15,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_016",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Fédération Internationale de Football Association FIFA Zurich, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 16,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_017",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "United World Wrestling Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 17,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_018",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "World Athletics Association Monaco",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 18,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_019",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Cricket Council Dubai, UAE",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 19,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_020",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Shooting Sports Federation ISSF Munich, Germany",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 20,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_021",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "Badminton World Federation BWF Kuala Lumpur, Malaysia",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 21,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_022",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Tennis Federation ITF London, Great Britain",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 22,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_023",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Weightlifting Federation IWF Lausanne, Switzerland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 23,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_024",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "World Rugby Dublin, Ireland",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 24,
+      "atomCount": 25
+    },
+    {
+      "id": "card_awards_sports_international_sports_agencies_and_headquarters__atom_025",
+      "category": "cat_international_sports_agencies",
+      "title": "International sports agencies and headquarters",
+      "type": "list",
+      "source": "Sports_HQ_lyst1780574400212.pdf, Page 1",
+      "tags": [
+        "sports",
+        "international agencies",
+        "headquarters"
+      ],
+      "content": "International Sports Agencies Headquarters 1",
+      "sourceCardId": "card_awards_sports_international_sports_agencies_and_headquarters",
+      "atomField": "content",
+      "atomIndex": 25,
+      "atomCount": 25
+    }
+  ],
+  "sourceCards": [
+    {
+      "id": "card_awards_sports_nobel_prize_categories",
+      "category": "cat_international_awards",
+      "title": "Nobel Prize categories",
+      "type": "list",
       "content": "Alfred Nobel's 1895 will funded the prizes; first awarded in 1901. Physics and Chemistry are awarded by the Royal Swedish Academy of Sciences; Physiology or Medicine by the Karolinska Institute; Literature by the Swedish Academy; Peace by the Norwegian Nobel Committee. The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel was established in 1968 and first awarded in 1969 by the Royal Swedish Academy of Sciences.",
       "source": "Awards_lyst1780574540660.pdf, Pages 1-2",
       "tags": [

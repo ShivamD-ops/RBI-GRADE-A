@@ -21,6 +21,10 @@ export interface RevisionCard {
   source?: string;
   tags?: string[];
   difficulty?: Difficulty;
+  sourceCardId?: string;
+  atomIndex?: number;
+  atomCount?: number;
+  atomField?: 'content' | 'question' | 'answer' | 'highlight' | 'explanation';
 }
 
 export interface RevisionStatus {
@@ -35,6 +39,7 @@ export interface RevisionStatus {
 export interface RevisionDocument {
   categories: Category[];
   cards: RevisionCard[];
+  sourceCards?: RevisionCard[];
 }
 
 export interface AppData extends RevisionDocument {

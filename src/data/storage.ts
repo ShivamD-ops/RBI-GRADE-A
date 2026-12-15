@@ -4,6 +4,23 @@ import { readSavedData } from './loadData';
 const DATABASE = 'reels-revision';
 const STORE = 'library';
 
+function bytesToBase64(bytes: Uint8Array) {
+  let binary = '';
+  const chunkSize = 0x8000;
+  for (let offset = 0; offset < bytes.length; offset += chunkSize) {
+    binary += String.fromCharCode(...bytes.subarray(offset, offset + chunkSize));
+  }
+  return btoa(binary);
+}
+
+async function serializeFallback(data: AppData) {
+  const serialized = JSON.stringify(data);
+  if (typeof CompressionStream === 'undefined') return serialized;
+  const stream = new Blob([serialized]).stream().pipeThrough(new CompressionStream('gzip'));
+  const bytes = new Uint8Array(await new Response(stream).arrayBuffer());
+  return `gzip:${bytesToBase64(bytes)}`;
+}
+
 function openDatabase(): Promise<IDBDatabase> {
   return new Promise((resolve, reject) => {
     const request = indexedDB.open(DATABASE, 1);
@@ -51,7 +68,7 @@ export async function saveLibrary(data: AppData, fallbackKey: string): Promise<v
     await writeDatabase(db, data);
     db.close();
   } catch {
-    try { localStorage.setItem(fallbackKey, JSON.stringify(data)); }
+    try { localStorage.setItem(fallbackKey, await serializeFallback(data)); }
     catch { throw new Error('Could not save this library. Export a JSON backup and remove older cards.'); }
   }
 }

@@ -31,6 +31,1947 @@
       "category": "cat_reforms",
       "title": "Narasimham Committees and banking reforms",
       "type": "concept",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 1",
+      "tags": [
+        "banking reforms",
+        "Narasimham Committee"
+      ],
+      "content": "Maidavolu Narasimham, identified in the PDF as the father of banking reforms, served as the 13th RBI Governor in 1977.",
+      "sourceCardId": "card_indian_banking_narasimham_committees_and_banking_reforms",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 3
+    },
+    {
+      "id": "card_indian_banking_narasimham_committees_and_banking_reforms__atom_002",
+      "category": "cat_reforms",
+      "title": "Narasimham Committees and banking reforms",
+      "type": "concept",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 1",
+      "tags": [
+        "banking reforms",
+        "Narasimham Committee"
+      ],
+      "content": "Narasimham Committee I argued to end dual control, put RBI firmly in command, reduce SLR from 38.5% to 25% in phases, abolish branch licensing, and open banking to private and foreign players.",
+      "sourceCardId": "card_indian_banking_narasimham_committees_and_banking_reforms",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 3
+    },
+    {
+      "id": "card_indian_banking_narasimham_committees_and_banking_reforms__atom_003",
+      "category": "cat_reforms",
+      "title": "Narasimham Committees and banking reforms",
+      "type": "concept",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 1",
+      "tags": [
+        "banking reforms",
+        "Narasimham Committee"
+      ],
+      "content": "Committee II (1998) supported consolidating public sector banks into larger institutions and reducing government ownership to 33%.",
+      "sourceCardId": "card_indian_banking_narasimham_committees_and_banking_reforms",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 3
+    },
+    {
+      "id": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "category": "cat_reforms",
+      "title": "Nationalisation of banks: dates and background",
+      "type": "fact",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation"
+      ],
+      "content": "Bank Nationalisation Day is observed on 19 July.",
+      "sourceCardId": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 5
+    },
+    {
+      "id": "card_indian_banking_nationalisation_of_banks_dates_and_background__atom_002",
+      "category": "cat_reforms",
+      "title": "Nationalisation of banks: dates and background",
+      "type": "fact",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation"
+      ],
+      "content": "The PDF identifies P.",
+      "sourceCardId": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 5
+    },
+    {
+      "id": "card_indian_banking_nationalisation_of_banks_dates_and_background__atom_003",
+      "category": "cat_reforms",
+      "title": "Nationalisation of banks: dates and background",
+      "type": "fact",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation"
+      ],
+      "content": "N.",
+      "sourceCardId": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 5
+    },
+    {
+      "id": "card_indian_banking_nationalisation_of_banks_dates_and_background__atom_004",
+      "category": "cat_reforms",
+      "title": "Nationalisation of banks: dates and background",
+      "type": "fact",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation"
+      ],
+      "content": "(Parmeshwar Narayan) Haksar, an Indian bureaucrat, diplomat and Principal Secretary to Prime Minister Indira Gandhi, as the mastermind of bank nationalisation.",
+      "sourceCardId": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 5
+    },
+    {
+      "id": "card_indian_banking_nationalisation_of_banks_dates_and_background__atom_005",
+      "category": "cat_reforms",
+      "title": "Nationalisation of banks: dates and background",
+      "type": "fact",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation"
+      ],
+      "content": "Fourteen banks were nationalised in 1969 and six more in 1980.",
+      "sourceCardId": "card_indian_banking_nationalisation_of_banks_dates_and_background",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 5
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "1969 (14): Central Bank of India;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_002",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Indian Overseas Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_003",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Bank of Maharashtra;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_004",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Bank of Baroda;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_005",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Dena Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_006",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Union Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_007",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Punjab National Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_008",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Allahabad Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_009",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Syndicate Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_010",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "United Bank of India;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_011",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Canara Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 11,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_012",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "UCO Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 12,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_013",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Indian Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 13,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_014",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Bank of India.",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 14,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_015",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "1980 (6): Andhra Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 15,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_016",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Punjab & Sind Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 16,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_017",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "New Bank of India;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 17,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_018",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Vijaya Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 18,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_019",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Corporation Bank;",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 19,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_banks_nationalised_in_1969_and_1980__atom_020",
+      "category": "cat_reforms",
+      "title": "Banks nationalised in 1969 and 1980",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 1-2",
+      "tags": [
+        "bank nationalisation",
+        "banks"
+      ],
+      "content": "Oriental Bank of Commerce.",
+      "sourceCardId": "card_indian_banking_banks_nationalised_in_1969_and_1980",
+      "atomField": "content",
+      "atomIndex": 20,
+      "atomCount": 20
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "After the 2020 mega-merger, the PDF lists 12 public sector banks: Bank of Baroda - Alkapuri, Vadodara, Gujarat - “India's International Relationships beyond Banking”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_002",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Bank of India - Mumbai, Maharashtra - “Relationships beyond Banking”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_003",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Bank of Maharashtra - Pune, Maharashtra - “Ek Parivar Ek Bank”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_004",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Canara Bank - Bengaluru, Karnataka - “Together we can build a better life around us”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_005",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Central Bank of India - Mumbai, Maharashtra - “Central to you since 1911” (line extraction in the PDF reads “To you Since 1911”);",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_006",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Indian Bank - Chennai, Tamil Nadu - “Your own Bank”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_007",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Indian Overseas Bank - Chennai, Tamil Nadu - “Good people to grow with”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_008",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Punjab National Bank - New Delhi - “The name you can bank upon”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_009",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Punjab & Sind Bank - New Delhi - “Where service is a way of life”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_010",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Union Bank of India - Mumbai, Maharashtra - “Good people to bank with”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_011",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "UCO Bank - Kolkata, West Bengal - “Honours your Trust”;",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 11,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_public_sector_banks_headquarters_and_taglines__atom_012",
+      "category": "cat_public_banks",
+      "title": "Public sector banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 2",
+      "tags": [
+        "public sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "State Bank of India - Mumbai, Maharashtra - “The Banker to every Indian”.",
+      "sourceCardId": "card_indian_banking_public_sector_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 12,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Federal Bank - Aluva, Kerala - “Your perfect banking Partner”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_002",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Catholic Syrian Bank Ltd. - Thrissur, Kerala - “Support all the way”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_003",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Dhanlaxmi Bank Ltd. - Thrissur, Kerala - “Tann, Mann, Dhan”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_004",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Karnataka Bank Ltd. - Mangalore, Karnataka - “Your family bank across India”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_005",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Lakshmi Vilas Bank Ltd. - Chennai, Tamil Nadu - “The changing face of Prosperity”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_006",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "City Union Bank Ltd. - Kumbakonam, Tamil Nadu - “Trust and Excellence”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_007",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Karur Vysya Bank Ltd. - Karur, Tamil Nadu - “Smart way to Bank”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_008",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Tamilnad Mercantile Bank Ltd. - Thoothukudi, Tamil Nadu - “Be a step ahead of life”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_009",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Bandhan Bank - Kolkata, West Bengal - “Aapka Bhala, Sabki Bhalai”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1__atom_010",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (1)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 3",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "YES Bank - Mumbai, Maharashtra - “Experience our Expertise” (old) / “Life Ko Banao Rich” (new).",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_1",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Axis Bank - Mumbai, Maharashtra - “Badhti ka Naam Zindagi”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_002",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "HDFC Bank - Mumbai, Maharashtra - “We understand your world”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_003",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "ICICI Bank - Vadodara/Mumbai, Gujarat/Maharashtra - “Khayaal Aapka” / “Hum Hain Na”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_004",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "DCB Bank Ltd. - Mumbai, Maharashtra - no tagline shown;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_005",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "IndusInd Bank Ltd. - Mumbai, Maharashtra - “We Care Dil se” / “We make you feel richer”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_006",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Kotak Mahindra Bank Ltd. - Mumbai, Maharashtra - “Let's Make money Simple” / “Ab Kona Kona Kotak”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_007",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "RBL Bank Ltd. - Mumbai, Maharashtra - “Apno ka Bank”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_008",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "IDFC First Bank Ltd. - Chennai/Mumbai, Tamil Nadu/Maharashtra - “Banking Hatke”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_009",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Jammu & Kashmir Bank Ltd. - Srinagar, Jammu & Kashmir - “Serving to Empower”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_010",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Nainital Bank Ltd. - Nainital, Uttarakhand - “Banking with personal touch”;",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_011",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "IDBI (Development Finance Institution) - Mumbai, Maharashtra - “Banking For All, Aao Sochein Bada” / “Bank Aisa Dost Jaisa”.",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 11,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2__atom_012",
+      "category": "cat_private_banks",
+      "title": "Private sector banks: headquarters and taglines (2)",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 3-4",
+      "tags": [
+        "private sector banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "The PDF note says where two headquarters are given, the first is the registered office and the second is the corporate office.",
+      "sourceCardId": "card_indian_banking_private_sector_banks_headquarters_and_taglines_2",
+      "atomField": "content",
+      "atomIndex": 12,
+      "atomCount": 12
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "AU Small Finance Bank - Jaipur, Rajasthan - “Chalo Aage Badhein”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_002",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Capital Small Finance Bank - Jalandhar, Punjab - “Vishwas se Vikas Tak”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_003",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Fincare Small Finance Bank - Bengaluru, Karnataka - no tagline shown;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_004",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Equitas Small Finance Bank - Chennai, Tamil Nadu - “It's Fun Banking”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_005",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "ESAF Small Finance Bank - Thrissur, Kerala - “Joy of Banking”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_006",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Suryoday Small Finance Bank - Mumbai, Maharashtra - “A Bank of Smiles”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_007",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Ujjivan Small Finance Bank - Bengaluru, Karnataka - “Build a better life” / “We believe in your Belief”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_008",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Utkarsh Small Finance Bank - Varanasi, Uttar Pradesh - “Aapki umeed ka Khata”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_009",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "North East Small Finance Bank - Guwahati, Assam - “Your Door Step Banker”;",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_small_finance_banks_headquarters_and_taglines__atom_010",
+      "category": "cat_small_finance",
+      "title": "Small Finance Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 4",
+      "tags": [
+        "small finance banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Jana Small Finance Bank - Bengaluru, Karnataka - “Paise ki kadar” / “Likho apni Kahani”.",
+      "sourceCardId": "card_indian_banking_small_finance_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 10
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Airtel Payments Bank - New Delhi - “India's first payments bank”;",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_002",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "India Post Payments Bank - New Delhi - “Aapka Bank, Aapke Dwaar”;",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_003",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Fino Payments Bank - Mumbai - “Qadar aapki Mehnat ki”;",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_004",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Paytm Payments Bank - Noida - no official tagline shown;",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_005",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "Jio Payments Bank - Mumbai - “India ka naya Bank”;",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_006",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "NSDL Payments Bank - Mumbai - “Technology Trust and Reach”.",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_007",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "The PDF annex says Fino Payments Bank Ltd., a Fino PayTech subsidiary, received RBI in-principle approval on 5 December 2025 to convert into a small finance bank;",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_payments_banks_headquarters_and_taglines__atom_008",
+      "category": "cat_payments",
+      "title": "Payments Banks: headquarters and taglines",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "payments banks",
+        "headquarters",
+        "taglines"
+      ],
+      "content": "it describes Fino as the first and only payments bank to apply, as of March 2026.",
+      "sourceCardId": "card_indian_banking_payments_banks_headquarters_and_taglines",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 8
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "Citibank - New York;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 1,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_002",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1812;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 2,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_003",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "operating in India since 1902;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 3,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_004",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“Citi never sleeps” / “Let's Get it Done”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 4,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_005",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "Standard Chartered Bank - London, UK;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 5,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_006",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1969;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 6,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_007",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "operating in India since 1858;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 7,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_008",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“Your Right Partner”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 8,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_009",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "American Express Bank - New York;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 9,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_010",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1850;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 10,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_011",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "India since 1921;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 11,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_012",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“Don't Leave Home Without It”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 12,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_013",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "HSBC - London, UK;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 13,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_014",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1865;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 14,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_015",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "India since 1959;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 15,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_016",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“The World's Local Bank”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 16,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_017",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "Royal Bank of Scotland - Edinburgh;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 17,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_018",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1727;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 18,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_019",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "India since 1921;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 19,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_020",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“Make It Happen” / “Tomorrow Begins Today”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 20,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_021",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "Deutsche Bank - Frankfurt, Germany;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 21,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_022",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1870;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 22,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_023",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "India since 1980;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 23,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_024",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“A Passion to Perform”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 24,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_025",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "DBS Bank - Singapore;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 25,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_026",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 1968;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 26,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_027",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "India since 1995;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 27,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_028",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“Live More, Bank Less”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 28,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_029",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "BNP Paribas - Paris, France;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 29,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_030",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "established 2000;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 30,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_031",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "India since 1860;",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 31,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_032",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "“The Bank for a Changing World”.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 32,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_033",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "Notes in the PDF: Standard Chartered is described as India's largest international bank, with 100 branches in 43 cities.",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 33,
+      "atomCount": 34
+    },
+    {
+      "id": "card_indian_banking_international_banks_operating_in_india__atom_034",
+      "category": "cat_international_banks",
+      "title": "International banks operating in India",
+      "type": "list",
+      "source": "Banks_in_INdia_lyst1777977965370.pdf, Pages 4-5",
+      "tags": [
+        "international banks",
+        "headquarters",
+        "history",
+        "taglines"
+      ],
+      "content": "HSBC was established in Hong Kong in 1865, moved its global HQ to London in 1993, and began in India in 1959 after acquiring Mercantile Bank of India (established in Mumbai in 1853).",
+      "sourceCardId": "card_indian_banking_international_banks_operating_in_india",
+      "atomField": "content",
+      "atomIndex": 34,
+      "atomCount": 34
+    }
+  ],
+  "sourceCards": [
+    {
+      "id": "card_indian_banking_narasimham_committees_and_banking_reforms",
+      "category": "cat_reforms",
+      "title": "Narasimham Committees and banking reforms",
+      "type": "concept",
       "content": "Maidavolu Narasimham, identified in the PDF as the father of banking reforms, served as the 13th RBI Governor in 1977. Narasimham Committee I argued to end dual control, put RBI firmly in command, reduce SLR from 38.5% to 25% in phases, abolish branch licensing, and open banking to private and foreign players. Committee II (1998) supported consolidating public sector banks into larger institutions and reducing government ownership to 33%.",
       "source": "Banks_in_INdia_lyst1777977965370.pdf, Page 1",
       "tags": [

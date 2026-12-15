@@ -12,6 +12,7 @@ import { loadLibrary, saveLibrary } from './data/storage';
 const STORAGE_KEY = 'reels-revision-v1';
 type View = 'home' | 'categories' | 'common' | 'bookmarks' | 'manage';
 type FeedMode = 'all' | 'random' | 'unrevised' | 'difficult' | 'bookmarked' | 'recent' | 'due';
+type StudyPresentation = 'card' | 'table' | 'math';
 type MotionMode = 'full' | 'low' | 'off';
 type Modal = { kind: 'card'; card?: RevisionCard; categoryId?: string } | { kind: 'category'; category?: Category } | { kind: 'delete-category'; category: Category } | { kind: 'import'; document: RevisionDocument & { progress?: Record<string, RevisionStatus> } } | null;
 const MOTION_STORAGE_KEY = 'reels-revision-motion-v1';
@@ -67,6 +68,137 @@ function splitContent(content: string) {
   return content.match(/[^.!?\n]+[.!?]+(?:\s+|$)|[^\n.!?]+|\n+/g) ?? [content];
 }
 
+function hasMathematicalNotation(card: RevisionCard) {
+  return card.type === 'formula' || /[=≡≤≥±×÷√∑∏^_⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉]|\\[()[\]]|\\(?:d?frac|tfrac|sqrt|times|cdot|div|ge|le|neq|approx|equiv|pm|mp|to|rightarrow|sum|prod)\b|\w\s*[+−]\s*\w/.test(`${card.title ?? ''}\n${card.content}\n${card.answer ?? ''}`);
+}
+
+function renderMathText(text: string): ReactNode {
+  const normalized = text.replace(/\\(?:left|right)\s*/g, '').replace(/\\[()[\]]/g, '');
+  const nodes: ReactNode[] = [];
+  let index = 0;
+  const symbols: Record<string, string> = {
+    times: '×', cdot: '·', div: '÷', ge: '≥', geq: '≥', le: '≤', leq: '≤', neq: '≠', ne: '≠', approx: '≈', equiv: '≡', pm: '±', mp: '∓',
+    to: '→', rightarrow: '→', leftarrow: '←', Rightarrow: '⇒', Leftarrow: '⇐', in: '∈', notin: '∉', therefore: '∴', because: '∵',
+    alpha: 'α', beta: 'β', gamma: 'γ', theta: 'θ', pi: 'π', infty: '∞', sum: '∑', prod: '∏', int: '∫', partial: '∂', percent: '%',
+  };
+
+  function readGroup(source: string, start: number, open = '{', close = '}'): { value: string; end: number } | null {
+    let cursor = start;
+    while (/\s/.test(source[cursor] ?? '') && cursor < source.length) cursor += 1;
+    if (source[cursor] !== open) return null;
+    let depth = 1;
+    for (let end = cursor + 1; end < source.length; end += 1) {
+      if (source[end] === open) depth += 1;
+      else if (source[end] === close) depth -= 1;
+      if (depth === 0) return { value: source.slice(cursor + 1, end), end: end + 1 };
+    }
+    return null;
+  }
+
+  function readArgument(source: string, start: number): { value: string; end: number } | null {
+    let cursor = start;
+    while (/\s/.test(source[cursor] ?? '') && cursor < source.length) cursor += 1;
+    const grouped = readGroup(source, cursor);
+    if (grouped) return grouped;
+    const match = source.slice(cursor).match(/^(?:\\[A-Za-z]+|[A-Za-z0-9]+|.)/);
+    return match ? { value: match[0], end: cursor + match[0].length } : null;
+  }
+
+  for (let cursor = 0; cursor < normalized.length;) {
+    const character = normalized[cursor];
+    if (character === '^' || character === '_') {
+      const argument = readArgument(normalized, cursor + 1);
+      if (argument) {
+        const Tag = character === '^' ? 'sup' : 'sub';
+        nodes.push(<Tag key={`${character === '^' ? 'sup' : 'sub'}-${index++}`}>{renderMathText(argument.value)}</Tag>);
+        cursor = argument.end;
+        continue;
+      }
+    }
+    if (character === '\\') {
+      const commandMatch = normalized.slice(cursor + 1).match(/^[A-Za-z]+|^./);
+      if (commandMatch) {
+        const command = commandMatch[0];
+        const commandEnd = cursor + 1 + command.length;
+        if (command === 'frac' || command === 'dfrac' || command === 'tfrac') {
+          const numerator = readArgument(normalized, commandEnd);
+          const denominator = numerator ? readArgument(normalized, numerator.end) : null;
+          if (numerator && denominator) {
+            nodes.push(<span className="math-fraction" key={`frac-${index++}`}><span>{renderMathText(numerator.value)}</span><span>{renderMathText(denominator.value)}</span></span>);
+            cursor = denominator.end;
+            continue;
+          }
+        }
+        if (command === 'sqrt') {
+          let argumentStart = commandEnd;
+          const rootIndex = readGroup(normalized, argumentStart, '[', ']');
+          const root = readArgument(normalized, rootIndex?.end ?? commandEnd);
+          if (root) {
+            nodes.push(<span className="math-root" key={`root-${index++}`}>{rootIndex && <sup>{renderMathText(rootIndex.value)}</sup>}<span aria-hidden="true">√</span><span>{renderMathText(root.value)}</span></span>);
+            cursor = root.end;
+            continue;
+          }
+        }
+        if (command === 'text') {
+          const argument = readArgument(normalized, commandEnd);
+          if (argument) {
+            nodes.push(<span key={`text-${index++}`}>{argument.value}</span>);
+            cursor = argument.end;
+            continue;
+          }
+        }
+        if (command === 'pmod') {
+          const argument = readArgument(normalized, commandEnd);
+          if (argument) {
+            nodes.push(` mod ${argument.value}`);
+            cursor = argument.end;
+            continue;
+          }
+        }
+        if (symbols[command]) {
+          nodes.push(symbols[command]);
+          cursor = commandEnd;
+          continue;
+        }
+        nodes.push(`\\${command}`);
+        cursor = commandEnd;
+        continue;
+      }
+    }
+    let end = cursor + 1;
+    while (end < normalized.length && normalized[end] !== '^' && normalized[end] !== '_' && normalized[end] !== '\\') end += 1;
+    nodes.push(normalized.slice(cursor, end));
+    cursor = end;
+  }
+  return nodes.length ? nodes : normalized;
+}
+
+function atomContext(card: RevisionCard) {
+  if (!card.sourceCardId) return '';
+  const order = card.atomIndex !== undefined && card.atomCount !== undefined ? ` · ${card.atomIndex} of ${card.atomCount}` : '';
+  const fieldLabel = card.atomField === 'highlight' ? 'example' : card.atomField;
+  const field = fieldLabel ? ` · ${fieldLabel}` : '';
+  return `Original note${order}${field}`;
+}
+
+function OriginalNoteDisclosure({ sourceCard, className = '' }: { sourceCard?: RevisionCard; className?: string }) {
+  if (!sourceCard) return null;
+  return <details className={`original-note-disclosure ${className}`}>
+    <summary>Original note</summary>
+    <div className="original-note-body">
+      {sourceCard.title && <h4>{sourceCard.title}</h4>}
+      <p className="original-note-content">{sourceCard.content}</p>
+      {sourceCard.question && <p><strong>Question:</strong> {sourceCard.question}</p>}
+      {sourceCard.answer && <p><strong>Answer:</strong> {sourceCard.answer}</p>}
+      {sourceCard.highlights?.length ? <ul>{sourceCard.highlights.map((highlight, index) => <li key={`${sourceCard.id}-original-highlight-${index}`}>{highlight}</li>)}</ul> : null}
+      {sourceCard.explanation && <p><strong>Explanation:</strong> {sourceCard.explanation}</p>}
+      {sourceCard.date && <p><strong>Date:</strong> {sourceCard.date}</p>}
+      {sourceCard.source && <p><strong>Source:</strong> {sourceCard.source}</p>}
+      {sourceCard.tags?.length ? <p><strong>Tags:</strong> {sourceCard.tags.join(', ')}</p> : null}
+    </div>
+  </details>;
+}
+
 function saveFile(data: unknown, name: string) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
   const link = document.createElement('a');
@@ -92,11 +224,16 @@ function Feed({
   const viewport = useRef<HTMLDivElement>(null);
   const [range, setRange] = useState<[number, number]>([0, Math.min(5, cards.length)]);
   const [position, setPosition] = useState(0);
+  const [tableLimit, setTableLimit] = useState(100);
+  const [pendingTableIndex, setPendingTableIndex] = useState<number | null>(null);
   const [viewportHeight, setViewportHeight] = useState(520);
   const [answerOpen, setAnswerOpen] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
+  const [presentation, setPresentation] = useState<StudyPresentation>('card');
   const [reveal, setReveal] = useState({ titleChars: 0, bodyChunks: 0, highlightCount: 0, showExplanation: false, complete: false });
   const frame = useRef(0);
+  const sourceCards = data.sourceCards ?? [];
+  const sourceCardsById = useMemo(() => new Map(sourceCards.map((card) => [card.id, card])), [sourceCards]);
   const idsKey = cards.map((card) => card.id).join('\u0000');
   const activeCard = cards[position];
   const activeChunks = useMemo(() => activeCard ? splitContent(activeCard.content) : [], [activeCard?.id, activeCard?.content]);
@@ -139,16 +276,43 @@ function Feed({
 
   useEffect(() => {
     setRange([0, Math.min(5, cards.length)]);
+    setTableLimit(100);
+    setPendingTableIndex(null);
     setPosition(0);
     setAnswerOpen(false);
     if (viewport.current) viewport.current.scrollTop = 0;
   }, [idsKey]);
+
+  useEffect(() => {
+    if (presentation !== 'table' || pendingTableIndex === null || pendingTableIndex >= tableLimit) return;
+    const row = viewport.current?.querySelector<HTMLElement>(`[data-study-index="${pendingTableIndex}"]`);
+    if (!row) return;
+    row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setPendingTableIndex(null);
+  }, [presentation, tableLimit, pendingTableIndex]);
 
   function onScroll() {
     if (frame.current) return;
     frame.current = requestAnimationFrame(() => {
       frame.current = 0;
       if (!viewport.current || !cards.length) return;
+      if (presentation === 'table') {
+        const bounds = viewport.current.getBoundingClientRect();
+        const center = bounds.top + bounds.height / 2;
+        const rows = Array.from(viewport.current.querySelectorAll<HTMLElement>('[data-study-index]'));
+        let closest = position;
+        let distance = Number.POSITIVE_INFINITY;
+        for (const row of rows) {
+          const rowCenter = row.getBoundingClientRect().top + row.getBoundingClientRect().height / 2;
+          const nextDistance = Math.abs(rowCenter - center);
+          if (nextDistance < distance) {
+            closest = Number(row.dataset.studyIndex);
+            distance = nextDistance;
+          }
+        }
+        setPosition(closest);
+        return;
+      }
       const height = viewport.current.clientHeight;
       const index = Math.min(cards.length - 1, Math.max(0, Math.round(viewport.current.scrollTop / height)));
       const start = Math.max(0, index - 2);
@@ -160,7 +324,30 @@ function Feed({
 
   function goTo(index: number) {
     if (!viewport.current || !cards.length) return;
-    viewport.current.scrollTo({ top: Math.max(0, Math.min(cards.length - 1, index)) * viewport.current.clientHeight, behavior: 'smooth' });
+    const target = Math.max(0, Math.min(cards.length - 1, index));
+    if (presentation === 'table') {
+      if (target >= tableLimit) setTableLimit(Math.min(cards.length, Math.ceil((target + 1) / 100) * 100));
+      setPendingTableIndex(target);
+      return;
+    }
+    viewport.current.scrollTo({ top: target * viewport.current.clientHeight, behavior: 'smooth' });
+  }
+
+  function changePresentation(next: StudyPresentation) {
+    if (next === presentation) return;
+    setPresentation(next);
+    setAnswerOpen(false);
+    if (next === 'table' && position >= tableLimit) setTableLimit(Math.min(cards.length, Math.ceil((position + 1) / 100) * 100));
+    setPendingTableIndex(next === 'table' ? position : null);
+    requestAnimationFrame(() => {
+      const element = viewport.current;
+      if (!element) return;
+      if (next !== 'table') {
+        const start = Math.max(0, position - 2);
+        setRange([start, Math.min(cards.length, position + 3)]);
+        element.scrollTo({ top: position * element.clientHeight });
+      }
+    });
   }
 
   useEffect(() => {
@@ -171,18 +358,61 @@ function Feed({
     }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [position, cards.length]);
+  }, [position, cards.length, presentation]);
 
   if (!cards.length) return <div className="empty-feed"><div className="empty-mark"><Layers3 size={22} /></div><h2>{data.cards.length ? 'No cards match this mix' : 'No cards in this library yet'}</h2><p>{data.cards.length ? 'Try another revision mode, search, or category selection.' : 'Add a card or import a JSON collection to get started.'}</p>{data.cards.length > 0 && <button className="primary-button" onClick={onClearFilters}>Show all cards</button>}<button className="empty-settings" onClick={onOpenSettings}><Settings2 size={15} />Open settings</button></div>;
 
   const height = viewportHeight;
-  return <div className="feed-shell">
+  return <div className={`feed-shell study-view-${presentation}`}>
+    <div className="study-view-switch" role="group" aria-label="Study view">
+      {([
+        ['card', 'Cards'], ['table', 'Table'], ['math', 'Math'],
+      ] as const).map(([value, label]) => <button key={value} type="button" aria-pressed={presentation === value} className={presentation === value ? 'active' : ''} onClick={() => changePresentation(value)}>{label}</button>)}
+    </div>
     <div className="feed-topline"><span className="feed-counter">{String(position + 1).padStart(2, '0')} <span>/ {String(cards.length).padStart(2, '0')}</span></span><div className="feed-meter"><span style={{ width: `${((position + 1) / cards.length) * 100}%` }} /></div><div className="feed-keyhint"><ArrowUp size={13} /><ArrowDown size={13} /><span>to move</span></div></div>
-    <div className="feed-viewport" ref={viewport} onScroll={onScroll}>
-      <div className="feed-window" style={{ paddingTop: range[0] * height, paddingBottom: Math.max(0, cards.length - range[1]) * height }}>
+    <div className={`feed-viewport ${presentation === 'table' ? 'revision-table-viewport' : ''}`} ref={viewport} onScroll={onScroll}>
+      {presentation === 'table' ? <div className="revision-table-wrap">
+        <table className="revision-table">
+          <thead><tr><th scope="col">Topic</th><th scope="col">Rule, example, or note</th><th scope="col">Question and answer</th><th scope="col"><span className="sr-only">Card actions</span></th></tr></thead>
+          <tbody>{cards.slice(0, tableLimit).map((card, index) => {
+            const status = statusFor(data, card.id);
+            const originalCard = card.sourceCardId ? sourceCardsById.get(card.sourceCardId) : undefined;
+            return <tr key={card.id} data-study-index={index} className={index === position ? 'is-current' : ''} aria-current={index === position ? 'true' : undefined}>
+              <th scope="row">
+                <button type="button" className="revision-table-title" onClick={() => goTo(index)}>{card.title || `Card ${index + 1}`}</button>
+                <span className="revision-table-category">{categoryLabel(categories, card.category)}</span>
+                {card.type && <span className="revision-table-type">{card.type}</span>}
+                {atomContext(card) && <span className="revision-table-atom-context">{atomContext(card)}</span>}
+                {card.source && <span className="revision-table-source">{card.source}</span>}
+                {card.tags?.length ? <span className="revision-table-tags">{card.tags.map((tag) => `#${tag}`).join(' ')}</span> : null}
+              </th>
+              <td>
+                <p className={`revision-table-content ${hasMathematicalNotation(card) ? 'contains-math' : ''}`}>{hasMathematicalNotation(card) ? renderMathText(card.content) : card.content}</p>
+                {card.highlights?.length ? <ul className="revision-table-highlights">{card.highlights.map((highlight, i) => <li key={`${card.id}-highlight-${i}`}>{hasMathematicalNotation(card) ? renderMathText(highlight) : highlight}</li>)}</ul> : null}
+                {card.explanation && <p className="revision-table-explanation"><strong>In context:</strong> {hasMathematicalNotation(card) ? renderMathText(card.explanation) : card.explanation}</p>}
+                <OriginalNoteDisclosure sourceCard={originalCard} className="table-original-note" />
+              </td>
+              <td>
+                {card.question && <p className="revision-table-question"><strong>Question:</strong> {hasMathematicalNotation(card) ? renderMathText(card.question) : card.question}</p>}
+                {card.answer && <p className="revision-table-answer"><strong>Answer:</strong> {hasMathematicalNotation(card) ? renderMathText(card.answer) : card.answer}</p>}
+              </td>
+              <td><div className="revision-table-actions">
+                <IconButton label={status.bookmarked ? 'Remove bookmark' : 'Bookmark'} onClick={() => onStatus(card.id, { bookmarked: !status.bookmarked })}><Bookmark size={16} fill={status.bookmarked ? 'currentColor' : 'none'} /></IconButton>
+                <IconButton label="Open settings" onClick={onOpenSettings}><Settings2 size={15} /></IconButton>
+                <IconButton label={status.revised ? 'Mark unrevised' : 'Mark revised'} onClick={() => onStatus(card.id, { revised: !status.revised, ...(status.revised ? {} : { revisionCount: status.revisionCount + 1, lastRevised: new Date().toISOString(), nextReviewAt: nextReviewDate(status.revisionCount) }) })}><Check size={15} /></IconButton>
+                <IconButton label={status.difficult ? 'Remove difficult mark' : 'Mark difficult'} onClick={() => onStatus(card.id, { difficult: !status.difficult, revised: status.difficult ? status.revised : false, ...(status.difficult ? {} : { nextReviewAt: nextReviewDate(status.revisionCount, true) }) })}><Zap size={15} /></IconButton>
+                <IconButton label="Edit card" onClick={() => onEdit(card)}><Pencil size={14} /></IconButton>
+                <IconButton label="Delete card" onClick={() => onDelete(card)}><Trash2 size={14} /></IconButton>
+              </div>{status.difficult && <span className="revision-table-status">Needs another look</span>}{status.revised && <span className="revision-table-status is-revised">Revised</span>}</td>
+            </tr>;
+          })}</tbody>
+        </table>
+        {tableLimit < cards.length && <button type="button" className="revision-table-load-more" onClick={() => setTableLimit((current) => Math.min(cards.length, current + 100))}>Load more cards <span>{Math.min(tableLimit, cards.length)} of {cards.length}</span></button>}
+      </div> : <div className="feed-window" style={{ paddingTop: range[0] * height, paddingBottom: Math.max(0, cards.length - range[1]) * height }}>
         {cards.slice(range[0], range[1]).map((card, localIndex) => {
           const index = range[0] + localIndex;
           const status = statusFor(data, card.id);
+          const originalCard = card.sourceCardId ? sourceCardsById.get(card.sourceCardId) : undefined;
           const isActive = index === position;
           const staged = isActive && motion === 'full';
           const visibleTitle = staged ? card.title?.slice(0, reveal.titleChars) : card.title;
@@ -190,22 +420,24 @@ function Feed({
           const visibleHighlights = staged ? (card.highlights ?? []).slice(0, reveal.highlightCount) : card.highlights;
           const showExplanation = !staged || reveal.showExplanation;
           return <article key={card.id} className={`feed-slide ${isActive ? 'is-active' : ''}`} style={{ height }}>
-            <div className={`knowledge-card card-tone-${(index % 4) + 1} ${card.type === 'formula' ? 'card-formula' : ''} ${card.type === 'example' ? 'card-example' : ''}`}>
+            <div className={`knowledge-card card-tone-${(index % 4) + 1} ${card.type === 'formula' ? 'card-formula' : ''} ${card.type === 'example' ? 'card-example' : ''} ${presentation === 'math' ? 'math-view-card' : ''}`}>
               <div className="card-top"><span className="type-mark"><span className="type-dot" />{categoryLabel(categories, card.category)}</span><div className="card-actions-top"><IconButton label={status.bookmarked ? 'Remove bookmark' : 'Bookmark'} onClick={() => onStatus(card.id, { bookmarked: !status.bookmarked })}><Bookmark size={18} fill={status.bookmarked ? 'currentColor' : 'none'} /></IconButton><IconButton label="Open settings" onClick={onOpenSettings}><Settings2 size={17} /></IconButton><div className="menu-wrap"><IconButton label="Card options" onClick={() => setShowMenu(!showMenu)}><MoreHorizontal size={19} /></IconButton>{showMenu && <div className="card-menu"><button onClick={() => { onEdit(card); setShowMenu(false); }}>Edit card</button><button className="danger-text" onClick={() => { onDelete(card); setShowMenu(false); }}>Delete card</button></div>}</div></div></div>
               <div className="card-reading"><div className="card-copy">
-                {visibleTitle && <h2 className={staged ? 'typewriter-title' : ''}>{visibleTitle}</h2>}
-                {card.question && (!staged || reveal.titleChars >= (card.title?.length ?? 0)) && <div className="question-line"><CircleHelp size={16} />{card.question}</div>}
-                <p className={`card-content ${card.type === 'table' || card.type === 'list' ? 'preserve-lines' : ''} ${staged && card.type === 'formula' ? 'formula-reveal' : ''} ${staged && card.type === 'example' ? 'example-reveal' : ''}`}>{visibleContent}{staged && !reveal.complete && <span className="typing-caret" aria-hidden="true" />}</p>
-                {visibleHighlights?.length ? <ul className={`highlight-list ${staged ? 'staged-highlights' : ''}`}>{visibleHighlights.map((highlight, highlightIndex) => <li key={highlight} style={staged ? { animationDelay: `${highlightIndex * 105}ms` } : undefined}>{highlight}</li>)}</ul> : null}
-                {card.answer && <div className={`answer-box ${answerOpen ? 'is-open' : ''}`}><button onClick={() => setAnswerOpen(!answerOpen)}>{answerOpen ? 'Hide answer' : 'Reveal answer'}<ChevronDown size={15} /></button>{answerOpen && <p>{card.answer}</p>}</div>}
-                {card.explanation && showExplanation && <div className="explanation explanation-reveal"><span>In context</span><p>{card.explanation}</p></div>}
+                {visibleTitle && <h2 className={staged ? 'typewriter-title' : ''}>{presentation === 'math' && hasMathematicalNotation(card) ? renderMathText(visibleTitle) : visibleTitle}</h2>}
+                {atomContext(card) && <p className="atom-context">{atomContext(card)}</p>}
+                {card.question && (!staged || reveal.titleChars >= (card.title?.length ?? 0)) && <div className="question-line"><CircleHelp size={16} />{presentation === 'math' && hasMathematicalNotation(card) ? renderMathText(card.question) : card.question}</div>}
+                <p className={`card-content ${card.type === 'table' || card.type === 'list' ? 'preserve-lines' : ''} ${presentation === 'math' ? hasMathematicalNotation(card) ? 'math-content-highlight' : 'math-content-plain' : ''} ${staged && card.type === 'formula' ? 'formula-reveal' : ''} ${staged && card.type === 'example' ? 'example-reveal' : ''}`}>{presentation === 'math' && hasMathematicalNotation(card) ? renderMathText(visibleContent) : visibleContent}{staged && !reveal.complete && <span className="typing-caret" aria-hidden="true" />}</p>
+                {visibleHighlights?.length ? <ul className={`highlight-list ${staged ? 'staged-highlights' : ''}`}>{visibleHighlights.map((highlight, highlightIndex) => <li key={highlight} style={staged ? { animationDelay: `${highlightIndex * 105}ms` } : undefined}>{presentation === 'math' && hasMathematicalNotation(card) ? renderMathText(highlight) : highlight}</li>)}</ul> : null}
+                {card.answer && <div className={`answer-box ${answerOpen ? 'is-open' : ''}`}><button onClick={() => setAnswerOpen(!answerOpen)}>{answerOpen ? 'Hide answer' : 'Reveal answer'}<ChevronDown size={15} /></button>{answerOpen && <p>{presentation === 'math' && hasMathematicalNotation(card) ? renderMathText(card.answer) : card.answer}</p>}</div>}
+                {card.explanation && showExplanation && <div className="explanation explanation-reveal"><span>In context</span><p>{presentation === 'math' && hasMathematicalNotation(card) ? renderMathText(card.explanation) : card.explanation}</p></div>}
+                <OriginalNoteDisclosure sourceCard={originalCard} />
               </div></div>
               <div className="card-bottom"><div className="tag-list">{(card.tags ?? []).slice(0, 3).map((tag) => <span key={tag}>#{tag}</span>)}</div><div className="card-bottom-meta">{card.source && <span>{card.source}</span>}{status.difficult && <span className="difficulty-badge">Needs another look</span>}</div><div className="slide-actions"><button className={`quick-action ${status.revised ? 'is-done' : ''}`} onClick={() => onStatus(card.id, { revised: !status.revised, ...(status.revised ? {} : { revisionCount: status.revisionCount + 1, lastRevised: new Date().toISOString(), nextReviewAt: nextReviewDate(status.revisionCount) }) })}><Check size={16} />{status.revised ? 'Revised' : 'Mark revised'}</button><button className={`quick-action ${status.difficult ? 'is-difficult' : ''}`} onClick={() => onStatus(card.id, { difficult: !status.difficult, revised: status.difficult ? status.revised : false, ...(status.difficult ? {} : { nextReviewAt: nextReviewDate(status.revisionCount, true) }) })}><Zap size={16} />{status.difficult ? 'Difficult' : 'Mark difficult'}</button></div></div>
               <div className="card-orbit" aria-hidden="true" />
             </div>
           </article>;
         })}
-      </div>
+      </div>}
     </div>
     <div className="feed-controls"><button className="round-nav" aria-label="Previous card" onClick={() => goTo(position - 1)} disabled={position === 0}><ArrowUp size={18} /></button><span>{position === cards.length - 1 ? 'End of this mix' : 'Swipe or use ↑ ↓ to move'}</span><button className="round-nav next" aria-label="Next card" onClick={() => goTo(position + 1)} disabled={position === cards.length - 1}><ArrowDown size={18} /></button></div>
   </div>;
@@ -237,6 +469,7 @@ function App() {
   const [toast, setToast] = useState('');
   const [sampleWelcome, setSampleWelcome] = useState(false);
   const [categoryFilter, setCategoryFilter] = useState('all');
+  const [manageLimit, setManageLimit] = useState(100);
   const [importMode, setImportMode] = useState<'append' | 'replace'>('append');
   const [duplicateMode, setDuplicateMode] = useState<'skip' | 'update'>('skip');
   const importInput = useRef<HTMLInputElement>(null);
@@ -334,6 +567,12 @@ function App() {
     const parentName = category.parentId ? categoriesById.get(category.parentId)?.name.toLowerCase() ?? '' : '';
     return category.name.toLowerCase().includes(pickerQuery) || parentName.includes(pickerQuery);
   });
+  const manageCards = useMemo(() => data.cards.filter((card) =>
+    (categoryFilter === 'all' || card.category === categoryFilter || categoriesById.get(card.category)?.parentId === categoryFilter) &&
+    (!search || `${card.title ?? ''} ${card.content} ${card.question ?? ''} ${card.answer ?? ''} ${card.explanation ?? ''} ${categoryLabel(data.categories, card.category)} ${(card.tags ?? []).join(' ')}`.toLowerCase().includes(search.trim().toLowerCase())),
+  ), [data.cards, data.categories, categoriesById, categoryFilter, search]);
+
+  useEffect(() => { setManageLimit(100); }, [categoryFilter, search]);
 
   function updateStatus(id: string, update: Partial<RevisionStatus>) {
     setData((current) => ({ ...current, progress: { ...current.progress, [id]: { ...statusFor(current, id), ...update } } }));
@@ -387,13 +626,18 @@ function App() {
     setData((current) => {
       const progress = { ...current.progress };
       delete progress[card.id];
-      return { ...current, cards: current.cards.filter((item) => item.id !== card.id), progress };
+      return makeAppData({ categories: current.categories, cards: current.cards.filter((item) => item.id !== card.id), sourceCards: current.sourceCards }, current.theme, progress);
     });
     setToast('Card deleted');
   }
 
   function duplicateCard(card: RevisionCard) {
-    saveCard({ ...card, id: uid('card'), title: card.title ? `${card.title} copy` : undefined });
+    const copy = { ...card };
+    delete copy.sourceCardId;
+    delete copy.atomIndex;
+    delete copy.atomCount;
+    delete copy.atomField;
+    saveCard({ ...copy, id: uid('card'), title: card.title ? `${card.title} copy` : undefined });
   }
 
   function completeCategoryDelete(category: Category, action: 'move' | 'delete', destination?: string) {
@@ -407,7 +651,14 @@ function App() {
         cards = cards.filter((card) => !removed.has(card.id));
         progress = Object.fromEntries(Object.entries(progress).filter(([id]) => !removed.has(id)));
       }
-      return { ...current, categories: current.categories.filter((item) => item.id !== category.id), cards, progress };
+      const categories = current.categories.filter((item) => item.id !== category.id);
+      const atomCategoryBySourceId = new Map<string, string>();
+      for (const card of cards) if (card.sourceCardId && !atomCategoryBySourceId.has(card.sourceCardId)) atomCategoryBySourceId.set(card.sourceCardId, card.category);
+      const sourceCards = (current.sourceCards ?? []).map((card) => {
+        const activeCategory = atomCategoryBySourceId.get(card.id);
+        return activeCategory ? { ...card, category: activeCategory } : card;
+      });
+      return makeAppData({ categories, cards, sourceCards }, current.theme, progress);
     });
     setModal(null);
     setToast('Category deleted');
@@ -441,14 +692,24 @@ function App() {
         incoming.categories.forEach((category) => { if (!knownCategories.has(category.id)) categories.push(category); });
         const cards = [...current.cards];
         const progress = { ...current.progress };
+        const sourceCards = new Map((current.sourceCards ?? []).map((card) => [card.id, card]));
+        const sourceCardMap = new Map<string, string>();
+        for (const sourceCard of incoming.sourceCards ?? []) {
+          let id = sourceCard.id;
+          let suffix = 2;
+          while (sourceCards.has(id) && JSON.stringify(sourceCards.get(id)) !== JSON.stringify({ ...sourceCard, id })) id = `${sourceCard.id}__import_${suffix++}`;
+          sourceCardMap.set(sourceCard.id, id);
+          if (!sourceCards.has(id)) sourceCards.set(id, { ...sourceCard, id });
+        }
         const indexById = new Map(cards.map((card, index) => [card.id, index]));
-        incoming.cards.forEach((card) => {
+        incoming.cards.forEach((incomingCard) => {
+          const card = incomingCard.sourceCardId ? { ...incomingCard, sourceCardId: sourceCardMap.get(incomingCard.sourceCardId) ?? incomingCard.sourceCardId } : incomingCard;
           const existing = indexById.get(card.id);
           if (existing === undefined) { indexById.set(card.id, cards.length); cards.push(card); }
           else if (duplicateMode === 'update') cards[existing] = card;
           if (incoming.progress?.[card.id] && (existing === undefined || duplicateMode === 'update')) progress[card.id] = incoming.progress[card.id];
         });
-        return makeAppData({ categories, cards }, current.theme, progress);
+        return makeAppData({ categories, cards, sourceCards: [...sourceCards.values()] }, current.theme, progress);
       });
       setToast('JSON added to your library');
     }
@@ -506,8 +767,8 @@ function App() {
 
         {view === 'manage' && <section className="page-section manage-page"><div className="section-heading"><div><p>Everything you have saved</p><h2>Library overview</h2></div><div className="manage-actions"><button className="secondary-button" onClick={() => saveFile(data, 'revision-library.json')}><FileDown size={16} />Export JSON</button><button className="secondary-button" onClick={() => importInput.current?.click()}><FileUp size={16} />Import JSON</button><input ref={importInput} type="file" accept=".json,application/json" hidden onChange={(event) => importFile(event.target.files?.[0])} /></div></div>
           <div className="stat-grid"><Stat label="Cards" value={stats.total} note="Across your library" icon={<Layers3 size={17} />} /><Stat label="Categories" value={stats.categories} note="Made for your way of thinking" icon={<LayoutGrid size={17} />} /><Stat label="Revised" value={stats.revised} note={`${stats.progress}% of all cards`} icon={<Check size={17} />} /><Stat label="Needs a look" value={stats.difficult} note={`${stats.unrevised} not revised yet`} icon={<Zap size={17} />} /></div>
-          <div className="manage-toolbar"><div className="manage-title"><h3>All cards</h3><span>{feedCards.length} shown</span></div><div className="toolbar-filters"><select value={categoryFilter} onChange={(event) => setCategoryFilter(event.target.value)} aria-label="Filter by category"><option value="all">Every category</option>{data.categories.map((category) => <option key={category.id} value={category.id}>{category.parentId ? `　↳ ${category.name}` : category.name}</option>)}</select><button className="secondary-button compact" onClick={resetLibrary}><Download size={15} />Reset library</button></div></div>
-          {data.cards.length ? <div className="card-table">{data.cards.filter((card) => (categoryFilter === 'all' || card.category === categoryFilter || categoriesById.get(card.category)?.parentId === categoryFilter) && (!search || `${card.title ?? ''} ${card.content} ${categoryLabel(data.categories, card.category)} ${(card.tags ?? []).join(' ')}`.toLowerCase().includes(search.toLowerCase()))).map((card) => { const status = statusFor(data, card.id); return <div className="card-row" key={card.id}><span className={`row-type-dot row-${card.type ?? 'fact'}`} /><div className="row-copy"><strong>{card.title || card.content.slice(0, 66)}</strong><span>{categoryLabel(data.categories, card.category)} · {card.type ?? 'fact'}</span></div><div className="row-status">{status.revised && <span className="state-pill done-pill">Revised</span>}{status.difficult && <span className="state-pill hard-pill">Difficult</span>}{status.bookmarked && <Bookmark size={14} />}</div><div className="row-actions"><IconButton label="Duplicate card" onClick={() => duplicateCard(card)}><Copy size={15} /></IconButton><IconButton label="Edit card" onClick={() => setModal({ kind: 'card', card })}><Pencil size={15} /></IconButton><IconButton label="Delete card" onClick={() => deleteCard(card)}><Trash2 size={15} /></IconButton></div></div>; })}</div> : <div className="empty-panel"><h3>Your library is clear</h3><p>Add a card or import a JSON collection to get started.</p><button className="primary-button" onClick={() => setModal({ kind: 'card' })}><Plus size={16} />Create first card</button></div>}
+          <div className="manage-toolbar"><div className="manage-title"><h3>All cards</h3><span>{manageCards.length} {manageCards.length === 1 ? 'card' : 'cards'}{manageCards.length > manageLimit ? ` · showing ${manageLimit}` : ''}</span></div><div className="toolbar-filters"><select value={categoryFilter} onChange={(event) => setCategoryFilter(event.target.value)} aria-label="Filter by category"><option value="all">Every category</option>{data.categories.map((category) => <option key={category.id} value={category.id}>{category.parentId ? `　↳ ${category.name}` : category.name}</option>)}</select><button className="secondary-button compact" onClick={resetLibrary}><Download size={15} />Reset library</button></div></div>
+          {data.cards.length ? manageCards.length ? <><div className="card-table">{manageCards.slice(0, manageLimit).map((card) => { const status = statusFor(data, card.id); return <div className="card-row" key={card.id}><span className={`row-type-dot row-${card.type ?? 'fact'}`} /><div className="row-copy"><strong>{card.title || card.content.slice(0, 66)}</strong><span>{categoryLabel(data.categories, card.category)} · {card.type ?? 'fact'}</span></div><div className="row-status">{status.revised && <span className="state-pill done-pill">Revised</span>}{status.difficult && <span className="state-pill hard-pill">Difficult</span>}{status.bookmarked && <Bookmark size={14} />}</div><div className="row-actions"><IconButton label="Duplicate card" onClick={() => duplicateCard(card)}><Copy size={15} /></IconButton><IconButton label="Edit card" onClick={() => setModal({ kind: 'card', card })}><Pencil size={15} /></IconButton><IconButton label="Delete card" onClick={() => deleteCard(card)}><Trash2 size={15} /></IconButton></div></div>; })}</div>{manageCards.length > manageLimit && <button type="button" className="revision-table-load-more" onClick={() => setManageLimit((current) => current + 100)}>Load more cards <span>{manageLimit} of {manageCards.length}</span></button>}</> : <div className="empty-panel"><h3>No cards match those filters</h3><p>Try another category or search term.</p></div> : <div className="empty-panel"><h3>Your library is clear</h3><p>Add a card or import a JSON collection to get started.</p><button className="primary-button" onClick={() => setModal({ kind: 'card' })}><Plus size={16} />Create first card</button></div>}
           <div className="storage-note"><span className="local-badge"><span />Local only</span><p>Your library lives in this browser. Export a JSON backup to move it to another device.</p></div>
         </section>}
       </main>
@@ -556,12 +817,19 @@ function CardEditor({ card, categoryId, categories, onClose, onSave, onCreateCat
   function submit(event: FormEvent) {
     event.preventDefault();
     if (!form.category) return;
+    const atomicText = (value: string) => card?.sourceCardId
+      ? value.replace(/[\r\n]+/g, ' ').replace(/[ \t]+/g, ' ').trim()
+      : value.trim();
     onSave({
-      id: card?.id ?? uid('card'), category: form.category, content: form.content.trim(),
+      id: card?.id ?? uid('card'), category: form.category, content: atomicText(form.content),
+      ...(card?.sourceCardId ? { sourceCardId: card.sourceCardId } : {}),
+      ...(card?.atomIndex !== undefined ? { atomIndex: card.atomIndex } : {}),
+      ...(card?.atomCount !== undefined ? { atomCount: card.atomCount } : {}),
+      ...(card?.atomField ? { atomField: card.atomField } : {}),
       ...(form.title.trim() ? { title: form.title.trim() } : {}), ...(form.type ? { type: form.type } : {}),
-      ...(form.question.trim() ? { question: form.question.trim() } : {}), ...(form.answer.trim() ? { answer: form.answer.trim() } : {}),
-      ...(form.explanation.trim() ? { explanation: form.explanation.trim() } : {}),
-      ...(form.highlights.trim() ? { highlights: form.highlights.split('\n').map((item) => item.trim()).filter(Boolean) } : {}),
+      ...(form.question.trim() ? { question: atomicText(form.question) } : {}), ...(form.answer.trim() ? { answer: atomicText(form.answer) } : {}),
+      ...(form.explanation.trim() ? { explanation: atomicText(form.explanation) } : {}),
+      ...(form.highlights.trim() ? { highlights: card?.sourceCardId ? [atomicText(form.highlights)] : form.highlights.split('\n').map((item) => item.trim()).filter(Boolean) } : {}),
       ...(form.tags.trim() ? { tags: form.tags.split(',').map((item) => item.trim()).filter(Boolean) } : {}),
       ...(form.source.trim() ? { source: form.source.trim() } : {}), ...(form.date ? { date: form.date } : {}),
       ...(form.difficulty ? { difficulty: form.difficulty as Difficulty } : {}),
